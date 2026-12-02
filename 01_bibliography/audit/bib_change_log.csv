@@ -1,0 +1,164 @@
+﻿条目 key,字段,原值,新值,修改依据,来源
+adebi2026eccv-audiovisual,publisher,Springer Nature Switzerland,Springer,同一出版商的两种写法合并,Crossref publisher: Springer Nature Switzerland
+anderson2018arxiv-evaluation,eprint,1807.06757,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+anderson2018arxiv-evaluation,eprinttype,arXiv,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+anderson2018arxiv-evaluation,primaryclass,cs.AI,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+anderson2018arxiv-evaluation,doi,10.48550/arXiv.1807.06757,,预印本无正式出版 DOI，避免与 arXiv 标识重复,arXiv API
+bi2026arxiv-audiogs,eprint,2604.08967,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+bi2026arxiv-audiogs,eprinttype,arXiv,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+bi2026arxiv-audiogs,primaryclass,cs.SD,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+bi2026arxiv-audiogs,doi,10.48550/arXiv.2604.08967,,预印本无正式出版 DOI，避免与 arXiv 标识重复,arXiv API
+chen2020eccv-soundspaces,publisher,Springer International Publishing,Springer,同一出版商的两种写法合并,Crossref publisher: Springer International Publishing
+chen2026arxiv-lhavln,eprint,2607.03920,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+chen2026arxiv-lhavln,eprinttype,arXiv,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+chen2026arxiv-lhavln,primaryclass,cs.RO,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+chen2026arxiv-lhavln,doi,10.48550/arXiv.2607.03920,,预印本无正式出版 DOI，避免与 arXiv 标识重复,arXiv API
+chen2026arxiv-rmsaqa,eprint,2610.00935,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+chen2026arxiv-rmsaqa,eprinttype,arXiv,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+chen2026arxiv-rmsaqa,primaryclass,cs.SD,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+chen2026arxiv-rmsaqa,doi,10.48550/arXiv.2610.00935,,预印本无正式出版 DOI，避免与 arXiv 标识重复,arXiv API
+dai2026arxiv-dpedvln,eprint,2609.21504,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+dai2026arxiv-dpedvln,eprinttype,arXiv,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+dai2026arxiv-dpedvln,primaryclass,cs.RO,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+dai2026arxiv-dpedvln,doi,10.48550/arXiv.2609.21504,,预印本无正式出版 DOI，避免与 arXiv 标识重复,arXiv API
+dalmas2024electronics-review,pages,1--28,,删除 PDF 页码范围：该刊用 article number，条目已有 eid 字段,https://doi.org/10.3390/electronics13244858
+diazguerra2021mtap-gpurir,publisher,Springer Science and Business Media LLC,Springer,同一出版商的两种写法合并,Crossref publisher: Springer Science and Business Media LLC
+dicarlo2021eurasipjasmp-dechorate,publisher,Springer Science and Business Media LLC,Springer,同一出版商的两种写法合并,Crossref publisher: Springer Science and Business Media LLC
+ding2026arxiv-hm3dm3,eprint,2610.20121,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+ding2026arxiv-hm3dm3,eprinttype,arXiv,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+ding2026arxiv-hm3dm3,primaryclass,cs.RO,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+ding2026arxiv-hm3dm3,doi,10.48550/arXiv.2610.20121,,预印本无正式出版 DOI，避免与 arXiv 标识重复,arXiv API
+dumbgen2023ral-blind,publisher,Institute of Electrical and Electronics Engineers (IEEE),IEEE,同一出版商的两种写法合并,Crossref publisher: Institute of Electrical and Electronics Engineers (IEEE)
+evers2018taslp-acoustic,publisher,Institute of Electrical and Electronics Engineers (IEEE),IEEE,同一出版商的两种写法合并,Crossref publisher: Institute of Electrical and Electronics Engineers (IEEE)
+evers2020taslp-locata,publisher,Institute of Electrical and Electronics Engineers (IEEE),IEEE,同一出版商的两种写法合并,Crossref publisher: Institute of Electrical and Electronics Engineers (IEEE)
+fonseca2022taslp-fsd50k,publisher,Institute of Electrical and Electronics Engineers (IEEE),IEEE,同一出版商的两种写法合并,Crossref publisher: Institute of Electrical and Electronics Engineers (IEEE)
+gala2019jirs-realtime,publisher,Springer Science and Business Media LLC,Springer,同一出版商的两种写法合并,Crossref publisher: Springer Science and Business Media LLC
+gao2020eccv-visualechoes,publisher,Springer International Publishing,Springer,同一出版商的两种写法合并,Crossref publisher: Springer International Publishing
+guo2026arxiv-audiovisual,eprint,2611.30171,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+guo2026arxiv-audiovisual,eprinttype,arXiv,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+guo2026arxiv-audiovisual,primaryclass,cs.CV,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+guo2026arxiv-audiovisual,doi,10.48550/arXiv.2611.30171,,预印本无正式出版 DOI，避免与 arXiv 标识重复,arXiv API
+hahn2023aamas-which,url,https://www.ifaamas.org/Proceedings/aamas2023/pdfs/p2415.pdf,https://doi.org/10.65109/hukj6734,与 DOI 一致的规范链接,Crossref
+hong2026arxiv-simplevln,eprint,2610.23203,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+hong2026arxiv-simplevln,eprinttype,arXiv,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+hong2026arxiv-simplevln,primaryclass,cs.RO,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+hong2026arxiv-simplevln,doi,10.48550/arXiv.2610.23203,,预印本无正式出版 DOI，避免与 arXiv 标识重复,arXiv API
+hong2026arxiv-skyear,eprint,2604.12455,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+hong2026arxiv-skyear,eprinttype,arXiv,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+hong2026arxiv-skyear,primaryclass,eess.AS,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+hong2026arxiv-skyear,doi,10.48550/arXiv.2604.12455,,预印本无正式出版 DOI，避免与 arXiv 标识重复,arXiv API
+hu2023tits-acoustic,publisher,Institute of Electrical and Electronics Engineers (IEEE),IEEE,同一出版商的两种写法合并,Crossref publisher: Institute of Electrical and Electronics Engineers (IEEE)
+huang2024iser-audio,publisher,Springer Nature Switzerland,Springer,同一出版商的两种写法合并,Crossref publisher: Springer Nature Switzerland
+huang2026arxiv-xnav,eprint,2611.17598,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+huang2026arxiv-xnav,eprinttype,arXiv,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+huang2026arxiv-xnav,primaryclass,cs.RO,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+huang2026arxiv-xnav,doi,10.48550/arXiv.2611.17598,,预印本无正式出版 DOI，避免与 arXiv 标识重复,arXiv API
+ieong2025arxiv-multimodal,eprint,2504.15643,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+ieong2025arxiv-multimodal,eprinttype,arXiv,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+ieong2025arxiv-multimodal,primaryclass,cs.RO,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+ieong2025arxiv-multimodal,doi,10.48550/arXiv.2504.15643,,预印本无正式出版 DOI，避免与 arXiv 标识重复,arXiv API
+jalayer2025applsci-review,pages,1--35,,删除 PDF 页码范围：该刊用 article number，条目已有 eid 字段,https://doi.org/10.3390/app15179354
+ju2026arxiv-instruction,eprint,2601.21667,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+ju2026arxiv-instruction,eprinttype,arXiv,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+ju2026arxiv-instruction,primaryclass,cs.RO,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+ju2026arxiv-instruction,doi,10.48550/arXiv.2601.21667,,预印本无正式出版 DOI，避免与 arXiv 标识重复,arXiv API
+ju2026arxiv-mustmm,eprint,2610.21429,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+ju2026arxiv-mustmm,eprinttype,arXiv,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+ju2026arxiv-mustmm,primaryclass,cs.RO,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+ju2026arxiv-mustmm,doi,10.48550/arXiv.2610.21429,,预印本无正式出版 DOI，避免与 arXiv 标识重复,arXiv API
+kim2021arxiv-sgolam,eprint,2110.07171,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+kim2021arxiv-sgolam,eprinttype,arXiv,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+kim2021arxiv-sgolam,primaryclass,cs.CV,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+kim2021arxiv-sgolam,doi,10.48550/arXiv.2110.07171,,预印本无正式出版 DOI，避免与 arXiv 标识重复,arXiv API
+king2021applacoust-audiovisual,pages,1--13,,删除 PDF 页码范围：该刊用 article number，条目已有 eid 字段,https://doi.org/10.1016/j.apacoust.2020.107674
+kolve2017arxiv-ai2thor,eprint,1712.05474,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+kolve2017arxiv-ai2thor,eprinttype,arXiv,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+kolve2017arxiv-ai2thor,primaryclass,cs.CV,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+kolve2017arxiv-ai2thor,doi,10.48550/arXiv.1712.05474,,预印本无正式出版 DOI，避免与 arXiv 标识重复,arXiv API
+krantz2020eccv-beyond,publisher,Springer International Publishing,Springer,同一出版商的两种写法合并,Crossref publisher: Springer International Publishing
+krantz2022eccv-sim2sim,publisher,Springer Nature Switzerland,Springer,同一出版商的两种写法合并,Crossref publisher: Springer Nature Switzerland
+li2026iconip-audioguided,publisher,Springer Nature Singapore,Springer,同一出版商的两种写法合并,Crossref publisher: Springer Nature Singapore
+li2026mmsys-dssnav,publisher,Springer Science and Business Media LLC,Springer,同一出版商的两种写法合并,Crossref publisher: Springer Science and Business Media LLC
+li2026taslp-twostage,publisher,Institute of Electrical and Electronics Engineers (IEEE),IEEE,同一出版商的两种写法合并,Crossref publisher: Institute of Electrical and Electronics Engineers (IEEE)
+liang2023arxiv-neural,eprint,2309.15977,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+liang2023arxiv-neural,eprinttype,arXiv,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+liang2023arxiv-neural,primaryclass,cs.SD,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+liang2023arxiv-neural,doi,10.48550/arXiv.2309.15977,,预印本无正式出版 DOI，避免与 arXiv 标识重复,arXiv API
+lin2025tpami-navcot,publisher,Institute of Electrical and Electronics Engineers (IEEE),IEEE,同一出版商的两种写法合并,Crossref publisher: Institute of Electrical and Electronics Engineers (IEEE)
+liu2026arxiv-omniecho,eprint,2609.23407,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+liu2026arxiv-omniecho,eprinttype,arXiv,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+liu2026arxiv-omniecho,primaryclass,cs.SD,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+liu2026arxiv-omniecho,doi,10.48550/arXiv.2609.23407,,预印本无正式出版 DOI，避免与 arXiv 标识重复,arXiv API
+luo2026arxiv-sail,eprint,2609.34347,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+luo2026arxiv-sail,eprinttype,arXiv,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+luo2026arxiv-sail,primaryclass,cs.SD,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+luo2026arxiv-sail,doi,10.48550/arXiv.2609.34347,,预印本无正式出版 DOI，避免与 arXiv 标识重复,arXiv API
+magassouba2018tro-aural,publisher,Institute of Electrical and Electronics Engineers (IEEE),IEEE,同一出版商的两种写法合并,Crossref publisher: Institute of Electrical and Electronics Engineers (IEEE)
+majumder2022eccv-active,publisher,Springer Nature Switzerland,Springer,同一出版商的两种写法合并,Crossref publisher: Springer Nature Switzerland
+mao2022arxiv-generalisable,eprint,2206.00393,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+mao2022arxiv-generalisable,eprinttype,arXiv,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+mao2022arxiv-generalisable,primaryclass,cs.SD,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+mao2022arxiv-generalisable,doi,10.48550/arXiv.2206.00393,,预印本无正式出版 DOI，避免与 arXiv 标识重复,arXiv API
+mao2022arxiv-generalisable,note,,CVPR 2022 Embodied AI Workshop,arXiv 作者注释标注的研讨会,arXiv:2206.00393 comments
+pan2026arxiv-one,eprint,2609.06476,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+pan2026arxiv-one,eprinttype,arXiv,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+pan2026arxiv-one,primaryclass,cs.CV,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+pan2026arxiv-one,doi,10.48550/arXiv.2609.06476,,预印本无正式出版 DOI，避免与 arXiv 标识重复,arXiv API
+qian2020eccv-multiple,publisher,Springer International Publishing,Springer,同一出版商的两种写法合并,Crossref publisher: Springer International Publishing
+qiao2025eccv-llm,publisher,Springer Nature Switzerland,Springer,同一出版商的两种写法合并,Crossref publisher: Springer Nature Switzerland
+santos2024access-w2vseld,publisher,Institute of Electrical and Electronics Engineers (IEEE),IEEE,同一出版商的两种写法合并,Crossref publisher: Institute of Electrical and Electronics Engineers (IEEE)
+shi2023applsci-audiovisual,pages,1--14,,删除 PDF 页码范围：该刊用 article number，条目已有 eid 字段,https://doi.org/10.3390/app13106056
+shoda2026arxiv-openset,eprint,2609.07440,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+shoda2026arxiv-openset,eprinttype,arXiv,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+shoda2026arxiv-openset,primaryclass,cs.RO,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+shoda2026arxiv-openset,doi,10.48550/arXiv.2609.07440,,预印本无正式出版 DOI，避免与 arXiv 标识重复,arXiv API
+somayazulu2026ijcv-sampleefficient,publisher,Springer Science and Business Media LLC,Springer,同一出版商的两种写法合并,Crossref publisher: Springer Science and Business Media LLC
+straub2019arxiv-replica,eprint,1906.05797,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+straub2019arxiv-replica,eprinttype,arXiv,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+straub2019arxiv-replica,primaryclass,cs.CV,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+straub2019arxiv-replica,doi,10.48550/arXiv.1906.05797,,预印本无正式出版 DOI，避免与 arXiv 标识重复,arXiv API
+subedi2026arxiv-lcla,eprint,2602.07629,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+subedi2026arxiv-lcla,eprinttype,arXiv,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+subedi2026arxiv-lcla,primaryclass,cs.RO,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+subedi2026arxiv-lcla,doi,10.48550/arXiv.2602.07629,,预印本无正式出版 DOI，避免与 arXiv 标识重复,arXiv API
+szoke2019jstsp-building,publisher,Institute of Electrical and Electronics Engineers (IEEE),IEEE,同一出版商的两种写法合并,Crossref publisher: Institute of Electrical and Electronics Engineers (IEEE)
+tatiya2022arxiv-knowledgedriven,eprint,2212.11345,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+tatiya2022arxiv-knowledgedriven,eprinttype,arXiv,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+tatiya2022arxiv-knowledgedriven,primaryclass,cs.RO,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+tatiya2022arxiv-knowledgedriven,doi,10.48550/arXiv.2212.11345,,预印本无正式出版 DOI，避免与 arXiv 标识重复,arXiv API
+tong2025tvcg-multimodal,publisher,Institute of Electrical and Electronics Engineers (IEEE),IEEE,同一出版商的两种写法合并,Crossref publisher: Institute of Electrical and Electronics Engineers (IEEE)
+vasudevan2021ijcv-talk2nav,publisher,Springer Science and Business Media LLC,Springer,同一出版商的两种写法合并,Crossref publisher: Springer Science and Business Media LLC
+wang2022arxiv-find,eprint,2203.03183,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+wang2022arxiv-find,eprinttype,arXiv,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+wang2022arxiv-find,primaryclass,cs.AI,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+wang2022arxiv-find,doi,10.48550/arXiv.2203.03183,,预印本无正式出版 DOI，避免与 arXiv 标识重复,arXiv API
+wang2022jstsp-selfsupervised,publisher,Institute of Electrical and Electronics Engineers (IEEE),IEEE,同一出版商的两种写法合并,Crossref publisher: Institute of Electrical and Electronics Engineers (IEEE)
+wang2023ral-semanticagnostic,publisher,Institute of Electrical and Electronics Engineers (IEEE),IEEE,同一出版商的两种写法合并,Crossref publisher: Institute of Electrical and Electronics Engineers (IEEE)
+wang2023tim-multiple,publisher,Institute of Electrical and Electronics Engineers (IEEE),IEEE,同一出版商的两种写法合并,Crossref publisher: Institute of Electrical and Electronics Engineers (IEEE)
+wang2025arxiv-audiovisual,eprint,2512.00883,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+wang2025arxiv-audiovisual,eprinttype,arXiv,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+wang2025arxiv-audiovisual,primaryclass,cs.MM,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+wang2025arxiv-audiovisual,doi,10.48550/arXiv.2512.00883,,预印本无正式出版 DOI，避免与 arXiv 标识重复,arXiv API
+wang2025jsen-observabilityaware,publisher,Institute of Electrical and Electronics Engineers (IEEE),IEEE,同一出版商的两种写法合并,Crossref publisher: Institute of Electrical and Electronics Engineers (IEEE)
+wu2022ral-imagegoal,publisher,Institute of Electrical and Electronics Engineers (IEEE),IEEE,同一出版商的两种写法合并,Crossref publisher: Institute of Electrical and Electronics Engineers (IEEE)
+wu2026applsci-visionandlanguage,pages,1--32,,删除 PDF 页码范围：该刊用 article number，条目已有 eid 字段,https://doi.org/10.3390/app16168050
+wu2026arxiv-covnav,eprint,2610.27677,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+wu2026arxiv-covnav,eprinttype,arXiv,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+wu2026arxiv-covnav,primaryclass,cs.RO,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+wu2026arxiv-covnav,doi,10.48550/arXiv.2610.27677,,预印本无正式出版 DOI，避免与 arXiv 标识重复,arXiv API
+younes2023ral-catch,publisher,Institute of Electrical and Electronics Engineers (IEEE),IEEE,同一出版商的两种写法合并,Crossref publisher: Institute of Electrical and Electronics Engineers (IEEE)
+yuan2025icpr-exploring,publisher,Springer Nature Switzerland,Springer,同一出版商的两种写法合并,Crossref publisher: Springer Nature Switzerland
+zeng2026arxiv-listen,eprint,2608.09435,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+zeng2026arxiv-listen,eprinttype,arXiv,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+zeng2026arxiv-listen,primaryclass,cs.AI,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+zeng2026arxiv-listen,doi,10.48550/arXiv.2608.09435,,预印本无正式出版 DOI，避免与 arXiv 标识重复,arXiv API
+zerkowski2026arxiv-audioworldsim,eprint,2608.21075,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+zerkowski2026arxiv-audioworldsim,eprinttype,arXiv,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+zerkowski2026arxiv-audioworldsim,primaryclass,cs.SD,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+zerkowski2026arxiv-audioworldsim,doi,10.48550/arXiv.2608.21075,,预印本无正式出版 DOI，避免与 arXiv 标识重复,arXiv API
+zhang2026arxiv-beyond,eprint,2607.18794,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+zhang2026arxiv-beyond,eprinttype,arXiv,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+zhang2026arxiv-beyond,primaryclass,cs.RO,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
+zhang2026arxiv-beyond,doi,10.48550/arXiv.2607.18794,,预印本无正式出版 DOI，避免与 arXiv 标识重复,arXiv API
+zhang2026iconip-advancing,publisher,Springer Nature Singapore,Springer,同一出版商的两种写法合并,Crossref publisher: Springer Nature Singapore
+zhou2025eccv-navgpt2,publisher,Springer Nature Switzerland,Springer,同一出版商的两种写法合并,Crossref publisher: Springer Nature Switzerland
