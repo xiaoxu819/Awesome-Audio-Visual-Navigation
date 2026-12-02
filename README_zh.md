@@ -12,6 +12,7 @@
 
 <p>
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
+  <a href="https://github.com/xiaoxu819/Awesome-Audio-Visual-Navigation/releases/tag/v1.0.0-avn-corpus-2026"><img src="https://img.shields.io/badge/Release-v1.0.0--avn--corpus--2026-0550ae?style=flat-square" alt="Release v1.0.0"></a>
   <img src="https://img.shields.io/badge/Papers-297%20Verified%20PDFs-1f6feb?style=flat-square" alt="Papers: 297">
   <img src="https://img.shields.io/badge/Code%20%26%20Datasets-162%20Papers%20%2B%2062%20Platforms-2da44e?style=flat-square" alt="Code and Datasets">
   <img src="https://img.shields.io/badge/BibTeX-Springer%20sn--basic%20Verified-8250df?style=flat-square" alt="BibTeX Verified">
