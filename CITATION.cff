@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this curated Embodied Audio-Visual Navigation (AVN) literature corpus, normalized BibTeX library, code/dataset index, or structured evidence base in your research, please cite this repository."
+title: "Awesome-Audio-Visual-Navigation: A Curated Bilingual Literature Corpus, Normalized BibTeX, Code & Dataset Index, and Structured Evidence Base for Embodied Audio-Visual Navigation (1997-2026)"
+type: dataset
+version: "v1.0.0-avn-corpus-2026"
+date-released: "2026-12-02"
+license: CC-BY-4.0
+repository-code: "https://github.com/xiaoxu819/Awesome-Audio-Visual-Navigation"
+url: "https://github.com/xiaoxu819/Awesome-Audio-Visual-Navigation"
+authors:
+  - name: "xiaoxu819 (Awesome-Audio-Visual-Navigation Maintainers)"
+keywords:
+  - audio-visual navigation
+  - embodied ai
+  - spatial audio
+  - robot audition
+  - soundspaces
+  - multimodal navigation
+  - vision-and-language navigation
+  - bibtex
+  - literature corpus
+  - reproducible survey resources
+abstract: >-
+  A curated, reproducible, bilingual (English/Chinese) open research resource repository
+  for Embodied Audio-Visual Navigation (AVN), locked at the 2026-11-25 corpus cutoff.
+  It integrates 297 full-text-verified papers spanning 1997-2026 across six thematic
+  categories (A-F), a Crossref/arXiv-verified normalized BibTeX library compiled with
+  zero warnings under Springer Nature sn-basic, 607 official paper access links, 191
+  verified open-source code/project URLs across 162 papers, 62 simulators/datasets/benchmarks
+  (G01-G62), a 3-round structured evidence base (P001-P297), and interactive bilingual
+  deep-read reports for six foundational AVN papers.

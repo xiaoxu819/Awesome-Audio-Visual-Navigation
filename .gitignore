@@ -1,0 +1,48 @@
+# OS & Editor temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+*.bak
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Python & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.log
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.out
+*.synctex.gz
+*.toc
+
+# Defense-in-depth: strictly ignore internal pipelines, caches & unpublished drafts
+avnav_bib_pipeline/
+e2e_tests/
+_r1_drafts/
+*完整投稿版*
+*成稿*
+*合稿*
+*终审报告*
+*修改报告*
+*交接卡*
+*Handover*
+*详细提纲*
+*提示词*
+*Codex*
+*Gemini严格*
+avnav_references.bib
+avnav_references_completed.bib
