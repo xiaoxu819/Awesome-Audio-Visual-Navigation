@@ -38,10 +38,10 @@ Derived directly from Section **H.6 (Figure H.3)** and per-entry primary tags (`
 | Experimental Modality Tag (`具身视听导航文献集`) | Papers / 篇数 | Paper IDs |
 |---|---:|---|
 | `仿` | **39** | `A01, A02, A03, A04, A06, A07, A08, A09, A10, A11, A12, A13, A14, A15, A16, A17, A18, A20, A21, A22, A23, A24, A25, A26, A27, A28, A29, A30, A31, A34, A35, A38, A39, A41, A42, A43, A44, A45, A46` |
-| `仿、实录` | **2** | `A05, A19` |
+| `仿、实录` | **2** | `A05, A19` *(Note: `A05` is Tier 4 with FRL measured RIRs; `A19` BeDAViN records dry sound clips for modified synthetic SoundSpaces rendering and is classified as Tier 5 under R3 physical execution coding)* |
 | `仿、闭环` | **2** | `A33, A37` |
 | `闭环` | **1** | `A32` |
 | `仿、实测RIR、闭环` | **1** | `A36` |
-| `实录、重放` | **1** | `A40` |
+| `实录、重放` | **1** | `A40` *(Tier 3: offline FOA virtual replay + App. Fig. 20 qualitative robot demo)* |
 
-- **Evidence Quality Grade Distribution (A01–A46)**: `E1` (peer-reviewed, fully verified protocol & primary tables): **4** · `E2` (peer-reviewed, verified full text): **33** · `E3` (preprint / unrefereed or supplementary protocol): **9**.
+- **R3 Orthogonal Evidence Grade Distribution (`A01–A46`)**: `E1` (formally published, full-text & protocol verified): **36** · `E3a` (unreviewed preprints): **8** (`A07, A10, A38, A40, A43, A44, A45, A46`) · `E3b` (accepted forthcoming manuscripts): **2** (`A27, A41`). *(Note: Early Round-1 preliminary tagging graded 4/33/9 prior to full-text table/protocol verification in R2/ESM Table S2).*

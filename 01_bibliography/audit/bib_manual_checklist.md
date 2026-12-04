@@ -8,7 +8,7 @@
 # 视听导航综述 BibTeX 引用映射核对报告与待人工校验清单
 
 - **生成时间 (UTC)**: `2026-11-27T13:28:39Z`
-- **文献源目录**: `05_papers_corpus_pdf/`
+- **文献源**: 本地核验 297 篇锁定语料（`P001–P297`，公开仓库仅托管元数据与 BibTeX）
 - **合并 BibTeX 文件**: `01_bibliography/avnav_references_normalized.bib (initial build)`
 - **核对报告文件**: `01_bibliography/audit/bib_manual_checklist.md`
 

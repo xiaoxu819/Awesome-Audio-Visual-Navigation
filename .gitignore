@@ -29,6 +29,9 @@ __pycache__/
 *.synctex.gz
 *.toc
 
+# Third-party copyrighted PDFs are strictly excluded from public version control
+*.pdf
+
 # Defense-in-depth: strictly ignore internal pipelines, caches & unpublished drafts
 avnav_bib_pipeline/
 e2e_tests/

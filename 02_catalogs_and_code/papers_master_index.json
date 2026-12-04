@@ -31,16 +31,17 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "E2",
+      "evidence_level": "E1",
       "primary_mechanism": "声学定位",
       "primary_diagnosis": "方位歧义",
       "task_type": "静态声目标",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/001_A01_gan2020icra-look.pdf",
-      "pdf_size_mb": 1.16,
       "topics": [
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "002",
@@ -71,17 +72,18 @@
       "g_refs": [
         "G01"
       ],
-      "evidence_level": "E2",
+      "evidence_level": "E1",
       "primary_mechanism": "基准与评测",
       "primary_diagnosis": "协议与泛化",
       "task_type": "静态声目标",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/002_A02_chen2020eccv-soundspaces.pdf",
-      "pdf_size_mb": 15.74,
       "topics": [
         "soundspaces",
         "multimodal-fusion"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "003",
@@ -113,17 +115,18 @@
       "g_refs": [
         "G11"
       ],
-      "evidence_level": "E2",
+      "evidence_level": "E1",
       "primary_mechanism": "规划与控制",
       "primary_diagnosis": "路径与验收",
       "task_type": "静态声目标",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/003_A03_chen2021iclr-set.pdf",
-      "pdf_size_mb": 1.46,
       "topics": [
         "waypoint-prediction",
         "reinforcement-learning"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "004",
@@ -159,11 +162,12 @@
       "primary_diagnosis": "静音与时效",
       "task_type": "间歇语义目标",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/004_A04_chen2021cvpr-semantic.pdf",
-      "pdf_size_mb": 1.36,
       "topics": [
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "005",
@@ -196,17 +200,18 @@
       "g_refs": [
         "G02"
       ],
-      "evidence_level": "E2",
+      "evidence_level": "E1",
       "primary_mechanism": "基准与评测",
       "primary_diagnosis": "部署域差",
       "task_type": "平台或预测",
       "exp_modality": "仿、实录",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/005_A05_chen2022neurips-soundspaces.pdf",
-      "pdf_size_mb": 1.73,
       "topics": [
         "soundspaces",
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "006",
@@ -242,11 +247,12 @@
       "primary_diagnosis": "静音与时效",
       "task_type": "间歇语义目标",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/006_A06_zeng2026cvpr-semantic.pdf",
-      "pdf_size_mb": 2.0,
       "topics": [
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "007",
@@ -273,17 +279,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "E3",
+      "evidence_level": "E3a",
       "primary_mechanism": "声学语义",
       "primary_diagnosis": "身份与干扰",
       "task_type": "间歇语义目标",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/007_A07_tatiya2022arxiv-knowledgedriven.pdf",
-      "pdf_size_mb": 4.21,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "preprint",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "008",
@@ -310,17 +317,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "E2",
+      "evidence_level": "E1",
       "primary_mechanism": "融合与校准",
       "primary_diagnosis": "模态失配",
       "task_type": "移动声目标",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/008_A08_yu2022bmvc-pay.pdf",
-      "pdf_size_mb": 10.97,
       "topics": [
         "multimodal-fusion",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "009",
@@ -351,17 +359,18 @@
         "https://github.com/yyf17/SAAVN"
       ],
       "g_refs": [],
-      "evidence_level": "E2",
+      "evidence_level": "E1",
       "primary_mechanism": "基准与评测",
       "primary_diagnosis": "身份与干扰",
       "task_type": "目标加干扰",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/009_A09_yu2022iclr-sound.pdf",
-      "pdf_size_mb": 4.16,
       "topics": [
         "multimodal-fusion",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "010",
@@ -392,17 +401,18 @@
       "g_refs": [
         "G10"
       ],
-      "evidence_level": "E3",
+      "evidence_level": "E3a",
       "primary_mechanism": "声学语义",
       "primary_diagnosis": "协议与泛化",
       "task_type": "静态声目标",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/010_A10_mao2022arxiv-generalisable.pdf",
-      "pdf_size_mb": 0.41,
       "topics": [
         "multimodal-fusion",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "preprint",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "011",
@@ -432,16 +442,17 @@
       "g_refs": [
         "G06"
       ],
-      "evidence_level": "E2",
+      "evidence_level": "E1",
       "primary_mechanism": "声学定位",
       "primary_diagnosis": "身份与干扰",
       "task_type": "移动声目标",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/011_A11_younes2023ral-catch.pdf",
-      "pdf_size_mb": 0.95,
       "topics": [
         "dynamic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "012",
@@ -466,17 +477,18 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "E2",
+      "evidence_level": "E1",
       "primary_mechanism": "声学语义",
       "primary_diagnosis": "协议与泛化",
       "task_type": "静态声目标",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/012_A12_wang2023ral-semanticagnostic.pdf",
-      "pdf_size_mb": 2.12,
       "topics": [
         "semantic-avnav",
         "sim2real"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "013",
@@ -501,17 +513,18 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "E2",
+      "evidence_level": "E1",
       "primary_mechanism": "规划与控制",
       "primary_diagnosis": "路径与验收",
       "task_type": "多目标或长程",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/013_A13_kondoh2023iros-multigoal.pdf",
-      "pdf_size_mb": 1.94,
       "topics": [
         "dynamic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "014",
@@ -545,12 +558,13 @@
       "primary_diagnosis": "路径与验收",
       "task_type": "静态声目标",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/014_A14_chen2023iccv-omnidirectional.pdf",
-      "pdf_size_mb": 3.22,
       "topics": [
         "multimodal-fusion",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "015",
@@ -577,17 +591,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "E2",
+      "evidence_level": "E1",
       "primary_mechanism": "规划与控制",
       "primary_diagnosis": "路径与验收",
       "task_type": "静态声目标",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/015_A15_zhang2026iconip-advancing.pdf",
-      "pdf_size_mb": 1.55,
       "topics": [
         "multimodal-fusion",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "016",
@@ -612,17 +627,18 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "E2",
+      "evidence_level": "E1",
       "primary_mechanism": "融合与校准",
       "primary_diagnosis": "协议与泛化",
       "task_type": "静态声目标",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/016_A16_wang2025icvrv-audioguided.pdf",
-      "pdf_size_mb": 0.55,
       "topics": [
         "multimodal-fusion",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "017",
@@ -651,17 +667,18 @@
         "https://github.com/zzzmmm-svg/DMTF"
       ],
       "g_refs": [],
-      "evidence_level": "E2",
+      "evidence_level": "E1",
       "primary_mechanism": "融合与校准",
       "primary_diagnosis": "模态失配",
       "task_type": "静态声目标",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/017_A17_yu2025ecai-dynamic.pdf",
-      "pdf_size_mb": 1.53,
       "topics": [
         "multimodal-fusion",
         "dynamic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "018",
@@ -686,16 +703,17 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "E2",
+      "evidence_level": "E1",
       "primary_mechanism": "融合与校准",
       "primary_diagnosis": "静音与时效",
       "task_type": "静态声目标",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/018_A18_zhang2025smc-iterative.pdf",
-      "pdf_size_mb": 1.27,
       "topics": [
         "multimodal-fusion"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "019",
@@ -732,12 +750,13 @@
       "primary_diagnosis": "身份与干扰",
       "task_type": "目标加干扰",
       "exp_modality": "仿、实录",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/019_A19_shi2025aaai-audiovisual.pdf",
-      "pdf_size_mb": 1.77,
       "topics": [
         "dataset-benchmark",
         "dynamic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "020",
@@ -764,16 +783,17 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "E2",
+      "evidence_level": "E1",
       "primary_mechanism": "记忆",
       "primary_diagnosis": "协议与泛化",
       "task_type": "静态声目标",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/020_A20_wang2026smc-hybrid.pdf",
-      "pdf_size_mb": 2.1,
       "topics": [
         "multimodal-fusion"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "021",
@@ -798,16 +818,17 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "E2",
+      "evidence_level": "E1",
       "primary_mechanism": "融合与校准",
       "primary_diagnosis": "模态失配",
       "task_type": "静态声目标",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/021_A21_zhou2026ijcnn-audio.pdf",
-      "pdf_size_mb": 1.23,
       "topics": [
         "multimodal-fusion"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "022",
@@ -834,17 +855,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "E2",
+      "evidence_level": "E1",
       "primary_mechanism": "融合与校准",
       "primary_diagnosis": "模态失配",
       "task_type": "静态声目标",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/022_A22_li2026iconip-audioguided.pdf",
-      "pdf_size_mb": 1.0,
       "topics": [
         "multimodal-fusion",
         "dynamic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "023",
@@ -871,17 +893,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "E2",
+      "evidence_level": "E1",
       "primary_mechanism": "记忆",
       "primary_diagnosis": "静音与时效",
       "task_type": "静态声目标",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/023_A23_liu2026smc-ctan.pdf",
-      "pdf_size_mb": 0.97,
       "topics": [
         "multimodal-fusion",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "024",
@@ -908,17 +931,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "E2",
+      "evidence_level": "E1",
       "primary_mechanism": "融合与校准",
       "primary_diagnosis": "模态失配",
       "task_type": "静态声目标",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/024_A24_li2026mmsys-dssnav.pdf",
-      "pdf_size_mb": 1.44,
       "topics": [
         "reinforcement-learning",
         "multimodal-fusion"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "025",
@@ -943,17 +967,18 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "E2",
+      "evidence_level": "E1",
       "primary_mechanism": "融合与校准",
       "primary_diagnosis": "协议与泛化",
       "task_type": "静态声目标",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/025_A25_li2026ijcnn-generalizable.pdf",
-      "pdf_size_mb": 1.82,
       "topics": [
         "multimodal-fusion",
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "026",
@@ -978,17 +1003,18 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "E2",
+      "evidence_level": "E1",
       "primary_mechanism": "融合与校准",
       "primary_diagnosis": "模态失配",
       "task_type": "静态声目标",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/026_A26_liu2026ijcnn-reliabilityaware.pdf",
-      "pdf_size_mb": 1.08,
       "topics": [
         "multimodal-fusion",
         "sim2real"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "027",
@@ -1015,17 +1041,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "E3",
+      "evidence_level": "E3b",
       "primary_mechanism": "融合与校准",
       "primary_diagnosis": "模态失配",
       "task_type": "静态声目标",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/027_A27_wang2026cvm-residual.pdf",
-      "pdf_size_mb": 0.92,
       "topics": [
         "multimodal-fusion",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "accepted (forth.)",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "028",
@@ -1050,16 +1077,17 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "E2",
+      "evidence_level": "E1",
       "primary_mechanism": "融合与校准",
       "primary_diagnosis": "方位歧义",
       "task_type": "静态声目标",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/028_A28_wu2026ijcnn-spatialaware.pdf",
-      "pdf_size_mb": 0.95,
       "topics": [
         "multimodal-fusion"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "029",
@@ -1086,17 +1114,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "E2",
+      "evidence_level": "E1",
       "primary_mechanism": "规划与控制",
       "primary_diagnosis": "路径与验收",
       "task_type": "静态声目标",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/029_A29_wu2026smc-transformerbased.pdf",
-      "pdf_size_mb": 1.02,
       "topics": [
         "multimodal-fusion",
         "dynamic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "030",
@@ -1121,17 +1150,18 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "E2",
+      "evidence_level": "E1",
       "primary_mechanism": "融合与校准",
       "primary_diagnosis": "协议与泛化",
       "task_type": "移动声目标",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/030_A30_li2026taslp-twostage.pdf",
-      "pdf_size_mb": 1.75,
       "topics": [
         "multimodal-fusion",
         "dynamic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "031",
@@ -1163,17 +1193,18 @@
       "g_refs": [
         "G16"
       ],
-      "evidence_level": "E2",
+      "evidence_level": "E1",
       "primary_mechanism": "交互与预测",
       "primary_diagnosis": "静音与时效",
       "task_type": "间歇语义目标",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/031_A31_paul2022neurips-avlen.pdf",
-      "pdf_size_mb": 4.35,
       "topics": [
         "embodied-ai",
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "032",
@@ -1198,17 +1229,18 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "E2",
+      "evidence_level": "E1",
       "primary_mechanism": "规划与控制",
       "primary_diagnosis": "静音与时效",
       "task_type": "间歇语义目标",
       "exp_modality": "闭环",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/032_A32_singh2023petra-sporadic.pdf",
-      "pdf_size_mb": 2.73,
       "topics": [
         "dynamic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T1",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "033",
@@ -1238,17 +1270,18 @@
       "g_refs": [
         "G09"
       ],
-      "evidence_level": "E2",
+      "evidence_level": "E1",
       "primary_mechanism": "交互与预测",
       "primary_diagnosis": "身份与干扰",
       "task_type": "异构提示或交互",
       "exp_modality": "仿、闭环",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/033_A33_huang2024iser-audio.pdf",
-      "pdf_size_mb": 5.06,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T1",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "034",
@@ -1275,17 +1308,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "E2",
+      "evidence_level": "E1",
       "primary_mechanism": "交互与预测",
       "primary_diagnosis": "身份与干扰",
       "task_type": "间歇语义目标",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/034_A34_liu2024aaai-caven.pdf",
-      "pdf_size_mb": 8.31,
       "topics": [
         "dynamic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "035",
@@ -1314,16 +1348,17 @@
         "https://rila-savn.github.io/RILA"
       ],
       "g_refs": [],
-      "evidence_level": "E2",
+      "evidence_level": "E1",
       "primary_mechanism": "交互与预测",
       "primary_diagnosis": "协议与泛化",
       "task_type": "间歇语义目标",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/035_A35_yang2024cvpr-rila.pdf",
-      "pdf_size_mb": 1.92,
       "topics": [
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "036",
@@ -1352,17 +1387,18 @@
       "g_refs": [
         "G17"
       ],
-      "evidence_level": "E2",
+      "evidence_level": "E1",
       "primary_mechanism": "规划与控制",
       "primary_diagnosis": "部署域差",
       "task_type": "静态声目标",
       "exp_modality": "仿、实测RIR、闭环",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/036_A36_chen2024iros-sim2real.pdf",
-      "pdf_size_mb": 2.18,
       "topics": [
         "sim2real",
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T1",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "037",
@@ -1391,17 +1427,18 @@
       "g_refs": [
         "G13"
       ],
-      "evidence_level": "E2",
+      "evidence_level": "E1",
       "primary_mechanism": "规划与控制",
       "primary_diagnosis": "部署域差",
       "task_type": "静态声目标",
       "exp_modality": "仿、闭环",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/037_A37_kang2026roman-bcnav.pdf",
-      "pdf_size_mb": 3.56,
       "topics": [
         "reinforcement-learning",
         "sim2real"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T1",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "038",
@@ -1428,17 +1465,18 @@
       "g_refs": [
         "G15"
       ],
-      "evidence_level": "E3",
+      "evidence_level": "E3a",
       "primary_mechanism": "规划与控制",
       "primary_diagnosis": "路径与验收",
       "task_type": "多目标或长程",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/038_A38_chen2026arxiv-lhavln.pdf",
-      "pdf_size_mb": 10.9,
       "topics": [
         "dataset-benchmark",
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "preprint",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "039",
@@ -1468,17 +1506,18 @@
         "https://github.com/felixfjg/NaVLA"
       ],
       "g_refs": [],
-      "evidence_level": "E2",
+      "evidence_level": "E1",
       "primary_mechanism": "交互与预测",
       "primary_diagnosis": "身份与干扰",
       "task_type": "异构提示或交互",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/039_A39_fan2026aaai-navla2.pdf",
-      "pdf_size_mb": 1.45,
       "topics": [
         "multimodal-fusion",
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "040",
@@ -1508,17 +1547,18 @@
       "g_refs": [
         "G12"
       ],
-      "evidence_level": "E3",
+      "evidence_level": "E3a",
       "primary_mechanism": "基准与评测",
       "primary_diagnosis": "部署域差",
       "task_type": "异构提示或交互",
       "exp_modality": "实录、重放",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/040_A40_liu2026arxiv-omniecho.pdf",
-      "pdf_size_mb": 30.58,
       "topics": [
         "embodied-ai",
         "multimodal-fusion"
-      ]
+      ],
+      "pub_status": "preprint",
+      "physical_tier": "T3",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "041",
@@ -1549,16 +1589,17 @@
       "g_refs": [
         "G14"
       ],
-      "evidence_level": "E2",
+      "evidence_level": "E3b",
       "primary_mechanism": "交互与预测",
       "primary_diagnosis": "协议与泛化",
       "task_type": "间歇语义目标",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/041_A41_ye2026neurips-raonav.pdf",
-      "pdf_size_mb": 2.56,
       "topics": [
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "accepted (forth.)",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "042",
@@ -1583,16 +1624,17 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "E2",
+      "evidence_level": "E1",
       "primary_mechanism": "记忆",
       "primary_diagnosis": "静音与时效",
       "task_type": "间歇语义目标",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/042_A42_zheng2026acmmm-soundless.pdf",
-      "pdf_size_mb": 5.0,
       "topics": [
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "043",
@@ -1617,17 +1659,18 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "E3",
+      "evidence_level": "E3a",
       "primary_mechanism": "交互与预测",
       "primary_diagnosis": "路径与验收",
       "task_type": "平台或预测",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/043_A43_wang2025arxiv-audiovisual.pdf",
-      "pdf_size_mb": 12.44,
       "topics": [
         "multimodal-fusion",
         "dataset-benchmark"
-      ]
+      ],
+      "pub_status": "preprint",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "044",
@@ -1652,17 +1695,18 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "E3",
+      "evidence_level": "E3a",
       "primary_mechanism": "规划与控制",
       "primary_diagnosis": "路径与验收",
       "task_type": "事件触发",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/044_A44_ju2026arxiv-instruction.pdf",
-      "pdf_size_mb": 6.79,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "preprint",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "045",
@@ -1687,17 +1731,18 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "E3",
+      "evidence_level": "E3a",
       "primary_mechanism": "记忆",
       "primary_diagnosis": "路径与验收",
       "task_type": "事件触发",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/045_A45_ju2026arxiv-mustmm.pdf",
-      "pdf_size_mb": 17.34,
       "topics": [
         "embodied-ai",
         "dataset-benchmark"
-      ]
+      ],
+      "pub_status": "preprint",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "046",
@@ -1722,17 +1767,18 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "E3",
+      "evidence_level": "E3a",
       "primary_mechanism": "交互与预测",
       "primary_diagnosis": "身份与干扰",
       "task_type": "事件触发",
       "exp_modality": "仿",
-      "local_pdf_path": "05_papers_corpus_pdf/A_core_avn/046_A46_guo2026arxiv-audiovisual.pdf",
-      "pdf_size_mb": 5.4,
       "topics": [
         "multimodal-fusion",
         "dataset-benchmark"
-      ]
+      ],
+      "pub_status": "preprint",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "047",
@@ -1759,17 +1805,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/047_B01_wang1997jrsj-mobile.pdf",
-      "pdf_size_mb": 4.79,
       "topics": [
         "sim2real",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T2",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "048",
@@ -1794,16 +1841,17 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/048_B02_li2002icra-linear.pdf",
-      "pdf_size_mb": 0.38,
       "topics": [
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "ESM-only"
     },
     {
       "seq": "049",
@@ -1828,16 +1876,17 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/049_B03_andersson2004icra-robot.pdf",
-      "pdf_size_mb": 0.67,
       "topics": [
         "dynamic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T1",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "050",
@@ -1862,17 +1911,18 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/050_B04_valin2003iros-robust.pdf",
-      "pdf_size_mb": 0.59,
       "topics": [
         "sim2real",
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T3",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "051",
@@ -1901,16 +1951,17 @@
       "g_refs": [
         "G34"
       ],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/051_B05_nakadai2010advrob-design.pdf",
-      "pdf_size_mb": 1.75,
       "topics": [
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "052",
@@ -1935,17 +1986,18 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/052_B06_luo2010iecon-human.pdf",
-      "pdf_size_mb": 0.86,
       "topics": [
         "dynamic-avnav",
         "sim2real"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T3",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "053",
@@ -1970,17 +2022,18 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/053_B07_uchiyama2010robotica-sound.pdf",
-      "pdf_size_mb": 0.91,
       "topics": [
         "dynamic-avnav",
         "sim2real"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T1",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "054",
@@ -2007,16 +2060,17 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/054_B08_song2011sensors-olfaction.pdf",
-      "pdf_size_mb": 0.74,
       "topics": [
         "sim2real"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T1",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "055",
@@ -2041,17 +2095,18 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/055_B09_narang2014smc-auditoryaware.pdf",
-      "pdf_size_mb": 0.39,
       "topics": [
         "sim2real",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T1",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "056",
@@ -2076,17 +2131,18 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/056_B10_evers2016icassp-acoustic.pdf",
-      "pdf_size_mb": 0.15,
       "topics": [
         "acoustic-simulation",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "057",
@@ -2113,17 +2169,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/057_B11_nguyen2016iros-localizing.pdf",
-      "pdf_size_mb": 1.35,
       "topics": [
         "dynamic-avnav",
         "sim2real"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "058",
@@ -2150,16 +2207,17 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/058_B12_odo2017jrm-active.pdf",
-      "pdf_size_mb": 0.99,
       "topics": [
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T2",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "059",
@@ -2186,17 +2244,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/059_B13_evers2018taslp-acoustic.pdf",
-      "pdf_size_mb": 5.52,
       "topics": [
         "acoustic-simulation",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "060",
@@ -2224,17 +2283,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/060_B14_magassouba2018tro-aural.pdf",
-      "pdf_size_mb": 1.75,
       "topics": [
         "embodied-ai",
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T1",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "061",
@@ -2259,16 +2319,17 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/061_B15_schymura2018icassp-potentialfieldbased.pdf",
-      "pdf_size_mb": 0.25,
       "topics": [
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "062",
@@ -2293,16 +2354,17 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/062_B16_gala2019jirs-realtime.pdf",
-      "pdf_size_mb": 1.01,
       "topics": [
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T3",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "063",
@@ -2333,16 +2395,17 @@
       "g_refs": [
         "G47"
       ],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/063_B17_wang2019iros-audiovisual.pdf",
-      "pdf_size_mb": 4.31,
       "topics": [
         "dataset-benchmark"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "064",
@@ -2367,16 +2430,17 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/064_B18_jin2020ccdc-endtoend.pdf",
-      "pdf_size_mb": 0.43,
       "topics": [
         "sim2real"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "ESM-only"
     },
     {
       "seq": "065",
@@ -2401,17 +2465,18 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/065_B19_wang2021icra-gccphat.pdf",
-      "pdf_size_mb": 4.78,
       "topics": [
         "acoustic-simulation",
         "multimodal-fusion"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "066",
@@ -2438,17 +2503,18 @@
         "https://github.com/LCAV/audioROS"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/066_B20_dumbgen2023ral-blind.pdf",
-      "pdf_size_mb": 7.3,
       "topics": [
         "embodied-ai",
         "sim2real"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T2",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "067",
@@ -2473,17 +2539,18 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/067_B21_hu2023tits-acoustic.pdf",
-      "pdf_size_mb": 1.29,
       "topics": [
         "dynamic-avnav",
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T3",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "068",
@@ -2508,17 +2575,18 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/068_B22_wang2023tim-multiple.pdf",
-      "pdf_size_mb": 2.4,
       "topics": [
         "acoustic-simulation",
         "dynamic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T1",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "069",
@@ -2546,17 +2614,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/069_B23_li2012caaitis-survey.pdf",
-      "pdf_size_mb": 1.99,
       "topics": [
         "acoustic-simulation",
         "dataset-benchmark"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "070",
@@ -2581,17 +2650,18 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/070_B24_rascon2018jasael-acoustic.pdf",
-      "pdf_size_mb": 0.77,
       "topics": [
         "dataset-benchmark",
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "071",
@@ -2616,17 +2686,18 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/071_B25_michaud2020iros-3d.pdf",
-      "pdf_size_mb": 2.38,
       "topics": [
         "acoustic-simulation",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T2",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "072",
@@ -2651,16 +2722,17 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/072_B26_king2021applacoust-audiovisual.pdf",
-      "pdf_size_mb": 4.3,
       "topics": [
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "073",
@@ -2685,16 +2757,17 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/073_B27_masuyama2020iros-selfsupervised.pdf",
-      "pdf_size_mb": 5.06,
       "topics": [
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "074",
@@ -2723,17 +2796,18 @@
       "g_refs": [
         "G40"
       ],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/074_B28_evers2020taslp-locata.pdf",
-      "pdf_size_mb": 6.15,
       "topics": [
         "dynamic-avnav",
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "075",
@@ -2760,17 +2834,18 @@
         "https://gamma.umd.edu/researchdirections/sound/avdme"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/075_B29_wilson2022iros-audiovisual.pdf",
-      "pdf_size_mb": 4.52,
       "topics": [
         "multimodal-fusion",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "076",
@@ -2799,17 +2874,18 @@
         "https://github.com/ZhanboShiSE/AV-SSLT"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/076_B30_shi2023applsci-audiovisual.pdf",
-      "pdf_size_mb": 2.54,
       "topics": [
         "dynamic-avnav",
         "sim2real"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T1",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "077",
@@ -2837,17 +2913,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/077_B31_dalmas2024electronics-review.pdf",
-      "pdf_size_mb": 2.35,
       "topics": [
         "dataset-benchmark",
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "078",
@@ -2878,17 +2955,18 @@
       "g_refs": [
         "G20"
       ],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/078_B32_jain2025corl-anavi.pdf",
-      "pdf_size_mb": 14.15,
       "topics": [
         "dataset-benchmark",
         "waypoint-prediction"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T3",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "079",
@@ -2915,17 +2993,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/079_B33_jalayer2025applsci-review.pdf",
-      "pdf_size_mb": 14.42,
       "topics": [
         "dataset-benchmark",
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "080",
@@ -2952,17 +3031,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E3a",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/080_B34_lei2026preprints-embodied.pdf",
-      "pdf_size_mb": 19.48,
       "topics": [
         "embodied-ai",
         "dataset-benchmark"
-      ]
+      ],
+      "pub_status": "preprint",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "081",
@@ -2987,17 +3067,18 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E3a",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/081_B35_hong2026arxiv-skyear.pdf",
-      "pdf_size_mb": 0.95,
       "topics": [
         "sim2real",
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "preprint",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "082",
@@ -3025,17 +3106,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/082_B36_chen2026jdap-sound.pdf",
-      "pdf_size_mb": 2.03,
       "topics": [
         "dataset-benchmark",
         "dynamic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "083",
@@ -3063,16 +3145,17 @@
         "https://datadryad.org/dataset/doi:10.5061/dryad.f1vhhmh9z"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/083_B37_velmurugan2026scirobotics-milliwatt.pdf",
-      "pdf_size_mb": 31.32,
       "topics": [
         "sim2real"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T1",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "084",
@@ -3103,17 +3186,18 @@
       "g_refs": [
         "G62"
       ],
-      "evidence_level": "",
+      "evidence_level": "E3a",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/084_B38_shoda2026arxiv-openset.pdf",
-      "pdf_size_mb": 15.66,
       "topics": [
         "sim2real",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "preprint",
+      "physical_tier": "T3",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "085",
@@ -3140,16 +3224,17 @@
         "https://github.com/york1to/cross-power-is-all-you-need"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/085_B39_kang2026interspeech-what.pdf",
-      "pdf_size_mb": 0.71,
       "topics": [
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "086",
@@ -3178,17 +3263,18 @@
       "g_refs": [
         "G62"
       ],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/B_robot_audition/086_B40_wang2025jsen-observabilityaware.pdf",
-      "pdf_size_mb": 4.34,
       "topics": [
         "acoustic-simulation",
         "multimodal-fusion"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T1",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "087",
@@ -3217,17 +3303,18 @@
       "g_refs": [
         "G39"
       ],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/087_C01_szoke2019jstsp-building.pdf",
-      "pdf_size_mb": 0.67,
       "topics": [
         "dataset-benchmark",
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "088",
@@ -3256,16 +3343,17 @@
       "g_refs": [
         "G32"
       ],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/088_C02_scheibler2018icassp-pyroomacoustics.pdf",
-      "pdf_size_mb": 2.01,
       "topics": [
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "089",
@@ -3294,16 +3382,17 @@
         "https://pedro-morgado.github.io/spatialaudiogen"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/089_C03_morgado2018neurips-selfsupervised.pdf",
-      "pdf_size_mb": 4.26,
       "topics": [
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "090",
@@ -3330,17 +3419,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/090_C04_cmejla2021eusipco-mirage.pdf",
-      "pdf_size_mb": 2.99,
       "topics": [
         "dataset-benchmark",
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "091",
@@ -3369,16 +3459,17 @@
       "g_refs": [
         "G33"
       ],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/091_C05_diazguerra2021mtap-gpurir.pdf",
-      "pdf_size_mb": 0.7,
       "topics": [
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "092",
@@ -3405,16 +3496,17 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/092_C06_purushwalkam2021iccv-audiovisual.pdf",
-      "pdf_size_mb": 6.8,
       "topics": [
         "waypoint-prediction"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "093",
@@ -3445,17 +3537,18 @@
       "g_refs": [
         "G37"
       ],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/093_C07_dicarlo2021eurasipjasmp-dechorate.pdf",
-      "pdf_size_mb": 3.05,
       "topics": [
         "dataset-benchmark",
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "094",
@@ -3480,16 +3573,17 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/094_C08_lin2021aaai-exploiting.pdf",
-      "pdf_size_mb": 0.68,
       "topics": [
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "095",
@@ -3516,16 +3610,17 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/095_C09_rachavarapu2021iccv-localize.pdf",
-      "pdf_size_mb": 4.1,
       "topics": [
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "096",
@@ -3554,17 +3649,18 @@
       "g_refs": [
         "G38"
       ],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/096_C10_koyama2021waspaa-meshrir.pdf",
-      "pdf_size_mb": 6.92,
       "topics": [
         "dataset-benchmark",
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "097",
@@ -3591,17 +3687,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/097_C11_xu2021cvpr-visually.pdf",
-      "pdf_size_mb": 2.34,
       "topics": [
         "acoustic-simulation",
         "sim2real"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "098",
@@ -3628,16 +3725,17 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/098_C12_luo2022neurips-neural.pdf",
-      "pdf_size_mb": 2.57,
       "topics": [
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "099",
@@ -3664,16 +3762,17 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/099_C13_chen2022cvpr-visual.pdf",
-      "pdf_size_mb": 9.39,
       "topics": [
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "100",
@@ -3702,17 +3801,18 @@
         "https://anton-jeran.github.io/AVRIR"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/100_C14_ratnarajah2024cvpr-avrir.pdf",
-      "pdf_size_mb": 10.17,
       "topics": [
         "acoustic-simulation",
         "multimodal-fusion"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "101",
@@ -3739,16 +3839,17 @@
         "https://liangsusan-git.github.io/project/nacf"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E3a",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/101_C15_liang2023arxiv-neural.pdf",
-      "pdf_size_mb": 1.98,
       "topics": [
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "preprint",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "102",
@@ -3777,16 +3878,17 @@
         "https://github.com/facebookresearch/visual-acoustic-matching"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/102_C16_somayazulu2023neurips-selfsupervised.pdf",
-      "pdf_size_mb": 5.14,
       "topics": [
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "103",
@@ -3817,17 +3919,18 @@
       "g_refs": [
         "G46"
       ],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/103_C17_sarabia2023interspeech-spatial.pdf",
-      "pdf_size_mb": 3.94,
       "topics": [
         "dataset-benchmark",
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "104",
@@ -3854,16 +3957,17 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/104_C18_chen2024neurips-avcloud.pdf",
-      "pdf_size_mb": 12.41,
       "topics": [
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "105",
@@ -3890,16 +3994,17 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/105_C19_li2024cvpr-cyclic.pdf",
-      "pdf_size_mb": 3.4,
       "topics": [
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "106",
@@ -3931,17 +4036,18 @@
       "g_refs": [
         "G36"
       ],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/106_C20_chen2024cvpr-real.pdf",
-      "pdf_size_mb": 6.76,
       "topics": [
         "dataset-benchmark",
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "107",
@@ -3973,16 +4079,17 @@
       "g_refs": [
         "G60"
       ],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/107_C21_jin2025iccv-differentiable.pdf",
-      "pdf_size_mb": 9.82,
       "topics": [
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "108",
@@ -4007,16 +4114,17 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/108_C22_ick2025interspeech-directionaware.pdf",
-      "pdf_size_mb": 0.43,
       "topics": [
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "109",
@@ -4047,17 +4155,18 @@
         "https://mrsaudio.github.io"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/109_C23_guo2025neurips-mrsaudio.pdf",
-      "pdf_size_mb": 8.23,
       "topics": [
         "dataset-benchmark",
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "110",
@@ -4086,17 +4195,18 @@
         "https://mnafpaper.netlify.app"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/110_C24_tong2025tvcg-multimodal.pdf",
-      "pdf_size_mb": 1.56,
       "topics": [
         "acoustic-simulation",
         "multimodal-fusion"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "111",
@@ -4125,16 +4235,17 @@
         "https://amandinebtto.github.io/NeRAF"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/111_C25_brunetto2025iclr-neraf.pdf",
-      "pdf_size_mb": 16.74,
       "topics": [
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "112",
@@ -4163,17 +4274,18 @@
         "https://vision.cs.utexas.edu/projects/av_camera_pose"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/112_C26_adebi2026eccv-audiovisual.pdf",
-      "pdf_size_mb": 4.39,
       "topics": [
         "multimodal-fusion",
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "113",
@@ -4200,17 +4312,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/113_C27_somayazulu2026ijcv-sampleefficient.pdf",
-      "pdf_size_mb": 10.47,
       "topics": [
         "acoustic-simulation",
         "multimodal-fusion"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "114",
@@ -4237,16 +4350,17 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/114_C28_morgado2020neurips-representations.pdf",
-      "pdf_size_mb": 1.78,
       "topics": [
         "multimodal-fusion"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "115",
@@ -4275,16 +4389,17 @@
         "https://github.com/shvdiwnkozbw/Multi-Source-Sound-Localization"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/115_C29_qian2020eccv-multiple.pdf",
-      "pdf_size_mb": 4.61,
       "topics": [
         "dynamic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "116",
@@ -4311,17 +4426,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/116_C30_gao2020eccv-visualechoes.pdf",
-      "pdf_size_mb": 4.34,
       "topics": [
         "embodied-ai",
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "117",
@@ -4352,17 +4468,18 @@
       "g_refs": [
         "G18"
       ],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/117_C31_majumder2021iccv-move2hear.pdf",
-      "pdf_size_mb": 1.2,
       "topics": [
         "reinforcement-learning",
         "multimodal-fusion"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "118",
@@ -4391,17 +4508,18 @@
         "https://github.com/stoneMo/SLAVC"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/118_C32_mo2022neurips-closer.pdf",
-      "pdf_size_mb": 0.98,
       "topics": [
         "multimodal-fusion",
         "dataset-benchmark"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "119",
@@ -4428,16 +4546,17 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/119_C33_xuan2022cvpr-proposalbased.pdf",
-      "pdf_size_mb": 3.56,
       "topics": [
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "120",
@@ -4464,16 +4583,17 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/120_C34_majumder2022eccv-active.pdf",
-      "pdf_size_mb": 1.62,
       "topics": [
         "dynamic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "121",
@@ -4504,16 +4624,17 @@
       "g_refs": [
         "G43"
       ],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/121_C35_fonseca2022taslp-fsd50k.pdf",
-      "pdf_size_mb": 2.82,
       "topics": [
         "dataset-benchmark"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "122",
@@ -4538,17 +4659,18 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/122_C36_wang2022jstsp-selfsupervised.pdf",
-      "pdf_size_mb": 3.85,
       "topics": [
         "multimodal-fusion",
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "ESM-only"
     },
     {
       "seq": "123",
@@ -4573,16 +4695,17 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/123_C37_koyama2022icassp-spatial.pdf",
-      "pdf_size_mb": 0.62,
       "topics": [
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "124",
@@ -4609,17 +4732,18 @@
         "https://github.com/VisualAIKHU/SIRA-SSL"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/124_C38_um2023acmmm-audiovisual.pdf",
-      "pdf_size_mb": 3.74,
       "topics": [
         "acoustic-simulation",
         "multimodal-fusion"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "125",
@@ -4648,16 +4772,17 @@
         "https://github.com/WikiChao/Ego-AV-Loc"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/125_C39_huang2023cvpr-egocentric.pdf",
-      "pdf_size_mb": 9.35,
       "topics": [
         "multimodal-fusion"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "126",
@@ -4686,17 +4811,18 @@
         "https://github.com/OpenNLPLab/FNAC_AVL"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/126_C40_sun2023cvpr-audiovisual.pdf",
-      "pdf_size_mb": 3.97,
       "topics": [
         "multimodal-fusion",
         "sim2real"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "127",
@@ -4723,17 +4849,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/127_C41_senocak2023iccv-sound.pdf",
-      "pdf_size_mb": 2.12,
       "topics": [
         "acoustic-simulation",
         "multimodal-fusion"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "128",
@@ -4760,16 +4887,17 @@
         "https://github.com/Orlllem/seld_wav2vec2"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/128_C42_santos2024access-w2vseld.pdf",
-      "pdf_size_mb": 1.17,
       "topics": [
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "129",
@@ -4798,16 +4926,17 @@
         "https://yyx666660.github.io/LAVSS"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/129_C43_ye2024wacv-lavss.pdf",
-      "pdf_size_mb": 7.09,
       "topics": [
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "130",
@@ -4836,16 +4965,17 @@
         "https://github.com/enyac-group/T-VSL"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/130_C44_mahmud2024cvpr-tvsl.pdf",
-      "pdf_size_mb": 5.26,
       "topics": [
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "131",
@@ -4874,17 +5004,18 @@
         "https://facebookresearch.github.io/ImageBind"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/131_C45_girdhar2023cvpr-imagebind.pdf",
-      "pdf_size_mb": 5.08,
       "topics": [
         "multimodal-fusion",
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "132",
@@ -4914,17 +5045,18 @@
         "https://huggingface.co/datasets/zhisheng01/SpatialAudio"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/132_C46_zheng2024icml-bat.pdf",
-      "pdf_size_mb": 4.35,
       "topics": [
         "semantic-avnav",
         "soundspaces"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "133",
@@ -4953,17 +5085,18 @@
         "https://github.com/dieKarotte/ASAudio"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/133_C47_zhu2025ijcnlp-asaudio.pdf",
-      "pdf_size_mb": 1.97,
       "topics": [
         "dataset-benchmark",
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "134",
@@ -4992,17 +5125,18 @@
         "https://github.com/wilkinghoff/DSpAST"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/134_C48_wilkinghoff2026icassp-dspast.pdf",
-      "pdf_size_mb": 0.3,
       "topics": [
         "acoustic-simulation",
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "135",
@@ -5031,17 +5165,18 @@
       "g_refs": [
         "G19"
       ],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/135_C49_chen2025neurips-savvy.pdf",
-      "pdf_size_mb": 10.22,
       "topics": [
         "semantic-avnav",
         "multimodal-fusion"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "136",
@@ -5070,16 +5205,17 @@
         "https://fgt7t6g.github.io/AV-SyncBench"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/136_C50_zhou2026interspeech-avsyncbench.pdf",
-      "pdf_size_mb": 3.03,
       "topics": [
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "137",
@@ -5108,17 +5244,18 @@
         "https://hlrllm.github.io"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E3b",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/137_C51_kim2026neurips-hear.pdf",
-      "pdf_size_mb": 17.49,
       "topics": [
         "semantic-avnav",
         "multimodal-fusion"
-      ]
+      ],
+      "pub_status": "accepted (forth.)",
+      "physical_tier": "T4",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "138",
@@ -5148,17 +5285,18 @@
         "https://huggingface.co/tsinghua-ee/JAEGER"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/138_C52_liu2026icml-jaeger.pdf",
-      "pdf_size_mb": 7.81,
       "topics": [
         "multimodal-fusion",
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "139",
@@ -5183,17 +5321,18 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E3b",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/139_C53_yang2027wacv-spatially.pdf",
-      "pdf_size_mb": 21.98,
       "topics": [
         "sim2real",
         "multimodal-fusion"
-      ]
+      ],
+      "pub_status": "accepted (forth.)",
+      "physical_tier": "T4",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "140",
@@ -5218,17 +5357,18 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E3a",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/140_C54_zeng2026arxiv-listen.pdf",
-      "pdf_size_mb": 4.61,
       "topics": [
         "semantic-avnav",
         "multimodal-fusion"
-      ]
+      ],
+      "pub_status": "preprint",
+      "physical_tier": "T4",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "141",
@@ -5255,17 +5395,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/141_C55_biswas2026iclr-owl.pdf",
-      "pdf_size_mb": 11.44,
       "topics": [
         "semantic-avnav",
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "142",
@@ -5292,17 +5433,18 @@
         "https://rmsaqachallenge.github.io"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E3a",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/142_C56_chen2026arxiv-rmsaqa.pdf",
-      "pdf_size_mb": 0.67,
       "topics": [
         "dataset-benchmark",
         "sim2real"
-      ]
+      ],
+      "pub_status": "preprint",
+      "physical_tier": "T4",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "143",
@@ -5330,17 +5472,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/143_C57_xuan2026aas-survey.pdf",
-      "pdf_size_mb": 19.57,
       "topics": [
         "multimodal-fusion",
         "dataset-benchmark"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "144",
@@ -5371,17 +5514,18 @@
         "https://github.com/sony/audio-visual-seld-dcase2023"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/144_C58_shimada2023neurips-starss23.pdf",
-      "pdf_size_mb": 2.12,
       "topics": [
         "dataset-benchmark",
         "multimodal-fusion"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "145",
@@ -5413,16 +5557,17 @@
       "g_refs": [
         "G58"
       ],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/145_C59_lan2024neurips-acoustic.pdf",
-      "pdf_size_mb": 5.14,
       "topics": [
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "146",
@@ -5447,17 +5592,18 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E3a",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/146_C60_bi2026arxiv-audiogs.pdf",
-      "pdf_size_mb": 1.23,
       "topics": [
         "dataset-benchmark",
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "preprint",
+      "physical_tier": "T4",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "147",
@@ -5486,17 +5632,18 @@
       "g_refs": [
         "G59"
       ],
-      "evidence_level": "",
+      "evidence_level": "E3a",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/147_C61_zerkowski2026arxiv-audioworldsim.pdf",
-      "pdf_size_mb": 1.06,
       "topics": [
         "dataset-benchmark",
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "preprint",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "148",
@@ -5523,17 +5670,18 @@
         "https://github.com/Luo-Zhengding/SAIL"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E3a",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/148_C62_luo2026arxiv-sail.pdf",
-      "pdf_size_mb": 0.73,
       "topics": [
         "acoustic-simulation",
         "multimodal-fusion"
-      ]
+      ],
+      "pub_status": "preprint",
+      "physical_tier": "T4",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "149",
@@ -5558,16 +5706,17 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/C_spatial_audio_representation/149_C63_krause2024eusipco-sound.pdf",
-      "pdf_size_mb": 0.26,
       "topics": [
         "acoustic-simulation"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "150",
@@ -5594,17 +5743,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/150_D01_fried2018neurips-speakerfollower.pdf",
-      "pdf_size_mb": 9.46,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "ESM-only"
     },
     {
       "seq": "151",
@@ -5635,17 +5785,18 @@
       "g_refs": [
         "G48"
       ],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/151_D02_anderson2018cvpr-visionandlanguage.pdf",
-      "pdf_size_mb": 9.27,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "152",
@@ -5672,17 +5823,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/152_D03_hu2019acl-are.pdf",
-      "pdf_size_mb": 1.07,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "153",
@@ -5709,17 +5861,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/153_D04_wang2019cvpr-reinforced.pdf",
-      "pdf_size_mb": 4.51,
       "topics": [
         "reinforcement-learning",
         "multimodal-fusion"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "154",
@@ -5748,17 +5901,18 @@
         "https://github.com/chihyaoma/selfmonitoring-agent"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/154_D05_ma2019iclr-selfmonitoring.pdf",
-      "pdf_size_mb": 10.37,
       "topics": [
         "embodied-ai",
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "ESM-only"
     },
     {
       "seq": "155",
@@ -5789,17 +5943,18 @@
       "g_refs": [
         "G54"
       ],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/155_D06_jain2019acl-stay.pdf",
-      "pdf_size_mb": 0.4,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "ESM-only"
     },
     {
       "seq": "156",
@@ -5828,17 +5983,18 @@
         "https://github.com/Kelym/FAST"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/156_D07_ke2019cvpr-tactical.pdf",
-      "pdf_size_mb": 5.96,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "157",
@@ -5865,17 +6021,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/157_D08_huang2019iccv-transferable.pdf",
-      "pdf_size_mb": 1.36,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "ESM-only"
     },
     {
       "seq": "158",
@@ -5902,17 +6059,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/158_D09_parvaneh2020neurips-counterfactual.pdf",
-      "pdf_size_mb": 0.39,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "159",
@@ -5941,17 +6099,18 @@
         "https://github.com/zhangybzbo/EnvBiasVLN"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/159_D10_zhang2020ijcai-diagnosing.pdf",
-      "pdf_size_mb": 0.61,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "160",
@@ -5978,17 +6137,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/160_D11_deng2020neurips-evolving.pdf",
-      "pdf_size_mb": 5.67,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "161",
@@ -6017,17 +6177,18 @@
         "https://github.com/YicongHong/Fine-Grained-R2R"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/161_D12_hong2020emnlp-subinstruction.pdf",
-      "pdf_size_mb": 14.97,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "162",
@@ -6056,17 +6217,18 @@
         "https://github.com/weituo12321/PREVALENT"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/162_D13_hao2020cvpr-generic.pdf",
-      "pdf_size_mb": 6.65,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "163",
@@ -6093,16 +6255,17 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/163_D14_zhu2020cvpr-visionlanguage.pdf",
-      "pdf_size_mb": 5.57,
       "topics": [
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "164",
@@ -6131,17 +6294,18 @@
         "https://airbert-vln.github.io"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/164_D15_guhur2021iccv-airbert.pdf",
-      "pdf_size_mb": 43.12,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "165",
@@ -6170,17 +6334,18 @@
         "https://cshizhe.github.io/projects/vln_hamt.html"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/165_D16_chen2021neurips-history.pdf",
-      "pdf_size_mb": 9.24,
       "topics": [
         "multimodal-fusion",
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "166",
@@ -6209,17 +6374,18 @@
         "https://github.com/jialuli-luka/SyntaxVLN"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/166_D17_li2021naacl-improving.pdf",
-      "pdf_size_mb": 1.22,
       "topics": [
         "multimodal-fusion",
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "167",
@@ -6246,17 +6412,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/167_D18_moudgil2021neurips-soat.pdf",
-      "pdf_size_mb": 0.69,
       "topics": [
         "multimodal-fusion",
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "ESM-only"
     },
     {
       "seq": "168",
@@ -6285,17 +6452,18 @@
         "https://github.com/YuankaiQi/ORIST"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/168_D19_qi2021iccv-road.pdf",
-      "pdf_size_mb": 2.92,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "ESM-only"
     },
     {
       "seq": "169",
@@ -6324,17 +6492,18 @@
         "https://github.com/LCFractal/VLNREM"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/169_D20_liu2021iccv-visionlanguage.pdf",
-      "pdf_size_mb": 8.62,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "170",
@@ -6363,17 +6532,18 @@
         "https://github.com/YicongHong/Recurrent-VLN-BERT"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/170_D21_hong2021cvpr-vlnbert.pdf",
-      "pdf_size_mb": 1.06,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "ESM-only"
     },
     {
       "seq": "171",
@@ -6400,17 +6570,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/171_D22_lin2022cvpr-adapt.pdf",
-      "pdf_size_mb": 12.63,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "172",
@@ -6439,17 +6610,18 @@
         "https://github.com/jialuli-luka/CLEAR"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/172_D23_li2022naacl-clear.pdf",
-      "pdf_size_mb": 4.13,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "173",
@@ -6478,17 +6650,18 @@
         "https://github.com/VegB/Diagnose_VLN"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/173_D24_zhu2022naacl-diagnosing.pdf",
-      "pdf_size_mb": 0.6,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "174",
@@ -6517,17 +6690,18 @@
         "https://github.com/jialuli-luka/EnvEdit"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/174_D25_li2022cvpr-envedit.pdf",
-      "pdf_size_mb": 8.68,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "ESM-only"
     },
     {
       "seq": "175",
@@ -6556,17 +6730,18 @@
         "https://github.com/HLR/Object-Grounding-for-VLN"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/175_D26_zhang2022aclw-explicit.pdf",
-      "pdf_size_mb": 3.07,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "176",
@@ -6595,17 +6770,18 @@
         "https://github.com/YanyuanQiao/HOP-VLN"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/176_D27_qiao2022cvpr-hop.pdf",
-      "pdf_size_mb": 5.46,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "177",
@@ -6634,17 +6810,18 @@
         "https://cshizhe.github.io/projects/vln_duet.html"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/177_D28_chen2022cvpr-think.pdf",
-      "pdf_size_mb": 4.65,
       "topics": [
         "multimodal-fusion",
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "178",
@@ -6676,17 +6853,18 @@
       "g_refs": [
         "G51"
       ],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/178_D29_krantz2020eccv-beyond.pdf",
-      "pdf_size_mb": 10.11,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "179",
@@ -6715,17 +6893,18 @@
         "https://github.com/batra-mlp-lab/vln-sim2real"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/179_D30_anderson2021corl-simtoreal.pdf",
-      "pdf_size_mb": 14.14,
       "topics": [
         "sim2real",
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T1",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "180",
@@ -6754,17 +6933,18 @@
         "https://3dlg-hcvc.github.io/LAW-VLNCE"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/180_D31_raychaudhuri2021emnlp-languagealigned.pdf",
-      "pdf_size_mb": 2.61,
       "topics": [
         "waypoint-prediction",
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "181",
@@ -6791,17 +6971,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/181_D32_chen2021cvpr-topological.pdf",
-      "pdf_size_mb": 11.11,
       "topics": [
         "waypoint-prediction",
         "multimodal-fusion"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "182",
@@ -6830,17 +7011,18 @@
         "https://github.com/YicongHong/Discrete-Continuous-VLN"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/182_D33_hong2022cvpr-bridging.pdf",
-      "pdf_size_mb": 5.14,
       "topics": [
         "semantic-avnav",
         "sim2real"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "183",
@@ -6870,17 +7052,18 @@
         "https://github.com/ggeorgak11/CM2"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/183_D34_georgakis2022cvpr-crossmodal.pdf",
-      "pdf_size_mb": 8.73,
       "topics": [
         "semantic-avnav",
         "multimodal-fusion"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "184",
@@ -6905,16 +7088,17 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E3a",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/184_D35_wang2022arxiv-find.pdf",
-      "pdf_size_mb": 2.28,
       "topics": [
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "preprint",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "185",
@@ -6941,17 +7125,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/185_D36_krantz2022eccv-sim2sim.pdf",
-      "pdf_size_mb": 1.47,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "186",
@@ -6980,17 +7165,18 @@
         "https://github.com/google-research-datasets/RxR/tree/main/marky-mT5"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/186_D37_kamath2023cvpr-new.pdf",
-      "pdf_size_mb": 17.58,
       "topics": [
         "reinforcement-learning",
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "ESM-only"
     },
     {
       "seq": "187",
@@ -7017,17 +7203,18 @@
         "https://github.com/MarSaKi/VLN-BEVBert"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E3b",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/187_D38_an2023iccv-bevbert.pdf",
-      "pdf_size_mb": 3.22,
       "topics": [
         "semantic-avnav",
         "multimodal-fusion"
-      ]
+      ],
+      "pub_status": "accepted (forth.)",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "188",
@@ -7056,16 +7243,17 @@
         "https://github.com/MrZihan/GridMM"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/188_D39_wang2023iccv-gridmm.pdf",
-      "pdf_size_mb": 2.88,
       "topics": [
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "ESM-only"
     },
     {
       "seq": "189",
@@ -7094,17 +7282,18 @@
         "https://github.com/JeremyLinky/YouTube-VLN"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/189_D40_lin2023iccv-visionandlanguage.pdf",
-      "pdf_size_mb": 3.6,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "ESM-only"
     },
     {
       "seq": "190",
@@ -7133,17 +7322,18 @@
         "https://pano-gen.github.io"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/190_D41_li2023neurips-panogen.pdf",
-      "pdf_size_mb": 5.88,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "191",
@@ -7172,17 +7362,18 @@
         "https://github.com/wz0919/ScaleVLN"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/191_D42_wang2023iccv-scaling.pdf",
-      "pdf_size_mb": 20.06,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "192",
@@ -7211,17 +7402,18 @@
         "https://pku-epic.github.io/NaVid"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/192_D43_zhang2024rss-navid.pdf",
-      "pdf_size_mb": 13.53,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T1",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "193",
@@ -7250,17 +7442,18 @@
         "https://navila-bot.github.io"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/193_D44_cheng2025rss-navila.pdf",
-      "pdf_size_mb": 9.52,
       "topics": [
         "sim2real",
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T1",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "194",
@@ -7289,17 +7482,18 @@
         "https://github.com/MrZihan/Sim2Real-VLN-3DFF"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/194_D45_wang2025corl-simtoreal.pdf",
-      "pdf_size_mb": 5.55,
       "topics": [
         "sim2real",
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T1",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "195",
@@ -7326,16 +7520,17 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/195_D46_zhang2025acl-mapnav.pdf",
-      "pdf_size_mb": 23.82,
       "topics": [
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T1",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "196",
@@ -7364,17 +7559,18 @@
         "https://github.com/GengzeZhou/SAME"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/196_D47_zhou2025iccv-same.pdf",
-      "pdf_size_mb": 2.35,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "197",
@@ -7401,17 +7597,18 @@
         "https://github.com/tju-dhj/DPedVLN"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E3a",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/197_D48_dai2026arxiv-dpedvln.pdf",
-      "pdf_size_mb": 10.57,
       "topics": [
         "dataset-benchmark",
         "dynamic-avnav"
-      ]
+      ],
+      "pub_status": "preprint",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "198",
@@ -7436,17 +7633,18 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E3a",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/198_D49_subedi2026arxiv-lcla.pdf",
-      "pdf_size_mb": 13.2,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "preprint",
+      "physical_tier": "T1",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "199",
@@ -7473,17 +7671,18 @@
         "https://github.com/kkpsq/O2C-Nav-Code"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E3a",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/199_D50_pan2026arxiv-one.pdf",
-      "pdf_size_mb": 3.98,
       "topics": [
         "waypoint-prediction",
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "preprint",
+      "physical_tier": "T1",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "200",
@@ -7510,17 +7709,18 @@
         "https://simplevln.github.io"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E3a",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/200_D51_hong2026arxiv-simplevln.pdf",
-      "pdf_size_mb": 5.68,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "preprint",
+      "physical_tier": "T3",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "201",
@@ -7545,17 +7745,18 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E3a",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/201_D52_huang2026arxiv-xnav.pdf",
-      "pdf_size_mb": 7.98,
       "topics": [
         "sim2real",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "preprint",
+      "physical_tier": "T2",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "202",
@@ -7586,17 +7787,18 @@
       "g_refs": [
         "G52"
       ],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/202_D53_thomason2020corl-visionanddialog.pdf",
-      "pdf_size_mb": 2.65,
       "topics": [
         "embodied-ai",
         "dataset-benchmark"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "203",
@@ -7623,17 +7825,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/203_D54_chi2020aaai-just.pdf",
-      "pdf_size_mb": 2.71,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "204",
@@ -7664,17 +7867,18 @@
       "g_refs": [
         "G53"
       ],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/204_D55_qi2020cvpr-reverie.pdf",
-      "pdf_size_mb": 2.96,
       "topics": [
         "embodied-ai",
         "dataset-benchmark"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "205",
@@ -7705,17 +7909,18 @@
       "g_refs": [
         "G49"
       ],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/205_D56_ku2020emnlp-roomacrossroom.pdf",
-      "pdf_size_mb": 10.53,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "206",
@@ -7740,17 +7945,18 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/206_D57_vasudevan2021ijcv-talk2nav.pdf",
-      "pdf_size_mb": 3.05,
       "topics": [
         "semantic-avnav",
         "multimodal-fusion"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "207",
@@ -7779,17 +7985,18 @@
         "https://github.com/alexpashevich/E.T."
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/207_D58_pashevich2021iccv-episodic.pdf",
-      "pdf_size_mb": 9.6,
       "topics": [
         "multimodal-fusion",
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "208",
@@ -7819,17 +8026,18 @@
         "https://github.com/hekj/Landmark-RxR"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/208_D59_he2021neurips-landmarkrxr.pdf",
-      "pdf_size_mb": 0.85,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "209",
@@ -7856,17 +8064,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/209_D60_zhu2021iccv-selfmotivated.pdf",
-      "pdf_size_mb": 1.47,
       "topics": [
         "sim2real",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "210",
@@ -7893,17 +8102,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/210_D61_zhu2021cvpr-soon.pdf",
-      "pdf_size_mb": 1.63,
       "topics": [
         "embodied-ai",
         "dataset-benchmark"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "211",
@@ -7932,17 +8142,18 @@
         "https://github.com/qobi/iros2021"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/211_D62_ilyevsky2021iros-talk.pdf",
-      "pdf_size_mb": 1.7,
       "topics": [
         "embodied-ai",
         "dataset-benchmark"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T1",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "212",
@@ -7969,16 +8180,17 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/212_D63_cao2022emnlp-goaloriented.pdf",
-      "pdf_size_mb": 1.88,
       "topics": [
         "reinforcement-learning"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "213",
@@ -8005,17 +8217,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/213_D64_song2022cvpr-one.pdf",
-      "pdf_size_mb": 3.57,
       "topics": [
         "semantic-avnav",
         "dataset-benchmark"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "214",
@@ -8044,17 +8257,18 @@
         "https://github.com/weixi-feng/ULN"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/214_D65_feng2022emnlp-uln.pdf",
-      "pdf_size_mb": 12.16,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "215",
@@ -8081,16 +8295,17 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/215_D66_shrivastava2022acl-visitron.pdf",
-      "pdf_size_mb": 1.51,
       "topics": [
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "216",
@@ -8119,16 +8334,17 @@
         "https://github.com/wxh1996/LANA-VLN"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/216_D67_wang2023cvpr-lana.pdf",
-      "pdf_size_mb": 4.88,
       "topics": [
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "ESM-only"
     },
     {
       "seq": "217",
@@ -8155,17 +8371,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/217_D68_zhang2024eacl-navhint.pdf",
-      "pdf_size_mb": 32.75,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "218",
@@ -8192,17 +8409,18 @@
         "https://xingpengsun0.github.io/trustnav"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/218_D69_sun2024iros-trustnavgpt.pdf",
-      "pdf_size_mb": 4.21,
       "topics": [
         "multimodal-fusion",
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T3",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "219",
@@ -8231,17 +8449,18 @@
         "https://github.com/MrZihan/NavRAG"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/219_D70_wang2025acl-navrag.pdf",
-      "pdf_size_mb": 2.7,
       "topics": [
         "embodied-ai",
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "220",
@@ -8270,17 +8489,18 @@
         "https://github.com/eric-ai-lab/awesome-vision-language-navigation"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/220_D71_gu2022acl-visionandlanguage.pdf",
-      "pdf_size_mb": 0.49,
       "topics": [
         "dataset-benchmark",
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "221",
@@ -8307,17 +8527,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/221_D72_hahn2023aamas-which.pdf",
-      "pdf_size_mb": 1.23,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "222",
@@ -8344,17 +8565,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/222_D73_qiao2025eccv-llm.pdf",
-      "pdf_size_mb": 7.26,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "223",
@@ -8383,16 +8605,17 @@
         "https://github.com/GengzeZhou/NavGPT-2"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/223_D74_zhou2025eccv-navgpt2.pdf",
-      "pdf_size_mb": 10.13,
       "topics": [
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "224",
@@ -8419,17 +8642,18 @@
         "https://github.com/GengzeZhou/NavGPT"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/224_D75_zhou2024aaai-navgpt.pdf",
-      "pdf_size_mb": 8.79,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "225",
@@ -8458,17 +8682,18 @@
         "https://zehao-wang.github.io/navnuances"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/225_D76_wang2024emnlp-navigating.pdf",
-      "pdf_size_mb": 9.75,
       "topics": [
         "dataset-benchmark",
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "226",
@@ -8493,17 +8718,18 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/226_D77_schumann2024aaai-velma.pdf",
-      "pdf_size_mb": 5.92,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "227",
@@ -8532,17 +8758,18 @@
         "https://github.com/zhangyuejoslin/VLN-Survey-with-Foundation-Models"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/227_D78_zhang2024tmlr-visionandlanguage.pdf",
-      "pdf_size_mb": 2.86,
       "topics": [
         "dataset-benchmark",
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "228",
@@ -8569,17 +8796,18 @@
         "https://github.com/expectorlin/NavCoT"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/228_D79_lin2025tpami-navcot.pdf",
-      "pdf_size_mb": 13.24,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "229",
@@ -8608,17 +8836,18 @@
         "https://pku-epic.github.io/Uni-NaVid"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/229_D80_zhang2025rss-uninavid.pdf",
-      "pdf_size_mb": 23.87,
       "topics": [
         "embodied-ai",
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T1",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "230",
@@ -8645,17 +8874,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/230_D81_gao2026iclr-openfly.pdf",
-      "pdf_size_mb": 8.82,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T1",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "231",
@@ -8682,17 +8912,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/231_D82_wu2026applsci-visionandlanguage.pdf",
-      "pdf_size_mb": 4.42,
       "topics": [
         "dataset-benchmark",
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "232",
@@ -8724,16 +8955,17 @@
       "g_refs": [
         "G61"
       ],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/D_vision_language_navigation/232_D83_ren2023corl-robots.pdf",
-      "pdf_size_mb": 8.76,
       "topics": [
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T1",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "233",
@@ -8758,16 +8990,17 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/233_E01_zhu2017icra-targetdriven.pdf",
-      "pdf_size_mb": 3.0,
       "topics": [
         "reinforcement-learning"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T1",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "234",
@@ -8794,16 +9027,17 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/234_E02_wu2019iccv-bayesian.pdf",
-      "pdf_size_mb": 1.78,
       "topics": [
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "235",
@@ -8832,17 +9066,18 @@
         "https://sites.google.com/eng.ucsd.edu/mjolnir"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/235_E03_pal2021corl-hierarchical.pdf",
-      "pdf_size_mb": 2.04,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "236",
@@ -8873,16 +9108,17 @@
         "https://github.com/devendrachaplot/Neural-SLAM"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/236_E04_chaplot2020iclr-explore.pdf",
-      "pdf_size_mb": 3.88,
       "topics": [
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T3",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "237",
@@ -8911,17 +9147,18 @@
         "https://shivanshpatel35.github.io/multi-ON"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/237_E05_wani2020neurips-multion.pdf",
-      "pdf_size_mb": 3.77,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "238",
@@ -8950,16 +9187,17 @@
         "https://devendrachaplot.github.io/projects/semantic-exploration"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/238_E06_chaplot2020neurips-object.pdf",
-      "pdf_size_mb": 1.87,
       "topics": [
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T1",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "239",
@@ -8988,16 +9226,17 @@
         "https://matthewchang.github.io/value-learning-from-videos"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/239_E07_chang2020neurips-semantic.pdf",
-      "pdf_size_mb": 2.52,
       "topics": [
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "240",
@@ -9026,16 +9265,17 @@
         "https://github.com/sx-zhang/HOZ"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/240_E08_zhang2021iccv-hierarchical.pdf",
-      "pdf_size_mb": 4.77,
       "topics": [
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "241",
@@ -9060,16 +9300,17 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/241_E09_wu2022ral-imagegoal.pdf",
-      "pdf_size_mb": 4.59,
       "topics": [
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T1",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "242",
@@ -9096,16 +9337,17 @@
         "https://github.com/eunsunlee/SGoLAM"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E3a",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/242_E10_kim2021arxiv-sgolam.pdf",
-      "pdf_size_mb": 0.79,
       "topics": [
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "preprint",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "243",
@@ -9133,17 +9375,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/243_E11_du2021iclr-vtnet.pdf",
-      "pdf_size_mb": 1.36,
       "topics": [
         "multimodal-fusion",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "244",
@@ -9170,17 +9413,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/244_E12_ramrakhya2022cvpr-habitatweb.pdf",
-      "pdf_size_mb": 8.12,
       "topics": [
         "embodied-ai",
         "soundspaces"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "245",
@@ -9207,17 +9451,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/245_E13_chen2022neurips-active.pdf",
-      "pdf_size_mb": 0.5,
       "topics": [
         "embodied-ai",
         "dataset-benchmark"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "246",
@@ -9242,17 +9487,18 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/246_E14_fukushima2022icra-object.pdf",
-      "pdf_size_mb": 18.89,
       "topics": [
         "multimodal-fusion",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "247",
@@ -9279,16 +9525,17 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/247_E15_campari2022cvpr-online.pdf",
-      "pdf_size_mb": 9.71,
       "topics": [
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "248",
@@ -9315,17 +9562,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/248_E16_alhalah2022cvpr-zero.pdf",
-      "pdf_size_mb": 0.96,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "249",
@@ -9354,17 +9602,18 @@
         "https://pku-epic.github.io/3D-Aware-ObjectNav"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/249_E17_zhang2023cvpr-3daware.pdf",
-      "pdf_size_mb": 7.36,
       "topics": [
         "embodied-ai",
         "reinforcement-learning"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "ESM-only"
     },
     {
       "seq": "250",
@@ -9393,17 +9642,18 @@
         "https://xinyusun.github.io/fgprompt-pages"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/250_E18_sun2023neurips-fgprompt.pdf",
-      "pdf_size_mb": 1.41,
       "topics": [
         "embodied-ai",
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "251",
@@ -9428,16 +9678,17 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/251_E19_krantz2023iccv-navigating.pdf",
-      "pdf_size_mb": 2.64,
       "topics": [
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "252",
@@ -9466,17 +9717,18 @@
         "https://pierremarza.github.io/projects/dynamic_implicit_representations"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/252_E20_marza2023iccv-multiobject.pdf",
-      "pdf_size_mb": 1.85,
       "topics": [
         "embodied-ai",
         "waypoint-prediction"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "253",
@@ -9503,16 +9755,17 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/253_E21_dang2023iccv-search.pdf",
-      "pdf_size_mb": 5.3,
       "topics": [
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "254",
@@ -9541,17 +9794,18 @@
         "https://github.com/sx-zhang/SGM"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/254_E22_zhang2024cvpr-imagine.pdf",
-      "pdf_size_mb": 3.98,
       "topics": [
         "embodied-ai",
         "reinforcement-learning"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "255",
@@ -9580,17 +9834,18 @@
         "https://github.com/XiaohanLei/IEVE"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/255_E23_lei2024cvpr-instanceaware.pdf",
-      "pdf_size_mb": 8.38,
       "topics": [
         "embodied-ai",
         "dataset-benchmark"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "256",
@@ -9619,17 +9874,18 @@
         "https://3dlg-hcvc.github.io/mopa"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/256_E24_raychaudhuri2024wacv-mopa.pdf",
-      "pdf_size_mb": 2.28,
       "topics": [
         "embodied-ai",
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "257",
@@ -9656,17 +9912,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/257_E25_majumdar2022neurips-zson.pdf",
-      "pdf_size_mb": 2.25,
       "topics": [
         "semantic-avnav",
         "multimodal-fusion"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "258",
@@ -9693,17 +9950,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/258_E26_gadre2023cvpr-cows.pdf",
-      "pdf_size_mb": 7.22,
       "topics": [
         "dataset-benchmark",
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "259",
@@ -9730,17 +9988,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/259_E27_chen2023rss-how.pdf",
-      "pdf_size_mb": 1.54,
       "topics": [
         "embodied-ai",
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "260",
@@ -9769,16 +10028,17 @@
       "g_refs": [
         "G57"
       ],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/260_E28_huang2023icra-visual.pdf",
-      "pdf_size_mb": 6.51,
       "topics": [
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T1",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "261",
@@ -9803,16 +10063,17 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/261_E29_yokoyama2024icra-vlfm.pdf",
-      "pdf_size_mb": 1.58,
       "topics": [
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T3",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "262",
@@ -9837,17 +10098,18 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/262_E30_yuan2025icpr-exploring.pdf",
-      "pdf_size_mb": 2.84,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "263",
@@ -9876,16 +10138,17 @@
         "https://shalexyuan.github.io/GAMap"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/263_E31_yuan2024neurips-gamap.pdf",
-      "pdf_size_mb": 8.88,
       "topics": [
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T3",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "264",
@@ -9914,16 +10177,17 @@
       "g_refs": [
         "G27"
       ],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/264_E32_yokoyama2024iros-hm3dovon.pdf",
-      "pdf_size_mb": 4.21,
       "topics": [
         "dataset-benchmark"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "265",
@@ -9950,16 +10214,17 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/265_E33_ginting2024rss-seek.pdf",
-      "pdf_size_mb": 1.68,
       "topics": [
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T1",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "266",
@@ -9988,17 +10253,18 @@
         "https://bagh2178.github.io/SG-Nav"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/266_E34_yin2024neurips-sgnav.pdf",
-      "pdf_size_mb": 1.99,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "267",
@@ -10027,17 +10293,18 @@
         "https://yhancao.github.io/CogNav"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/267_E35_cao2025iccv-cognav.pdf",
-      "pdf_size_mb": 8.05,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T3",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "268",
@@ -10064,17 +10331,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/268_E36_zhang2025iccv-functioncentric.pdf",
-      "pdf_size_mb": 1.35,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "269",
@@ -10101,17 +10369,18 @@
         "https://github.com/PRBonn/uiap-ogn"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/269_E37_bajpai2025ecmr-uncertaintyinformed.pdf",
-      "pdf_size_mb": 4.78,
       "topics": [
         "semantic-avnav",
         "sim2real"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "270",
@@ -10138,17 +10407,18 @@
         "https://b0b8k1ng.github.io/WMNav"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/270_E38_nie2025iros-wmnav.pdf",
-      "pdf_size_mb": 2.6,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "271",
@@ -10176,17 +10446,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/271_E39_chen2025jos-survey.pdf",
-      "pdf_size_mb": 2.15,
       "topics": [
         "embodied-ai",
         "dataset-benchmark"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "272",
@@ -10211,17 +10482,18 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E3a",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/272_E40_zhang2026arxiv-beyond.pdf",
-      "pdf_size_mb": 7.54,
       "topics": [
         "multimodal-fusion",
         "reinforcement-learning"
-      ]
+      ],
+      "pub_status": "preprint",
+      "physical_tier": "T1",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "273",
@@ -10246,17 +10518,18 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E3a",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/273_E41_wu2026arxiv-covnav.pdf",
-      "pdf_size_mb": 3.36,
       "topics": [
         "embodied-ai",
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "preprint",
+      "physical_tier": "T3",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "274",
@@ -10283,17 +10556,18 @@
         "https://robo-lavira.github.io/hm3d-m3"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E3a",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/274_E42_ding2026arxiv-hm3dm3.pdf",
-      "pdf_size_mb": 3.5,
       "topics": [
         "dataset-benchmark",
         "multimodal-fusion"
-      ]
+      ],
+      "pub_status": "preprint",
+      "physical_tier": "T3",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "275",
@@ -10323,17 +10597,18 @@
         "https://boysun045.github.io/OpenFrontier-Project"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/275_E43_padillacerdio2026rss-openfrontier.pdf",
-      "pdf_size_mb": 17.94,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T1",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "276",
@@ -10360,17 +10635,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E2",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/276_E44_chai2026emnlp-prednav.pdf",
-      "pdf_size_mb": 1.24,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "Corpus-only"
     },
     {
       "seq": "277",
@@ -10402,17 +10678,18 @@
       "g_refs": [
         "G61"
       ],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/277_E45_ren2024rss-explore.pdf",
-      "pdf_size_mb": 13.13,
       "topics": [
         "embodied-ai",
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T1",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "278",
@@ -10440,17 +10717,18 @@
         "https://omnivla-nav.github.io"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/278_E46_hirose2026icra-omnivla.pdf",
-      "pdf_size_mb": 3.0,
       "topics": [
         "semantic-avnav",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T1",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "279",
@@ -10479,16 +10757,17 @@
         "https://yangming911.github.io/cosmo-page"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E3b",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/E_visual_open_vocab_navigation/279_E47_wang2026corl-cosmo.pdf",
-      "pdf_size_mb": 6.57,
       "topics": [
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "accepted (forth.)",
+      "physical_tier": "T1",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "280",
@@ -10513,16 +10792,17 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E3a",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/F_simulators_and_evaluation/280_F01_kolve2017arxiv-ai2thor.pdf",
-      "pdf_size_mb": 8.81,
       "topics": [
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "preprint",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "281",
@@ -10552,16 +10832,17 @@
       "g_refs": [
         "G23"
       ],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/F_simulators_and_evaluation/281_F02_chang20173dv-matterport3d.pdf",
-      "pdf_size_mb": 9.1,
       "topics": [
         "dataset-benchmark"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "282",
@@ -10588,17 +10869,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/F_simulators_and_evaluation/282_F03_xia2018cvpr-gibson.pdf",
-      "pdf_size_mb": 5.09,
       "topics": [
         "sim2real",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "283",
@@ -10631,17 +10913,18 @@
       "g_refs": [
         "G21"
       ],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/F_simulators_and_evaluation/283_F04_savva2019iccv-habitat.pdf",
-      "pdf_size_mb": 5.83,
       "topics": [
         "embodied-ai",
         "soundspaces"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "284",
@@ -10670,16 +10953,17 @@
       "g_refs": [
         "G24"
       ],
-      "evidence_level": "",
+      "evidence_level": "E3a",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/F_simulators_and_evaluation/284_F05_straub2019arxiv-replica.pdf",
-      "pdf_size_mb": 9.84,
       "topics": [
         "dataset-benchmark"
-      ]
+      ],
+      "pub_status": "preprint",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "285",
@@ -10710,16 +10994,17 @@
       "g_refs": [
         "G29"
       ],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/F_simulators_and_evaluation/285_F06_deitke2020cvpr-robothor.pdf",
-      "pdf_size_mb": 4.79,
       "topics": [
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T1",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "286",
@@ -10748,17 +11033,18 @@
         "https://sites.google.com/view/habitat2"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/F_simulators_and_evaluation/286_F07_szot2021neurips-habitat.pdf",
-      "pdf_size_mb": 43.3,
       "topics": [
         "soundspaces",
         "dataset-benchmark"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "287",
@@ -10790,17 +11076,18 @@
       "g_refs": [
         "G25"
       ],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/F_simulators_and_evaluation/287_F08_ramakrishnan2021neurips-habitatmatterport.pdf",
-      "pdf_size_mb": 21.88,
       "topics": [
         "dataset-benchmark",
         "soundspaces"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "288",
@@ -10831,17 +11118,18 @@
       "g_refs": [
         "G30"
       ],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/F_simulators_and_evaluation/288_F09_li2022corl-igibson.pdf",
-      "pdf_size_mb": 8.76,
       "topics": [
         "multimodal-fusion",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "289",
@@ -10872,16 +11160,17 @@
       "g_refs": [
         "G45"
       ],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/F_simulators_and_evaluation/289_F10_grauman2022cvpr-ego4d.pdf",
-      "pdf_size_mb": 43.87,
       "topics": [
         "dataset-benchmark"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T4",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "290",
@@ -10912,17 +11201,18 @@
       "g_refs": [
         "G31"
       ],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/F_simulators_and_evaluation/290_F11_deitke2022neurips-procthor.pdf",
-      "pdf_size_mb": 38.75,
       "topics": [
         "embodied-ai",
         "dataset-benchmark"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "291",
@@ -10953,17 +11243,18 @@
       "g_refs": [
         "G25"
       ],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/F_simulators_and_evaluation/291_F12_yadav2023cvpr-habitatmatterport.pdf",
-      "pdf_size_mb": 3.94,
       "topics": [
         "dataset-benchmark",
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "292",
@@ -10993,17 +11284,18 @@
         "https://aihabitat.org/habitat3"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/F_simulators_and_evaluation/292_F13_puig2024iclr-habitat.pdf",
-      "pdf_size_mb": 8.44,
       "topics": [
         "soundspaces",
         "dataset-benchmark"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2+ESM"
     },
     {
       "seq": "293",
@@ -11034,17 +11326,18 @@
       "g_refs": [
         "G26"
       ],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/F_simulators_and_evaluation/293_F14_khanna2024cvpr-habitat.pdf",
-      "pdf_size_mb": 2.06,
       "topics": [
         "dataset-benchmark",
         "semantic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "294",
@@ -11069,17 +11362,18 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E3a",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/F_simulators_and_evaluation/294_F15_anderson2018arxiv-evaluation.pdf",
-      "pdf_size_mb": 0.16,
       "topics": [
         "dataset-benchmark",
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "preprint",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "295",
@@ -11107,17 +11401,18 @@
       ],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/F_simulators_and_evaluation/295_F16_ilharco2019neuripsw-general.pdf",
-      "pdf_size_mb": 0.96,
       "topics": [
         "dataset-benchmark",
         "dynamic-avnav"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "296",
@@ -11146,16 +11441,17 @@
         "https://github.com/allenai/robustnav"
       ],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E1",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/F_simulators_and_evaluation/296_F17_chattopadhyay2021iccv-robustnav.pdf",
-      "pdf_size_mb": 1.09,
       "topics": [
         "embodied-ai"
-      ]
+      ],
+      "pub_status": "published",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     },
     {
       "seq": "297",
@@ -11180,17 +11476,44 @@
       "official_urls": [],
       "code_project_urls": [],
       "g_refs": [],
-      "evidence_level": "",
+      "evidence_level": "E3a",
       "primary_mechanism": "",
       "primary_diagnosis": "",
       "task_type": "",
       "exp_modality": "",
-      "local_pdf_path": "05_papers_corpus_pdf/F_simulators_and_evaluation/297_F18_ieong2025arxiv-multimodal.pdf",
-      "pdf_size_mb": 9.23,
       "topics": [
         "dataset-benchmark",
         "multimodal-fusion"
-      ]
+      ],
+      "pub_status": "preprint",
+      "physical_tier": "T5",
+      "cite_scope": "R2-only"
     }
-  ]
+  ],
+  "version": "v1.1.0-avn-corpus-2026",
+  "metadata_only_notice": "Third-party copyrighted PDFs are not hosted or redistributed in this repository; all entries include official DOI, arXiv, or publisher URLs.",
+  "block_distribution": {
+    "Block_I_A": 46,
+    "Block_II_BC": 103,
+    "Block_III_DE": 130,
+    "Block_IV_F": 18
+  },
+  "physical_tier_distribution": {
+    "T1": 35,
+    "T2": 5,
+    "T3": 15,
+    "T4": 54,
+    "T5": 188
+  },
+  "evidence_level_distribution": {
+    "E1": 154,
+    "E2": 106,
+    "E3a": 31,
+    "E3b": 6
+  },
+  "pub_status_distribution": {
+    "accepted (forth.)": 6,
+    "preprint": 31,
+    "published": 260
+  }
 }

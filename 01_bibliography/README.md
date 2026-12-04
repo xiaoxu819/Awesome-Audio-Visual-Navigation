@@ -1,6 +1,6 @@
 # Module 01: Normalized BibTeX Library & Verification Audit / 模块一：权威规范化 BibTeX 文献库与交叉核验档案
 
-> [🏠 Repository Home (EN)](../README.md) · [🏠 仓库中文主页](../README_zh.md) · [📑 Browse 297 Papers](../02_catalogs_and_code/README.md) · [📂 PDF Archive](../05_papers_corpus_pdf/README.md)
+> [🏠 Repository Home (EN)](../README.md) · [🏠 仓库中文主页](../README_zh.md) · [📑 Browse 297 Papers](../02_catalogs_and_code/README.md) · [🧪 Reproducibility Script](../scripts/reproduce_corpus_stats.py)
 
 ---
 
@@ -27,7 +27,7 @@ This module delivers the **sole authoritative, normalized BibTeX library** ([`av
 
 | File / 文件 | Description (EN / 中文) |
 |---|---|
-| [`avnav_references_normalized.bib`](./avnav_references_normalized.bib) | **Primary BibTeX file** (`297` entries, sorted by `BibKey`, annotated with `% [PDF: ...]` and `% [Topics: ...]` tags). / **核心最新版 BibTeX 文献库**（297 条，带 PDF 对齐与主题注释）。 |
+| [`avnav_references_normalized.bib`](./avnav_references_normalized.bib) | **Primary BibTeX file** (`297` entries, sorted by `BibKey`, pure ASCII LaTeX fields, 0 redundant `doi+url` duplicates, annotated with `% [Corpus: ...]` and `% [Topics: ...]` tags). / **核心最新版 BibTeX 文献库**（297 条，纯 ASCII 规范字段，带语料与主题注释）。 |
 | [`audit/bib_normalization_report.md`](./audit/bib_normalization_report.md) | Full Crossref/arXiv normalization, four-source preprint audit & `sn-basic` compilation report. / 四源交叉核验、163 处规范化与 `sn-basic` 零警告编译验证报告。 |
 | [`audit/bib_change_log.csv`](./audit/bib_change_log.csv) | Machine-readable changelog of all **163** normalization edits (`key, field, old_value, new_value, rationale, source_url`). / 163 处逐条变更溯源 CSV 台账。 |
 | [`audit/doi_pages_verification_report.md`](./audit/doi_pages_verification_report.md) | Pre-normalization DOI completion and page-range / article-number (`eid`) verification report. / DOI 与页码补全逐条核对报告。 |
@@ -54,4 +54,4 @@ This module delivers the **sole authoritative, normalized BibTeX library** ([`av
 ### 2. Reference Managers (Zotero / JabRef / Mendeley)
 - **Zotero**: `File -> Import...` -> select [`avnav_references_normalized.bib`](./avnav_references_normalized.bib) -> place into a new collection (`Awesome-AVN-297`).
 - **JabRef**: `File -> Open library` -> open `avnav_references_normalized.bib` directly with full DOI/URL click-through and topic-tag preservation.
-- **Mapping `BibKey` to Local PDFs**: Every PDF in [`../05_papers_corpus_pdf/`](../05_papers_corpus_pdf/) uses the exact naming rule `{001..297}_{A01..F18}_{BibKey}.pdf`, matching the BibTeX key 1-to-1 (e.g., `chen2020eccv-soundspaces` ↔ `002_A02_chen2020eccv-soundspaces.pdf`).
+- **Mapping `BibKey` to Corpus IDs**: Every entry in [`../02_catalogs_and_code/papers_master_index.csv`](../02_catalogs_and_code/papers_master_index.csv) maps `BibKey` 1-to-1 to `{P001..P297}` and `{A01..F18}` with official DOI, arXiv, and publisher URLs (no third-party PDFs are hosted in this repository).

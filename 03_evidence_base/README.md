@@ -16,10 +16,10 @@ To maximize methodological transparency and reproducibility in alignment with **
 
 | File / 文件 | Highlights (EN / 中文) |
 |---|---|
-| [`structured_exports/corpus_statistics_summary.md`](./structured_exports/corpus_statistics_summary.md) | PRISMA funnel (`3,239 -> 304 -> 297`), 4-sector & A–F breakdown, CCF tiers, 1997–2026(2027) temporal distribution, audio/speech modality boundary (`M0-2`), **5-tier physical robot deployment hierarchy (`M0-3`: Tier 1 = 35, Core AVN = 4)**, and PDF edition audit (`M0-4`). / 全库多维统计、声学边界、五级真机部署剪刀差与 PDF 原件实印核查总览。 |
+| [`structured_exports/corpus_statistics_summary.md`](./structured_exports/corpus_statistics_summary.md) | Screening funnel (`3,239 -> 2,198 -> 304 -> 297`), 4-block & A–F breakdown, CCF tiers, 1997–2026(2027) temporal distribution, audio/speech modality boundary (`M0-2`), **5-tier physical robot deployment hierarchy (`M0-3`: `35/5/15/54/188`)**, orthogonal evidence levels (`E1-E3b`), and local source verification audit (`M0-4`). / 全库多维统计、声学边界、五级真机部署分层（`35/5/15/54/188`）与正交证据等级总览。 |
 | [`structured_exports/core_avn_mechanism_failure_matrix.md`](./structured_exports/core_avn_mechanism_failure_matrix.md) | Exact **8×7 Primary Mechanism × Primary Failure Diagnosis matrix** across all 46 Core AVN papers (`A01–A46`, derived from Section H.6 / Fig. H.3), plus task-type & experimental-modality breakdowns. / A 类 46 篇核心视听导航“主机制 × 首要失败诊断”8×7 精确交叉矩阵。 |
-| [`screening_and_alignment/pdf_alignment_and_exclusions.md`](./screening_and_alignment/pdf_alignment_and_exclusions.md) | Full transparency report on the 1-to-1 PDF alignment rule and the **7 excluded records** lacking retrievable full-text PDFs. / 297 篇严格对齐规范与 7 篇无公开全文透明剔除日志。 |
-| [`screening_and_alignment/corpus_297_manifest.csv`](./screening_and_alignment/corpus_297_manifest.csv) | 297-paper screening manifest mapping original filenames to standardized repository PDF paths (`05_papers_corpus_pdf/...`) and `BibKey`. / 297 篇完整对齐清单 CSV（含仓库标准短路径与 BibKey）。 |
+| [`screening_and_alignment/pdf_alignment_and_exclusions.md`](./screening_and_alignment/pdf_alignment_and_exclusions.md) | Full transparency report on the 1-to-1 full-text verification rule and the **7 excluded records** lacking retrievable full-text PDFs (no third-party PDFs hosted). / 297 篇严格对齐规范与 7 篇无公开全文透明剔除日志。 |
+| [`screening_and_alignment/corpus_297_manifest.csv`](./screening_and_alignment/corpus_297_manifest.csv) | 297-paper screening manifest mapping paper IDs, DOIs, arXiv IDs, `BibKey`, publication status, evidence level, and physical tier. / 297 篇完整对齐清单 CSV（含 BibKey、证据等级与物理层级）。 |
 
 ---
 
