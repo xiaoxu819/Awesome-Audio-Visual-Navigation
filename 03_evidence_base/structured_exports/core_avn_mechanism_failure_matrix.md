@@ -44,4 +44,4 @@ Derived directly from Section **H.6 (Figure H.3)** and per-entry primary tags (`
 | `仿、实测RIR、闭环` | **1** | `A36` |
 | `实录、重放` | **1** | `A40` *(Tier 3: offline FOA virtual replay + App. Fig. 20 qualitative robot demo)* |
 
-- **R3 Orthogonal Evidence Grade Distribution (`A01–A46`)**: `E1` (formally published, full-text & protocol verified): **36** · `E3a` (unreviewed preprints): **8** (`A07, A10, A38, A40, A43, A44, A45, A46`) · `E3b` (accepted forthcoming manuscripts): **2** (`A27, A41`). *(Note: Early Round-1 preliminary tagging graded 4/33/9 prior to full-text table/protocol verification in R2/ESM Table S2).*
+- **R3 Orthogonal Evidence Grade Distribution (`A01–A46`)**: `E1` (formally published, full-text & protocol verified): **36** · `E3a` (unreviewed preprints): **8** (`A07, A10, A38, A40, A43, A44, A45, A46`) · `E3b` (accepted forthcoming manuscripts): **2** (`A27, A41`). *(Note: Early Round-1 preliminary tagging graded 4/33/9 prior to full-text table/protocol verification in R2/SM Table S2).*

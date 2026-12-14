@@ -2,7 +2,7 @@
 
 # 具身视听导航（AVN）开放学术资源库
 
-**Awesome-Audio-Visual-Navigation：中英双语、可复核的具身视听导航（1997–2026）文献元数据索引（297 篇）、权威规范化 BibTeX、官方开源代码与数据集索引（G01–G62）、三轮文献消化证据库及可复现性校验脚本**
+**Awesome-Audio-Visual-Navigation：中英双语、可复核的具身视听导航（1997–2026）文献元数据索引（297 篇）、权威规范化 BibTeX、官方开源代码与数据集索引（G01–G62 / R1–R62）、三轮文献消化证据库及可复现性校验脚本**
 
 <p>
   <strong>🌐 Language / 语言切换：</strong>
@@ -12,10 +12,10 @@
 
 <p>
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
-  <a href="https://github.com/xiaoxu819/Awesome-Audio-Visual-Navigation/releases/tag/v1.1.0-avn-corpus-2026"><img src="https://img.shields.io/badge/Release-v1.1.0--avn--corpus--2026-0550ae?style=flat-square" alt="Release v1.1.0"></a>
+  <a href="https://github.com/xiaoxu819/Awesome-Audio-Visual-Navigation/releases/tag/v1.2.0-avn-corpus-2026"><img src="https://img.shields.io/badge/Release-v1.2.0--avn--corpus--2026-0550ae?style=flat-square" alt="Release v1.2.0"></a>
   <img src="https://img.shields.io/badge/Papers-297%20Curated%20Metadata-1f6feb?style=flat-square" alt="Papers: 297 Metadata">
   <img src="https://img.shields.io/badge/Code%20%26%20Datasets-162%20Papers%20%2B%2062%20Platforms-2da44e?style=flat-square" alt="Code and Datasets">
-  <img src="https://img.shields.io/badge/BibTeX-Springer%20sn--basic%20Verified-8250df?style=flat-square" alt="BibTeX Verified">
+  <img src="https://img.shields.io/badge/BibTeX-LaTeX%20%26%20Crossref%20Verified-8250df?style=flat-square" alt="BibTeX Verified">
   <img src="https://img.shields.io/badge/Coverage-1997--2026%20(Cutoff%202026--11--25)-0969da?style=flat-square" alt="Coverage">
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY%204.0%20%2F%20MIT-d97706?style=flat-square" alt="License"></a>
   <a href="./README.md"><img src="https://img.shields.io/badge/Language-EN%20%2F%20%E4%B8%AD%E6%96%87-cf222e?style=flat-square" alt="Bilingual"></a>
@@ -39,10 +39,10 @@
 
 **Awesome-Audio-Visual-Navigation** 是面向 **具身视听导航（Embodied Audio-Visual Navigation, AVN）** 及相关交叉领域（机器人主动听觉、三维空间音频与脉冲响应 RIR 建模、视觉语言导航 VLN、纯视觉与开放词汇导航、具身仿真与评测协议）的**开放、版本化、全流程可审计**学术元数据资源库。
 
-本仓库对标 **Springer Nature《Artificial Intelligence Review》（中科院一区 Top / JCR Q1）** 的数据可用性与可复现性规范构建，**仅公开托管客观书目元数据、官方出版商 DOI/链接、规范化 BibTeX、结构化证据表与统计复现脚本（不托管、不分发任何第三方受版权保护论文原文 PDF）**：
+本仓库对标国际权威期刊的开放研究数据可用性与长期可复现性规范构建，**仅公开托管客观书目元数据、官方出版商 DOI/链接、规范化 BibTeX、结构化证据表与统计复现脚本（不托管、不分发任何第三方受版权保护论文原文 PDF）**：
 
-1. **网页直读的中英双语全景索引**：将全部 **297 篇论文**（`A01–F18`，`P001–P297`）、**607 个官方访问链接**（DOI / arXiv / 出版商主页，100% 论文全覆盖）、**162 篇论文经逐条核验的 191 个官方开源代码与项目主页链接**，以及 **G01–G62 共 62 项仿真器/数据集/声场工具（73 个官方链接）** 渲染为可直接点击的 Markdown 表格，并同步提供机器可读的 CSV / JSON 总表。
-2. **顶刊模板零警告规范化 BibTeX**：提供唯一权威最新版 [`avnav_references_normalized.bib`](./01_bibliography/avnav_references_normalized.bib)（297 条），经 Crossref REST API、arXiv API、OpenAlex、dblp 四源交叉核验，实现全字段纯 ASCII 规范化、零 `doi`+`url` 冗余，并在 TeX Live 2026 + Springer Nature `sn-basic` 下实测 **`0 warning / 0 error`**。
+1. **网页直读的中英双语全景索引**：将全部 **297 篇论文**（`A01–F18`，`P001–P297`）、**607 个官方访问链接**（DOI / arXiv / 出版商主页，100% 论文全覆盖）、**162 篇论文经逐条核验的 191 个官方开源代码与项目主页链接**，以及 **G01–G62（配套综述附表中亦一对一编为 R1–R62）共 62 项仿真器/数据集/声场工具（73 个官方链接）** 渲染为可直接点击的 Markdown 表格，并同步提供机器可读的 CSV / JSON 总表。
+2. **出版级规范化 BibTeX**：提供唯一权威最新版 [`avnav_references_normalized.bib`](./01_bibliography/avnav_references_normalized.bib)（297 条），经 Crossref REST API、arXiv API、OpenAlex、dblp 四源交叉核验，实现全字段纯 ASCII 规范化、零 `doi`+`url` 冗余，并在 TeX Live 2026 标准作者-年份制 BibTeX 流程下实测零错误通过（兼容 Elsevier `elsarticle-harv`、`natbib` 及 Zotero/JabRef）。
 3. **透明筛选与三轮全库证据库**：完整公开 `3,239` 条初检 → `2,198` 条去重与初筛候选 → `304` 篇全文候选 → **`297` 篇锁定语料**的透明筛选过程（显式记录 7 篇无公开/机构全文的剔除原因），开放三轮文献消化总库（`M0–M6`）、正交**证据质量分级（`E1/E2/E3a/E3b`）**、**物理真机部署五级分层（`35/5/15/54/188`）**以及 A 类 46 篇核心 AVN 的 **8×7 主机制 × 首要失败诊断精确矩阵**。
 4. **六篇视听导航奠基论文交互式双语精读**：内置单文件离线交互网页报告，对 **SAVi、SAVN-CE/MAGNet、BeDAViN/ENMuS³、RAVN、FA-AFP、BCNav** 六篇里程碑工作进行中英双语逐句精读与复现工程拆解。
 5. **自动化可复现性校验脚本（`scripts/reproduce_corpus_stats.py`）**：一键复现并校验四大板块分布（`46/103/130/18`）、五级物理执行分层（`35/5/15/54/188`）、证据等级分布（`154/106/31/6`）、BibTeX 与 `G01–G62` 闭合账目；全库轻量克隆仅 `< 15 MB`。
@@ -96,7 +96,7 @@ flowchart TD
 
 ```text
 Awesome-Audio-Visual-Navigation/
-├── README.md                                  # 英文主门户（AIR 顶刊国际视觉呈现）
+├── README.md                                  # 英文主门户（国际学术标准双语呈现）
 ├── README_zh.md                               # 简体中文完整镜像门户（本页）
 ├── LICENSE                                    # CC BY 4.0 主许可证（原创文档、索引、BibTeX 与证据整理）
 ├── LICENSE-CODE                               # MIT 许可证（配套辅助脚本与代码）
@@ -108,8 +108,8 @@ Awesome-Audio-Visual-Navigation/
 │   └── reproduce_corpus_stats.py              # 一键复现与核验 R3 全库统计口径的 Python 脚本
 │
 ├── 01_bibliography/                           # 【模块一】权威规范化 BibTeX 文献库与交叉核验审计
-│   ├── README.md                              # LaTeX (sn-basic) 与 Zotero / JabRef 导入指南
-│   ├── avnav_references_normalized.bib        # 最新权威版 297 条规范化 BibTeX（0 warning / 0 error）
+│   ├── README.md                              # LaTeX (natbib / elsarticle-harv) 与 Zotero / JabRef 导入指南
+│   ├── avnav_references_normalized.bib        # 最新权威版 297 条规范化 BibTeX（纯 ASCII，零错误）
 │   └── audit/                                 # 核验规范化报告、163 处变更 CSV、DOI 页码与人工校验清单
 │
 ├── 02_catalogs_and_code/                      # 【模块二】297 篇论文链接、开源代码与 G01–G62 资源总表（网页直读）
@@ -137,18 +137,20 @@ Awesome-Audio-Visual-Navigation/
 
 ## 🔬 学术可复核性与方法学亮点
 
-### 1. 顶刊规范化 BibTeX 快速引用示例（Springer `sn-basic` 实测 0 报错 0 警告）
+### 1. 出版级规范化 BibTeX 快速引用示例（兼容标准 `natbib` 与 `elsarticle-harv`）
 ```latex
-\documentclass[sn-basic]{sn-jnl}
+\documentclass{article}
+\usepackage[authoryear]{natbib}
 \begin{document}
-  具身视听导航基准正从离散网格 SoundSpaces~\cite{chen2020eccv-soundspaces} 与间歇语义目标
-  SAVi~\cite{chen2021cvpr-semantic}，演进至连续空间 SAVN-CE~\cite{zeng2026cvpr-semantic}
-  与多声源噪声实录基准 BeDAViN/ENMuS$^3$~\cite{shi2025aaai-audiovisual}。
+  具身视听导航基准正从离散网格 SoundSpaces~\citep{chen2020eccv-soundspaces} 与间歇语义目标
+  SAVi~\citep{chen2021cvpr-semantic}，演进至连续空间 SAVN-CE~\citep{zeng2026cvpr-semantic}
+  与多声源噪声实录基准 BeDAViN/ENMuS$^3$~\citep{shi2025aaai-audiovisual}。
+  \bibliographystyle{plainnat} % 亦兼容 elsarticle-harv / IEEEtranN 等标准样式
   \bibliography{avnav_references_normalized}
 \end{document}
 ```
-- **297 条完整覆盖**：会议论文 `226` 条、期刊论文 `40` 条、预印本/技术报告 `31` 条（正式出版 `260`、E3a 预印本 `31`、E3b 已录用待刊 `6`）；
-- **226 / 226 个 DOI 全量核验**，全字段纯 ASCII 编码且零 `doi+url` 重复链接，在 TeX Live 2026 下以 `sn-basic` 全量编译零警告通过。
+- **297 条完整覆盖**：会议论文 `226` 条、期刊论文 `40` 条、预印本/技术报告 `31` 条（正式出版 `260`、E3a 预印本 `31`、E3b 已录用待刊 `6`；已同步 `bi2026arxiv-audiogs` IEEE ICME 2026 双时点注记）；
+- **226 / 226 个 DOI 全量核验**，全字段纯 ASCII 编码且零 `doi+url` 重复链接，在 TeX Live 2026 标准作者-年份制 BibTeX 流程下零错误通过。
 
 ### 2. 四阶段筛选透明度、证据等级与五级真机部署分层
 - **四阶段筛选漏斗**：初始检索 `3,239` 条 → 候选 `2,198` 条（`-1,041`）→ 初选 `289` 篇（`-1,909`）+ 补充 `15` 篇（`304` 篇）→ 透明剔除 `7` 篇无公开或机构全文原件（详见 [`pdf_alignment_and_exclusions.md`](./03_evidence_base/screening_and_alignment/pdf_alignment_and_exclusions.md)）→ 最终锁定 **`297` 篇经本地全文核验的文献**（`46` 板块一 + `103` 板块二 + `130` 板块三 + `18` 板块四）。
@@ -178,14 +180,14 @@ python scripts/reproduce_corpus_stats.py
 
 ## 📝 学术引用
 
-点击 GitHub 页面右侧栏 **"Cite this repository"** 按钮（由 [`CITATION.cff`](./CITATION.cff) 自动驱动），或引用 R3 审计同步语料快照 `v1.1.0-avn-corpus-2026`：
+点击 GitHub 页面右侧栏 **"Cite this repository"** 按钮（由 [`CITATION.cff`](./CITATION.cff) 自动驱动），或引用 `v1.2.0-avn-corpus-2026` 语料快照：
 
 ```bibtex
 @misc{avn_corpus_2026,
   author       = {{Awesome-Audio-Visual-Navigation Maintainers (xiaoxu819)}},
   title        = {{Awesome-Audio-Visual-Navigation: A Curated Bilingual Literature Corpus, Normalized BibTeX, Open-Source Code \& Dataset Index, and Structured Evidence Base for Embodied Audio-Visual Navigation (1997--2026)}},
   year         = {2026},
-  version      = {v1.1.0-avn-corpus-2026},
+  version      = {v1.2.0-avn-corpus-2026},
   howpublished = {\url{https://github.com/xiaoxu819/Awesome-Audio-Visual-Navigation}},
   note         = {Locked corpus cutoff: 2026-11-25 (297 metadata-indexed studies, 62 platform/dataset entries)}
 }

@@ -2,9 +2,9 @@
 
 > [⬅️ Back to Evidence Base](../README.md) · [🏠 Repository Home (EN)](../../README.md) · [🏠 仓库中文主页](../../README_zh.md) · [🧭 8×7 Core AVN Matrix](./core_avn_mechanism_failure_matrix.md)
 
-All figures in this browser-readable summary are directly extracted from the locked 297-paper corpus (cutoff: **`2026-11-25`**, synchronized with the R3 post-audit baseline `v1.1.0-avn-corpus-2026`), the normalized BibTeX library (`avnav_references_normalized.bib`), `papers_master_index.csv`, and `scripts/reproduce_corpus_stats.py`. **No third-party copyrighted PDFs are hosted in this repository; all entries provide official DOI/arXiv/publisher links.**
+All figures in this browser-readable summary are directly extracted from the locked 297-paper corpus (cutoff: **`2026-11-25`**, synchronized with the post-audit baseline `v1.2.0-avn-corpus-2026`), the normalized BibTeX library (`avnav_references_normalized.bib`), `papers_master_index.csv`, and `scripts/reproduce_corpus_stats.py`. **No third-party copyrighted PDFs are hosted in this repository; all entries provide official DOI/arXiv/publisher links.**
 
-本页汇总的所有定量统计均直接提取自截至 **`2026-11-25`** 锁定的 297 篇全库文献（对齐 R3 审计基线 `v1.1.0-avn-corpus-2026`）、规范化 BibTeX、全量索引表 `papers_master_index.csv` 及校验脚本 `scripts/reproduce_corpus_stats.py`。**本公开仓库仅托管元数据与官方链接，不托管任何第三方受版权保护论文原文 PDF。**
+本页汇总的所有定量统计均直接提取自截至 **`2026-11-25`** 锁定的 297 篇全库文献（对齐审计基线 `v1.2.0-avn-corpus-2026`）、规范化 BibTeX、全量索引表 `papers_master_index.csv` 及校验脚本 `scripts/reproduce_corpus_stats.py`。**本公开仓库仅托管元数据与官方链接，不托管任何第三方受版权保护论文原文 PDF。**
 
 ---
 
@@ -17,7 +17,7 @@ All figures in this browser-readable summary are directly extracted from the loc
 | Initial Full-Text Inclusions + Targeted Additions / 全文初选与增补 | **304** | `2,198 - 1,909 = 289` initial inclusions + `1` STARSS23 + `14` frontier works = `304` eligible candidates |
 | Excluded: Full-Text Unretrievable / 剔除：无公开或机构全文原件 | **-7** | Transparently logged in [`pdf_alignment_and_exclusions.md`](../screening_and_alignment/pdf_alignment_and_exclusions.md) (pre-renumbering IDs: `A15, A18, A19, A20, A30, B22, D82`) |
 | **Final Locked Corpus / 最终锁定全库** | **297** | 1-to-1 aligned across `papers_master_index.csv/json`, `avnav_references_normalized.bib`, and 3-round evidence base (`P001–P297`) |
-| Companion Non-Paper Resource Entries / 配套数据与平台资源入口 | **62** | Curated in `G01–G62` ([`datasets_simulators_code_G01_G62.md`](../../02_catalogs_and_code/datasets_simulators_code_G01_G62.md)), covering 73 official links |
+| Companion Non-Paper Resource Entries / 配套数据与平台资源入口 | **62** | Curated in `G01–G62` (1-to-1 with `R1–R62` in companion Supplementary Material; [`datasets_simulators_code_G01_G62.md`](../../02_catalogs_and_code/datasets_simulators_code_G01_G62.md)), covering 73 official links |
 
 ## 2. Six-Category Thematic Distribution & Four-Block Partition / 六大专题（A–F）与四大板块分布
 
@@ -58,7 +58,7 @@ All figures in this browser-readable summary are directly extracted from the loc
 | Evidence Level / 证据等级 | Count / 篇数 | Share / 占比 | Definition / 判定口径 |
 |---|---:|---:|---|
 | **E1** | **154** | 51.9% | Formally published and verified against full text, page numbers, tables, and protocols (incl. all 36 published Block I studies, e.g., `A02`) |
-| **E2** | **106** | 35.7% | Formally published corpus/ESM baseline verified against bibliography, abstract, or repository metadata |
+| **E2** | **106** | 35.7% | Formally published corpus/SM baseline verified against bibliography, abstract, or repository metadata |
 | **E3a** | **31** | 10.4% | Unreviewed preprints / technical reports (frontier trend reference only) |
 | **E3b** | **6** | 2.0% | Peer-reviewed accepted forthcoming manuscripts lacking final volume/issue pagination at cutoff (`A27`, `A41`, `C51`, `C53`, `D38`, `E47`) |
 

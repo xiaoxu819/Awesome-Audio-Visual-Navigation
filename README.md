@@ -2,7 +2,7 @@
 
 # Awesome Embodied Audio-Visual Navigation (AVN)
 
-**A Curated, Reproducible, Bilingual (EN/ZH) Literature Metadata Corpus, Normalized BibTeX Library, Open-Source Code & Dataset Index (`G01–G62`), Structured Evidence Base, and Reproducibility Suite (`297 Papers`, `1997–2026`)**
+**A Curated, Reproducible, Bilingual (EN/ZH) Literature Metadata Corpus, Normalized BibTeX Library, Open-Source Code & Dataset Index (`G01–G62` / `R1–R62`), Structured Evidence Base, and Reproducibility Suite (`297 Papers`, `1997–2026`)**
 
 <p>
   <strong>🌐 Language / 语言切换：</strong>
@@ -12,10 +12,10 @@
 
 <p>
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
-  <a href="https://github.com/xiaoxu819/Awesome-Audio-Visual-Navigation/releases/tag/v1.1.0-avn-corpus-2026"><img src="https://img.shields.io/badge/Release-v1.1.0--avn--corpus--2026-0550ae?style=flat-square" alt="Release v1.1.0"></a>
+  <a href="https://github.com/xiaoxu819/Awesome-Audio-Visual-Navigation/releases/tag/v1.2.0-avn-corpus-2026"><img src="https://img.shields.io/badge/Release-v1.2.0--avn--corpus--2026-0550ae?style=flat-square" alt="Release v1.2.0"></a>
   <img src="https://img.shields.io/badge/Papers-297%20Curated%20Metadata-1f6feb?style=flat-square" alt="Papers: 297 Metadata">
   <img src="https://img.shields.io/badge/Code%20%26%20Datasets-162%20Papers%20%2B%2062%20Platforms-2da44e?style=flat-square" alt="Code and Datasets">
-  <img src="https://img.shields.io/badge/BibTeX-Springer%20sn--basic%20Verified-8250df?style=flat-square" alt="BibTeX Verified">
+  <img src="https://img.shields.io/badge/BibTeX-LaTeX%20%26%20Crossref%20Verified-8250df?style=flat-square" alt="BibTeX Verified">
   <img src="https://img.shields.io/badge/Coverage-1997--2026%20(Cutoff%202026--11--25)-0969da?style=flat-square" alt="Coverage">
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY%204.0%20%2F%20MIT-d97706?style=flat-square" alt="License"></a>
   <a href="./README_zh.md"><img src="https://img.shields.io/badge/Language-EN%20%2F%20%E4%B8%AD%E6%96%87-cf222e?style=flat-square" alt="Bilingual"></a>
@@ -39,10 +39,10 @@
 
 **Awesome-Audio-Visual-Navigation** is an open, versioned, and auditable academic metadata hub for **Embodied Audio-Visual Navigation (AVN)** and its closely coupled research ecosystem—spanning active robot audition, 3D spatial acoustics & room impulse response (RIR) modeling, vision-and-language navigation (VLN), open-vocabulary visual navigation, and embodied simulation/evaluation platforms.
 
-Designed to meet **Springer Nature / *Artificial Intelligence Review* (AIR)** standards for open data, bibliographic auditability, and long-term reproducibility, **this repository hosts strictly bibliographic metadata, official publisher DOIs/links, normalized BibTeX, structured evidence exports, and reproducibility scripts (no third-party copyrighted PDFs are hosted or redistributed)**:
+Designed to meet rigorous international journal standards for open research data, bibliographic auditability, and long-term reproducibility, **this repository hosts strictly bibliographic metadata, official publisher DOIs/links, normalized BibTeX, structured evidence exports, and reproducibility scripts (no third-party copyrighted PDFs are hosted or redistributed)**:
 
-1. **Browser-First Bilingual Metadata & Official Links**: Every one of the **297 papers** (`A01–F18`, `P001–P297`), **607 official paper links** (DOI / arXiv / proceedings, 100% paper coverage), **191 verified official open-source code & project URLs** (across 162 papers), and **62 simulators/datasets/benchmarks (`G01–G62`, 73 URLs)** can be browsed directly on GitHub in clean Markdown tables or ingested programmatically via CSV/JSON.
-2. **Publication-Ready Normalized BibTeX**: [`avnav_references_normalized.bib`](./01_bibliography/avnav_references_normalized.bib) (297 entries) verified across four authoritative sources (Crossref REST API, arXiv API, OpenAlex, dblp), pure-ASCII LaTeX compliant, free of redundant `doi`+`url` duplicates, and compiled with **`0 warnings / 0 errors`** under Springer Nature `sn-basic` (TeX Live 2026).
+1. **Browser-First Bilingual Metadata & Official Links**: Every one of the **297 papers** (`A01–F18`, `P001–P297`), **607 official paper links** (DOI / arXiv / proceedings, 100% paper coverage), **191 verified official open-source code & project URLs** (across 162 papers), and **62 simulators/datasets/benchmarks (`G01–G62`, mapped 1-to-1 to `R1–R62` in companion survey tables, 73 URLs)** can be browsed directly on GitHub in clean Markdown tables or ingested programmatically via CSV/JSON.
+2. **Publication-Ready Normalized BibTeX**: [`avnav_references_normalized.bib`](./01_bibliography/avnav_references_normalized.bib) (297 entries) verified across four authoritative sources (Crossref REST API, arXiv API, OpenAlex, dblp), pure-ASCII LaTeX compliant, free of redundant `doi`+`url` duplicates, and verified under TeX Live 2026 standard author-year BibTeX workflows (`0` BibTeX errors; compatible with Elsevier `elsarticle-harv`, `natbib`, and Zotero/JabRef).
 3. **Transparent Screening & Structured Evidence Base**: Transparent funnel from `3,239` initial retrieved records -> `2,198` candidates -> `304` full-text-eligible candidates -> **`297` locked full-text-verified studies** (`7` unretrievable records explicitly logged), paired with a 3-round evidence database (`M0–M6`), orthogonal **evidence levels (`E1/E2/E3a/E3b`)**, the **5-tier physical robot execution hierarchy (`35/5/15/54/188`)**, and the exact **8×7 Core AVN Primary Mechanism × Failure Diagnosis matrix**.
 4. **Interactive Foundational Deep-Reads**: A self-contained bilingual HTML deep-read and reproducibility handbook covering **6 milestone AVN papers** (`SAVi`, `SAVN-CE/MAGNet`, `BeDAViN/ENMuS³`, `RAVN`, `FA-AFP`, `BCNav`).
 5. **Automated Reproducibility Verification (`scripts/reproduce_corpus_stats.py`)**: A standalone Python verification script reproducing all block totals, 5-tier physical counts (`35/5/15/54/188`), evidence-level counts (`154/106/31/6`), BibTeX closure, and `G01–G62` counts in seconds—with lightweight cloning (`< 15 MB` total repository footprint).
@@ -108,8 +108,8 @@ Awesome-Audio-Visual-Navigation/
 │   └── reproduce_corpus_stats.py              # Standalone verification script for all R3 corpus counts
 │
 ├── 01_bibliography/                           # [Module 1] Normalized BibTeX & Crossref/arXiv Audit Trail
-│   ├── README.md                              # LaTeX (sn-basic) & Zotero/JabRef usage guide
-│   ├── avnav_references_normalized.bib        # Authoritative 297-entry BibTeX (0 warnings / 0 errors)
+│   ├── README.md                              # LaTeX (natbib / elsarticle-harv) & Zotero/JabRef usage guide
+│   ├── avnav_references_normalized.bib        # Authoritative 297-entry BibTeX (pure ASCII, 0 BibTeX errors)
 │   └── audit/                                 # Normalization report, 163-edit CSV, DOI/pages & checklist logs
 │
 ├── 02_catalogs_and_code/                      # [Module 2] Browser-Readable Paper, Link & Code Indexes
@@ -137,21 +137,23 @@ Awesome-Audio-Visual-Navigation/
 
 ## 🔬 Reproducibility & Methodological Transparency
 
-### 1. Normalized BibTeX (`Springer sn-basic` Verified)
+### 1. Normalized BibTeX (Standard LaTeX / `natbib` & `elsarticle-harv` Compatible)
 ```latex
-\documentclass[sn-basic]{sn-jnl}
+\documentclass{article}
+\usepackage[authoryear]{natbib}
 \begin{document}
   Recent embodied audio-visual navigation benchmarks progress from discrete
-  SoundSpaces~\cite{chen2020eccv-soundspaces} and intermittent semantic
-  goals~\cite{chen2021cvpr-semantic} to continuous-space
-  navigation~\cite{zeng2026cvpr-semantic} and noisy multi-source
-  scenes~\cite{shi2025aaai-audiovisual}.
+  SoundSpaces~\citep{chen2020eccv-soundspaces} and intermittent semantic
+  goals~\citep{chen2021cvpr-semantic} to continuous-space
+  navigation~\citep{zeng2026cvpr-semantic} and noisy multi-source
+  scenes~\citep{shi2025aaai-audiovisual}.
+  \bibliographystyle{plainnat} % or elsarticle-harv / IEEEtranN
   \bibliography{avnav_references_normalized}
 \end{document}
 ```
-- **297 entries**: `226` `@inproceedings` · `40` `@article` · `31` `@misc` (`260` published, `31` E3a preprints, `6` E3b accepted forthcoming).
+- **297 entries**: `226` `@inproceedings` · `40` `@article` · `31` `@misc` (`260` published, `31` E3a preprints, `6` E3b accepted forthcoming; dual-timestamp note synced for `bi2026arxiv-audiogs` IEEE ICME 2026 publication).
 - **226 / 226 DOIs verified** via Crossref REST API (plus 4 Chinese journal DOIs retained verbatim); pure-ASCII LaTeX escapes and `0` redundant `doi`+`url` duplicates.
-- Verified under TeX Live 2026 (`sn-basic`, `\nocite{*}`): **`0 warnings / 0 errors`**.
+- Verified under TeX Live 2026 author-year BibTeX compilation (`\nocite{*}`): **`0` BibTeX errors**, ready for Elsevier `elsarticle-harv`, `natbib`, Zotero, and JabRef.
 
 ### 2. Screening Funnel, Evidence Levels & Five-Tier Physical Deployment
 - **Four-Stage Screening Funnel**: `3,239` initial records -> `2,198` candidates (`-1,041`) -> `289` initial inclusions (`-1,909`) + `15` targeted additions (`304`) -> **`-7` unretrievable full texts** transparently logged in [`pdf_alignment_and_exclusions.md`](./03_evidence_base/screening_and_alignment/pdf_alignment_and_exclusions.md) -> **`297` locked full-text-verified studies** (`46` Block I + `103` Block II + `130` Block III + `18` Block IV).
@@ -182,14 +184,14 @@ Open [`04_foundational_deep_reads/index.html`](./04_foundational_deep_reads/inde
 
 ## 📝 Citation
 
-Click **"Cite this repository"** in the right-hand GitHub sidebar (powered by [`CITATION.cff`](./CITATION.cff)), or cite the post-audit `v1.1.0-avn-corpus-2026` snapshot:
+Click **"Cite this repository"** in the right-hand GitHub sidebar (powered by [`CITATION.cff`](./CITATION.cff)), or cite the `v1.2.0-avn-corpus-2026` snapshot:
 
 ```bibtex
 @misc{avn_corpus_2026,
   author       = {{Awesome-Audio-Visual-Navigation Maintainers (xiaoxu819)}},
   title        = {{Awesome-Audio-Visual-Navigation: A Curated Bilingual Literature Corpus, Normalized BibTeX, Open-Source Code \& Dataset Index, and Structured Evidence Base for Embodied Audio-Visual Navigation (1997--2026)}},
   year         = {2026},
-  version      = {v1.1.0-avn-corpus-2026},
+  version      = {v1.2.0-avn-corpus-2026},
   howpublished = {\url{https://github.com/xiaoxu819/Awesome-Audio-Visual-Navigation}},
   note         = {Locked corpus cutoff: 2026-11-25 (297 metadata-indexed studies, 62 platform/dataset entries)}
 }

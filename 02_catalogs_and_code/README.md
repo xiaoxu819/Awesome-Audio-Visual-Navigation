@@ -20,7 +20,7 @@ This browser-first module transforms the locked 297-paper corpus and 62 platform
 
 ### 2. Open-Source Code, Datasets & Simulators / 开源代码与 G01–G62 平台专表
 - **[`open_source_code_repositories.md`](./open_source_code_repositories.md)** — Dedicated bilingual directory of all **162 papers** with verified official GitHub / GitLab / HuggingFace / Zenodo / Project Pages (**191 unique URLs**), grouped by Categories `A–F`.
-- **[`datasets_simulators_code_G01_G62.md`](./datasets_simulators_code_G01_G62.md)** ([CSV](./datasets_simulators_code_G01_G62.csv)) — All **62 simulators, 3D scene datasets, measured RIR corpora, evaluation benchmarks, and frontier differentiable acoustics / real-robot calibration toolkits (`G01–G62`)**, grouped into `G.1`, `G.2`, `G.3`, `G.4`, and `G.4b`.
+- **[`datasets_simulators_code_G01_G62.md`](./datasets_simulators_code_G01_G62.md)** ([CSV](./datasets_simulators_code_G01_G62.csv)) — All **62 simulators, 3D scene datasets, measured RIR corpora, evaluation benchmarks, and frontier differentiable acoustics / real-robot calibration toolkits (`G01–G62`, indexed 1-to-1 as `R1–R62` in companion survey tables)**, grouped into `G.1`, `G.2`, `G.3`, `G.4`, and `G.4b`.
 
 ### 3. Six Thematic Category Tables (Browser-Readable) / A–F 六大专题网页直读导航表
 

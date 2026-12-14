@@ -6,7 +6,7 @@
 
 ## Overview / 模块概述
 
-To maximize methodological transparency and reproducibility in alignment with **Springer Nature / *Artificial Intelligence Review*** systematic review standards, this module opens the complete **3-round full-corpus literature digestion evidence base (`P001–P297`)**, the curated literature catalog with 893 embedded official hyperlinks, the PRISMA 7-paper full-text exclusion log, and **browser-readable structured statistical exports**.
+To maximize methodological transparency and reproducibility in alignment with systematic review and open-science reporting standards, this module opens the complete **3-round full-corpus literature digestion evidence base (`P001–P297`)**, the curated literature catalog with 893 embedded official hyperlinks, the PRISMA 7-paper full-text exclusion log, and **browser-readable structured statistical exports**.
 
 本模块公开 297 篇全库文献的三轮系统消化与证据整理成果、含 893 个官方超链接的分类文献集、PRISMA 筛选对齐与 7 篇无全文剔除台账，以及无需下载 Word 即可在 GitHub 网页端直读的核心统计与 8×7 矩阵导出表。
 

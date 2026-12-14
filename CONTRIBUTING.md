@@ -17,11 +17,11 @@ We welcome community pull requests (PRs) and issues to keep this **Embodied Audi
 
 ## Quality & Verification Standards / 收录与核验规范
 
-To preserve **Springer Nature / *Artificial Intelligence Review*-grade** bibliographic rigor:
+To preserve archival-grade bibliographic rigor:
 - **Zero Fabrication / 严禁编造**：Every submitted DOI, arXiv ID, publisher URL, or code repository must be directly verifiable from the paper or official project release.
 - **No Unverified Third-Party Forks / 仅收官方仓库**：Only attach official author code/project links to a paper's row (third-party reproductions should be clearly labeled as `Unofficial`).
-- **BibTeX Hygiene / BibTeX 规范**：New BibTeX entries should follow the `authorYearVenue-firstword` key convention (e.g., `chen2020eccv-soundspaces`), avoid duplicate `eprint` fields alongside `howpublished`, use normalized publisher names (`IEEE`, `Springer`, etc.), and compile cleanly under `sn-basic` with `0 warnings / 0 errors`.
-- **Snapshot Integrity / 版本快照隔离**：The locked `2026-11-25` 297-paper post-audit baseline is preserved under tag [`v1.1.0-avn-corpus-2026`](https://github.com/xiaoxu819/Awesome-Audio-Visual-Navigation/releases/tag/v1.1.0-avn-corpus-2026). Community additions will be tracked in subsequent minor releases (`v1.2.0+`) without breaking historical reproducibility.
+- **BibTeX Hygiene / BibTeX 规范**：New BibTeX entries should follow the `authorYearVenue-firstword` key convention (e.g., `chen2020eccv-soundspaces`), avoid duplicate `eprint` fields alongside `howpublished`, use normalized publisher names (`IEEE`, `Springer`, etc.), use pure-ASCII LaTeX fields, and compile cleanly under standard LaTeX/BibTeX author-year styles (`elsarticle-harv`, `natbib`, etc.) with `0` errors.
+- **Snapshot Integrity / 版本快照隔离**：The locked `2026-11-25` 297-paper post-audit baseline is preserved under tag [`v1.2.0-avn-corpus-2026`](https://github.com/xiaoxu819/Awesome-Audio-Visual-Navigation/releases/tag/v1.2.0-avn-corpus-2026) (superseding `v1.1.0-avn-corpus-2026` with journal-neutral documentation). Community additions will be tracked in subsequent releases (`v1.3.0+`) without breaking historical reproducibility.
 - **No Copyrighted PDFs / 严禁上传版权原文 PDF**：Do not submit third-party paper PDFs in Pull Requests; contribute only verified bibliographic metadata, official publisher/DOI/arXiv URLs, open-source code links, and structured annotations.
 
 ## Pull Request Checklist / 提交检查清单

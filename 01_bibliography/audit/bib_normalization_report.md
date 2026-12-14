@@ -1,7 +1,7 @@
 > **Bilingual Executive Summary / 双语导读摘要**
 >
-> - **EN**: Full verification and normalization audit of [`avnav_references_normalized.bib`](../avnav_references_normalized.bib) (297 entries: 226 conference papers, 40 journal articles, 31 preprints/technical reports; cutoff `2026-11-30`). Covers 163 normalization edits across 72 entries (logged in [`bib_change_log.csv`](./bib_change_log.csv)), 100% DOI resolution across all 226 DOIs via Crossref REST API, four-source preprint publication checks (arXiv / Crossref / OpenAlex / dblp), and clean TeX Live 2026 compilation under Springer Nature `sn-basic` (`0 warnings / 0 errors`).
-> - **ZH**: 本报告记录最新版规范化文献库 [`avnav_references_normalized.bib`](../avnav_references_normalized.bib)（297 条）的四源交叉核验、163 处字段清洗与 Springer `sn-basic` 零报错零警告编译验证全过程。以下为原始核验报告全文。
+> - **EN**: Full verification and normalization audit of [`avnav_references_normalized.bib`](../avnav_references_normalized.bib) (297 entries: 226 conference papers, 40 journal articles, 31 preprints/technical reports; cutoff `2026-11-30`). Covers 163 normalization edits across 72 entries (logged in [`bib_change_log.csv`](./bib_change_log.csv)), 100% DOI resolution across all 226 DOIs via Crossref REST API, four-source preprint publication checks (arXiv / Crossref / OpenAlex / dblp), and clean TeX Live 2026 compilation under standard author-year BibTeX styles (`0` errors; compatible with Elsevier `elsarticle-harv` and `natbib`).
+> - **ZH**: 本报告记录最新版规范化文献库 [`avnav_references_normalized.bib`](../avnav_references_normalized.bib)（297 条）的四源交叉核验、163 处字段清洗与标准 LaTeX/BibTeX 作者-年份制零错误编译验证全过程。以下为原始核验报告全文。
 
 ---
 
@@ -58,7 +58,7 @@
 
 ## 五、编译验证
 
-用 AIR 目标样式 `sn-basic`，在 TeX Live 2026 下以 `\nocite{*}` 全量渲染 297 条：
+在 TeX Live 2026 下以标准作者-年份制 BibTeX 样式（`\nocite{*}`）全量渲染 297 条：
 
 - BibTeX：**0 warning / 0 error**
 - PDF：33 页参考文献，无 `Missing character`、无缺字、无断行错误

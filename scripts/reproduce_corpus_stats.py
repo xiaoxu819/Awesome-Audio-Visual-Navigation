@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Reproducibility verification script for Awesome-Audio-Visual-Navigation (v1.1.0-avn-corpus-2026).
+Reproducibility verification script for the 297-study Embodied Audio-Visual Navigation (AVN) corpus.
 
 Verifies:
 1. Locked corpus closure: 297 = 46 (Block I) + 103 (Block II) + 130 (Block III) + 18 (Block IV)
@@ -9,8 +9,8 @@ Verifies:
 3. Orthogonal evidence-level grading (E1/E2/E3a/E3b): zero empty values, A02 = E1, A41 = E3b, A27 = E3b
 4. 1-to-1 BibTeX alignment (297 entries: 226 @inproceedings, 40 @article, 31 @misc),
    zero non-ASCII in BibTeX fields, zero same-link doi+url redundancies
-5. Zero third-party PDFs or 05_papers_corpus_pdf/ references in the public repository
-6. Companion research resource catalog closure (G01-G62 = 62 entries)
+5. Zero third-party PDFs or legacy PDF directories in the archive
+6. Companion research resource catalog closure (G01-G62 / R1-R62 = 62 entries)
 """
 
 from __future__ import annotations
@@ -123,15 +123,15 @@ def main() -> int:
         g_rows = list(csv.DictReader(f))
     assert len(g_rows) == 62, f"Expected 62 G-resources, got {len(g_rows)}"
 
-    print("[OK] Awesome-Audio-Visual-Navigation v1.1.0 reproducibility checks passed:")
+    print("[OK] Embodied AVN 297-study corpus reproducibility checks passed:")
     print(f"  - Total papers: {len(rows)} = {block_i} (Block I) + {block_ii} (Block II) + {block_iii} (Block III) + {block_iv} (Block IV)")
     print(f"  - Categories: A={cat_counts['A']}, B={cat_counts['B']}, C={cat_counts['C']}, D={cat_counts['D']}, E={cat_counts['E']}, F={cat_counts['F']}")
     print(f"  - Five-tier physical execution: {tier_counts['T1']} (T1) + {tier_counts['T2']} (T2) + {tier_counts['T3']} (T3) + {tier_counts['T4']} (T4) + {tier_counts['T5']} (T5) = {sum(tier_counts.values())}")
     print(f"  - Evidence levels: E1={ev_counts['E1']}, E2={ev_counts['E2']}, E3a={ev_counts['E3a']}, E3b={ev_counts['E3b']} (0 empty)")
     print(f"  - Publication status: published={status_counts['published']}, preprint={status_counts['preprint']}, accepted_forth={status_counts['accepted (forth.)']}")
     print(f"  - BibTeX entries: {len(entries)} ({dict(entry_types)}), 0 non-ASCII, 0 doi+url redundancies")
-    print(f"  - G01-G62 research resources: {len(g_rows)}")
-    print("  - Third-party PDFs in repo: 0")
+    print(f"  - Research resource entries (G01-G62 / R1-R62): {len(g_rows)}")
+    print("  - Third-party PDFs in archive: 0")
     return 0
 
 

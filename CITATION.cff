@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this curated Embodied Audio-Visual Navigation (AVN) bibliographic corpus, normalized BibTeX library, code/dataset index, structured evidence base, or reproducibility scripts in your research, please cite this repository."
 title: "Awesome-Audio-Visual-Navigation: A Curated Bilingual Literature Corpus, Normalized BibTeX, Code & Dataset Index, and Structured Evidence Base for Embodied Audio-Visual Navigation (1997-2026)"
 type: dataset
-version: "v1.1.0-avn-corpus-2026"
-date-released: "2026-12-04"
+version: "v1.2.0-avn-corpus-2026"
+date-released: "2026-12-14"
 license: CC-BY-4.0
 repository-code: "https://github.com/xiaoxu819/Awesome-Audio-Visual-Navigation"
 url: "https://github.com/xiaoxu819/Awesome-Audio-Visual-Navigation"
@@ -23,11 +23,12 @@ keywords:
 abstract: >-
   A curated, reproducible, bilingual (English/Chinese) open research resource repository
   for Embodied Audio-Visual Navigation (AVN), locked at the 2026-11-25 corpus cutoff and
-  synchronized with the post-audit R3 survey baseline (v1.1.0). It integrates bibliographic
+  synchronized with the post-audit survey baseline (v1.2.0). It integrates bibliographic
   metadata and official publisher/DOI/arXiv links for 297 full-text-verified papers
   spanning 1997-2026 across six thematic categories (A-F), a Crossref/arXiv-verified
-  normalized BibTeX library compiled with zero warnings under Springer Nature sn-basic,
+  pure-ASCII normalized BibTeX library verified under standard LaTeX author-year styles
+  (compatible with Elsevier elsarticle-harv, natbib, and Zotero/JabRef),
   191 verified open-source code/project URLs across 162 papers, 62 simulators/datasets/benchmarks
-  (G01-G62), a 3-round structured evidence base (P001-P297) with orthogonal evidence-level
+  (G01-G62 / R1-R62), a 3-round structured evidence base (P001-P297) with orthogonal evidence-level
   (E1-E3b) and five-tier physical execution (35/5/15/54/188) annotations, reproducibility
   verification scripts, and interactive bilingual deep-read reports for six foundational AVN papers.
