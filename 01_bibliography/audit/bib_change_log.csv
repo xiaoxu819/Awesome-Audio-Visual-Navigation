@@ -1,4 +1,4 @@
-﻿条目 key,字段,原值,新值,修改依据,来源
+条目 key,字段,原值,新值,修改依据,来源
 adebi2026eccv-audiovisual,publisher,Springer Nature Switzerland,Springer,同一出版商的两种写法合并,Crossref publisher: Springer Nature Switzerland
 anderson2018arxiv-evaluation,eprint,1807.06757,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
 anderson2018arxiv-evaluation,eprinttype,arXiv,,去除与 howpublished 重复的 arXiv 编号输出,Crossref/arXiv 元数据
@@ -162,3 +162,11 @@ zhang2026arxiv-beyond,primaryclass,cs.RO,,去除与 howpublished 重复的 arXiv
 zhang2026arxiv-beyond,doi,10.48550/arXiv.2607.18794,,预印本无正式出版 DOI，避免与 arXiv 标识重复,arXiv API
 zhang2026iconip-advancing,publisher,Springer Nature Singapore,Springer,同一出版商的两种写法合并,Crossref publisher: Springer Nature Singapore
 zhou2025eccv-navgpt2,publisher,Springer Nature Switzerland,Springer,同一出版商的两种写法合并,Crossref publisher: Springer Nature Switzerland
+krantz2022arxiv-instancespecific,entry_identity,krantz2023iccv-navigating (@inproceedings 2023; 10 authors; doi:10.1109/iccv51070.2023.01002),krantz2022arxiv-instancespecific (@misc 2022; 5 authors; arXiv:2211.15876),还原 P251/E19 为原始纳入的 2022 五作者 arXiv 预印本（修复与十作者 ICCV 2023 论文误拼；E2/published 改 E3a/preprint）,原始纳入台账与本地全文核验 (arXiv:2211.15876)
+an2023iccv-bevbert,note,,Accepted forthcoming manuscript (arXiv:2212.04385v2; unarchived in CVF/IEEE ICCV 2023 proceedings),F09-06 明确标注 BEVBert 未在 CVF/IEEE ICCV 2023 论文集归档（保持 E3b）,CVF ICCV 2023 OpenAccess & Crossref API 实测
+gao2023icra-sonicverse,entry_addition,not_in_baseline_297,"P298/A47 (@inproceedings, 2023, E1, T1)",F01 独立有界补筛纳入 Block I 核心视听导航研究,https://doi.org/10.1109/icra48891.2023.10160461
+gan2022cvpr-finding,entry_addition,not_in_baseline_297,"P299/A48 (@inproceedings, 2022, E1, T5)",F01 独立有界补筛纳入 Block I 核心视听导航研究,https://doi.org/10.1109/cvpr52688.2022.01027
+yin2024iros-disentangled,entry_addition,not_in_baseline_297,"P300/A49 (@inproceedings, 2024, E1, T5)",F01 独立有界补筛纳入 Block I 核心视听导航研究,https://doi.org/10.1109/iros58592.2024.10802429
+mullen2025ral-homeemergency,entry_addition,not_in_baseline_297,"P301/A50 (@article, 2025, E1, T1)",F01 独立有界补筛纳入 Block I 核心视听导航研究,https://doi.org/10.1109/lra.2025.3561570
+kondoh2025iccv-descrl,entry_addition,not_in_baseline_297,"P302/A51 (@inproceedings, 2025, E1, T5)",F01 独立有界补筛纳入 Block I 核心视听导航研究,https://doi.org/10.1109/iccv51701.2025.00660
+huang2026arxiv-adapt,entry_addition,not_in_baseline_297,"P303/A52 (@misc, 2026, E3a, T5)",F01 独立有界补筛纳入 Block I 核心视听导航研究,https://arxiv.org/abs/2610.15956

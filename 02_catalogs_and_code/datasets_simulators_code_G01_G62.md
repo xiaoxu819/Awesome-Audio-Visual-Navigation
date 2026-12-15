@@ -1,10 +1,10 @@
 # Datasets, Simulators, Acoustic Tools & Benchmarks (G01–G62) / 数据集、仿真平台、声场工具与评测入口总表
 
-> [⬅️ Back to Catalogs & Code Index](./README.md) · [🏠 Repository Home (EN)](../README.md) · [🏠 仓库中文主页](../README_zh.md) · [📥 Download CSV](./datasets_simulators_code_G01_G62.csv)
+> [🏠 Archive Home](../README.md) · [📥 Download CSV](./datasets_simulators_code_G01_G62.csv)
 
 This index provides all **62 verified resource entries (`G01–G62`)** extracted directly from the OOXML hyperlinks of the curated literature catalog (cutoff: `2026-11-25`), covering **73 official entry URLs** across 5 functional groups.
 
-本总表从《具身视听导航文献集（截至 2026-11-25）》OOXML 嵌入式超链接中完整提取全部 **62 项资源入口（`G01–G62`）**，共涵盖 **73 个官方直连地址**，按 5 大功能分组呈现。
+本总表从截至 `2026-11-25` 的基线文献集嵌入式超链接中完整提取全部 **62 项资源入口（`G01–G62`）**，共涵盖 **73 个官方直连地址**，按 5 大功能分组呈现（与 303 篇最终分析集配套的补充材料 `Table S3` `R1–R62` 一一对应）。
 
 ## Group Overview / 分组总览
 
@@ -30,7 +30,7 @@ This index provides all **62 verified resource entries (`G01–G62`)** extracted
 | **G10** | **AV-GeN（方法正式名 AFSO）**<br><sub>AV-GeN（AFSO）项目页</sub> | 展示面向未听声音类别泛化的音频特征相似度对比优化与频谱增强方案 | 网页公开直连 | [AV-GeN（AFSO）项目页](https://av-gen.github.io/) |
 | **G11** | **Audio-Visual Waypoint Navigation（ICLR 2021）**<br><sub>AV-WaN 动态航路点项目页</sub> | 提供声学记忆图与动态高层航路点规划的论文演示及指向 SoundSpaces 主仓库的实现说明 | 德克萨斯大学奥斯汀分校项目页免登录直连 | [AV-WaN 动态航路点项目页](https://vision.cs.utexas.edu/projects/audio_visual_waypoints/) |
 | **G12** | **OmniEcho 与 OmniEchoBench**<br><sub>GitHub OmniEcho 官方仓库 · HuggingFace OmniEchoBench 全量数据</sub> | 评测全模态具身智能体在真实一阶 Ambisonics（FOA）录音下的空间问答（197 场景/2,972 问答）与预录听点虚拟闭环导航（30 真实环境/900 样本） | GitHub 代码与 Hugging Face 全量 208.4 GB 媒体资产（13,890 个 FOA .wav、197 个视频与 60 个 .glb 网格）均已公开直连下载 | [GitHub OmniEcho 官方仓库](https://github.com/PKU-VaLuE-Lab/OmniEcho) · [HuggingFace OmniEchoBench 全量数据](https://huggingface.co/datasets/PKU-VaLuE-Lab/OmniEchoBench) |
-| **G13** | **BCNav 方位条件深度连续控制协议（IEEE RO-MAN 2026）**<br><sub>BCNav 论文协议入口（arXiv）</sub> | 参照“带混响噪声 DOA＋深度图 → 10 Hz 8 步速度序列”仿真到真机闭环设计（进入 1 m 自动终止，<0.2 m 抑制线速度） | arXiv 全文免登录公开阅读（注：论文所印 GitHub 地址 york1to/bcnav 实测返回 404 暂未公开） | [BCNav 论文协议入口（arXiv）](https://arxiv.org/abs/2609.37084) |
+| **G13** | **BCNav 方位条件深度连续控制协议（IEEE RO-MAN 2026）**<br><sub>BCNav 论文协议入口（arXiv）</sub> | 参照“带混响噪声 DOA＋深度图 → 10 Hz 8 步速度序列”仿真到真机闭环设计（按进入目标 1 m 范围计到达成功；实机停机机制未单列。下视野最小深度低于 0.2 m 时抑制前进，仍可转向） | arXiv 全文免登录公开阅读（注：论文所印 GitHub 地址 york1to/bcnav 实测返回 404 暂未公开） | [BCNav 论文协议入口（arXiv）](https://arxiv.org/abs/2609.37084) |
 | **G14** | **RAO-Nav（NeurIPS 2026）**<br><sub>RAO-Nav 官方代码库</sub> | 全模态大语言模型（Qwen2.5-Omni / Baichuan-Omni）零样本语义视听导航推理、潜空间历史帧检索（LNR）与定位专家权重配置 | GitHub 仓库公开免登录直连 | [RAO-Nav 官方代码库](https://github.com/rikeilong/OmniAV_Nav) |
 | **G15** | **Long-Horizon Audio-Visual-Language Navigation（LH-AVLN）**<br><sub>LH-AVLN 预印本任务协议页</sub> | 查阅 2–4 目标有序/无序导航（类别、语言、图像三种目标模态，共 156,550 实例）任务定义及 PAG-Nav / MAV-Nav 基线协议 | arXiv 免登录访问（注：数据集与官方代码暂未开源） | [LH-AVLN 预印本任务协议页](https://arxiv.org/abs/2607.03920) |
 | **G16** | **AVLEN 视听语言求助导航（NeurIPS 2022）**<br><sub>AVLEN 补充数据存档（Zenodo） · GitHub AVLEN 代码</sub> | 提供分层强化学习主动求助策略训练/测试源码及预训练权重与辅助指令数据 | Zenodo 与 MERL GitHub 仓库均公开免登录下载 | [AVLEN 补充数据存档（Zenodo）](https://zenodo.org/records/7871765) · [GitHub AVLEN 代码](https://github.com/merlresearch/avlen) |
@@ -70,7 +70,7 @@ This index provides all **62 verified resource entries (`G01–G62`)** extracted
 | **G40** | **IEEE-AASP LOCATA Corpus**<br><sub>LOCATA 真实多阵列声源定位与跟踪语料</sub> | 配备光学动捕毫米级真值的真实室内单/多说话人、静态/移动声源与移动机器人（Nao 头阵、DICIT 阵、Eigenmike、助听器）实录语料，作为听觉定位跟踪金标准 | 项目页链接至 Zenodo 免登录公开下载（CC BY 4.0） | [LOCATA 真实多阵列声源定位与跟踪语料](https://www.locata.lms.tf.fau.de/corpus/) |
 | **G41** | **DCASE 2023 Task 3（真实空间声景声事件定位与检测）**<br><sub>DCASE 2023 SELD（Task 3）评测任务页</sub> | 基于 STARSS23 定义多类重叠声事件联合检测与方位误差评测（注：该链接仅对应 2023 单届协议，2024 年新增三维距离估计 RDE 指标需切换对应年份页，且感知得分不等价于导航成功率） | 网页公开直连 | [DCASE 2023 SELD（Task 3）评测任务页](https://dcase.community/challenge2023/task-sound-event-localization-and-detection-evaluated-in-real-spatial-sound-scenes) |
 | **G42** | **Google AudioSet**<br><sub>AudioSet 大规模声音事件本体与索引</sub> | 涵盖 632 个层级化声音事件类别的 200 万条 10 秒片段时间戳标注，是 SAVi、SAVN-CE、BAT 构建目标声与干扰声类别池的上游源 | 官网公开 CSV 标注与特征下载（原始 YouTube 音频受视频下架影响需用 yt-dlp 抓取或复用衍生清洗包） | [AudioSet 大规模声音事件本体与索引](https://research.google.com/audioset/) |
-| **G43** | **Freesound Dataset 50K（IEEE/ACM TASLP 2022）**<br><sub>FSD50K 开放人类标注声音事件集</sub> | 51,197 段覆盖 AudioSet 200 个类别的无版权壁垒高质量开放音频，适合构造完全可复现的未听声音与多源混音负样本 | Zenodo 开放获取（CC BY 4.0）一键直下，链接永久固定 | [FSD50K 开放人类标注声音事件集](https://zenodo.org/records/4060432) |
+| **G43** | **Freesound Dataset 50K（IEEE/ACM TASLP 2022）**<br><sub>FSD50K 开放人类标注声音事件集</sub> | 51,197 段覆盖 AudioSet 200 个类别的人工标注开放音频，适合构造可复现的未听声音与多源混音负样本（数据集合按 CC BY 4.0 分发，单条音频沿用各自 Freesound 许可，含 CC-BY-NC 与 CC Sampling+；复用或再分发前须逐条核验单剪辑许可） | Zenodo 开放获取一键直下（集合许可 CC BY 4.0；单条音频适用各自 Freesound 许可，含 CC-BY-NC 与 CC Sampling+，复用或再分发前须逐条核验），链接永久固定 | [FSD50K 开放人类标注声音事件集](https://zenodo.org/records/4060432) |
 | **G44** | **Dataset for Environmental Sound Classification（ESC-50）**<br><sub>ESC-50 环境声分类基准仓库</sub> | 50 类常见室内外环境声（2,000 段 5 秒干净切片），常用于小样本跨声类泛化与预训练探针测试 | GitHub 仓库内直接托管全量 .wav 文件免登录下载 | [ESC-50 环境声分类基准仓库](https://github.com/karolpiczak/ESC-50) |
 | **G45** | **Ego4D（CVPR 2022）**<br><sub>Ego4D 第一视角日常交互大规模数据集</sub> | 超 3,670 小时真实世界第一视角穿戴式视听视频（含视听对话说话人定位 AVD 基准），用于移动观察者自我中心视听对齐预训练 | 官网在线签署学术许可协议后通过 AWS CLI 工具按需分块下载 | [Ego4D 第一视角日常交互大规模数据集](https://ego4d-data.org/) |
 | **G46** | **Apple Spatial LibriSpeech（Interspeech 2023）**<br><sub>Spatial LibriSpeech 合成空间语音库</sub> | 超 650 小时带声源方位、距离、DRR 与 T30 标注的合成空间语音，适合预训练三维空间音频编码器 | GitHub 公开元数据与说明（注：公开下载目前仅提供 4 通道一阶 Ambisonics FOA 版本，19 通道原始阵列音频尚未开放托管） | [Spatial LibriSpeech 合成空间语音库](https://github.com/apple-aiml-research/ml-spatial-librispeech) |

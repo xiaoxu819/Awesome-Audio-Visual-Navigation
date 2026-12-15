@@ -1,6 +1,6 @@
 # Category D: Vision-and-Language Navigation & Interaction / D 类：视觉语言导航与交互
 
-> [⬅️ Back to Catalogs & Code Index](../README.md) · [🏠 Repository Home (EN)](../../README.md) · [🏠 仓库中文主页](../../README_zh.md)
+> [🏠 Archive Home](../../README.md)
 
 - **Coverage / 收录规模**: **83** papers (`D01–D83`, `P150–P232`)
 - **CCF Tier Breakdown / CCF 评级分布**: CCF-A `47` · CCF-B `14` · CCF-C `2` · Unranked/Preprint `20`
@@ -80,7 +80,7 @@
 | ID | Year | Venue & CCF | Title (EN / 中文) | Paper Links | Code / Project | Tier & Ev. |
 |:---:|:---:|---|---|---|---|:---:|
 | **D53**<br><sub>P202</sub> | 2020 | CoRL 2019（PMLR v100，2020 年出版）：394–406 `Other` | **Vision-and-Dialog Navigation**<br><sub>视觉与对话导航 · BibKey: `thomason2020corl-visionanddialog`</sub> | [PMLR](https://proceedings.mlr.press/v100/thomason20a.html) | [Project](https://cvdn.dev) | `T5`<br><sub>`E1`</sub> |
-| **D54**<br><sub>P203</sub> | 2020 | AAAI 34(03)：2589–2596 `CCF-A` | **Just Ask: An Interactive Learning Framework for Vision and Language Navigation**<br><sub>主动提问：面向视觉语言导航的交互式学习框架 · BibKey: `chi2020aaai-just`</sub> | [DOI](https://doi.org/10.1609/aaai.v34i03.5627) · [arXiv](https://arxiv.org/abs/1912.00915) · [Official](https://cdn.amazon.science/a6/cd/f76efcfb42b6ba4822fdcfc47a3b/just-ask-an-interactive-learning-framework-for-vision-and-language-navigation.pdf) | — | `T5`<br><sub>`E1`</sub> |
+| **D54**<br><sub>P203</sub> | 2020 | AAAI 34(03)：2459–2466 `CCF-A` | **Just Ask: An Interactive Learning Framework for Vision and Language Navigation**<br><sub>主动提问：面向视觉语言导航的交互式学习框架 · BibKey: `chi2020aaai-just`</sub> | [DOI](https://doi.org/10.1609/aaai.v34i03.5627) · [arXiv](https://arxiv.org/abs/1912.00915) · [Official](https://cdn.amazon.science/a6/cd/f76efcfb42b6ba4822fdcfc47a3b/just-ask-an-interactive-learning-framework-for-vision-and-language-navigation.pdf) | — | `T5`<br><sub>`E1`</sub> |
 | **D55**<br><sub>P204</sub> | 2020 | CVPR `CCF-A` | **REVERIE: Remote Embodied Visual Referring Expression in Real Indoor Environments**<br><sub>REVERIE：真实室内环境中的远程具身视觉指代表达 · BibKey: `qi2020cvpr-reverie`</sub> | [DOI](https://doi.org/10.1109/cvpr42600.2020.01000) · [arXiv](https://arxiv.org/abs/1904.10151) · [CVF](https://openaccess.thecvf.com/content_CVPR_2020/html/Qi_REVERIE_Remote_Embodied_Visual_Referring_Expression_in_Real_Indoor_Environments_CVPR_2020_paper.html) | [GitHub](https://github.com/YuankaiQi/REVERIE) | `T5`<br><sub>`E1`</sub> |
 | **D56**<br><sub>P205</sub> | 2020 | EMNLP `CCF-B` | **Room-Across-Room: Multilingual Vision-and-Language Navigation with Dense Spatiotemporal Grounding**<br><sub>Room-Across-Room：带稠密时空落地的多语言视觉语言导航 · BibKey: `ku2020emnlp-roomacrossroom`</sub> | [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.356) · [ACL](https://aclanthology.org/2020.emnlp-main.356/) | [GitHub](https://github.com/google-research-datasets/RxR) | `T5`<br><sub>`E1`</sub> |
 | **D57**<br><sub>P206</sub> | 2021 | IJCV 129(1)：246–266（2020 在线首发） `CCF-A` | **Talk2Nav: Long-Range Vision-and-Language Navigation with Dual Attention and Spatial Memory**<br><sub>Talk2Nav：融合双重注意力与空间记忆的远程视觉语言导航 · BibKey: `vasudevan2021ijcv-talk2nav`</sub> | [DOI](https://doi.org/10.1007/s11263-020-01374-3) · [arXiv](https://arxiv.org/abs/1910.02029) | — | `T5`<br><sub>`E1`</sub> |

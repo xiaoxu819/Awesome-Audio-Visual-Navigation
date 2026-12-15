@@ -1,6 +1,6 @@
 # Category F: Simulators, Scenes & Evaluation Methodology / F 类：场景模拟与评测方法
 
-> [⬅️ Back to Catalogs & Code Index](../README.md) · [🏠 Repository Home (EN)](../../README.md) · [🏠 仓库中文主页](../../README_zh.md)
+> [🏠 Archive Home](../../README.md)
 
 - **Coverage / 收录规模**: **18** papers (`F01–F18`, `P280–P297`)
 - **CCF Tier Breakdown / CCF 评级分布**: CCF-A `11` · CCF-B `0` · CCF-C `0` · Unranked/Preprint `7`

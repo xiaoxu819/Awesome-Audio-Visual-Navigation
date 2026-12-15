@@ -1,28 +1,28 @@
 # Verified Open-Source Code, Project Pages & Dataset Repositories / 已核实开源代码仓库、项目主页与数据入口专表
 
-> [⬅️ Back to Catalogs & Code Index](./README.md) · [🏠 Repository Home (EN)](../README.md) · [🏠 仓库中文主页](../README_zh.md) · [🧰 G01–G62 Simulators & Datasets](./datasets_simulators_code_G01_G62.md)
+> [🏠 Archive Home](../README.md) · [🧰 G01–G62 Simulators & Datasets](./datasets_simulators_code_G01_G62.md)
 
-This dedicated directory aggregates all **162 papers** (out of 297) that have verified official code repositories, project pages, model weights, or open datasets (**191 unique URLs**), cross-verified strictly from local authoritative sources (curated OOXML catalog assets, author-declared PDF links excluding References & cited third-party libraries, and the 6 foundational paper deep-reads). For dedicated simulators, acoustic datasets, and benchmark suites, also see [`datasets_simulators_code_G01_G62.md`](./datasets_simulators_code_G01_G62.md) (**62 entries / 73 URLs**).
+This dedicated directory aggregates all **164 papers** (out of 303) that have verified official code repositories, project pages, model weights, or open datasets (**193 unique URLs**), cross-verified strictly from local authoritative sources (curated catalog assets, author-declared PDF links excluding References & cited third-party libraries, and F01 bounded supplemental primary PDFs). For dedicated simulators, acoustic datasets, and benchmark suites, also see [`datasets_simulators_code_G01_G62.md`](./datasets_simulators_code_G01_G62.md) (**62 entries / 73 URLs**).
 
-本专表汇集全库 297 篇论文中经本地多源交叉核实存在官方开源代码库、项目展示页、模型权重或公开数据集的 **162 篇论文**（去重后共 **191 个唯一官方链接**），所有链接均严格溯源于本地文献集 OOXML 资产、论文原文作者自述（已排除参考文献与第三方引用基线误抓）及 6 篇奠基精读档案，绝无编造。平台级仿真器与基准套件详见 [`datasets_simulators_code_G01_G62.md`](./datasets_simulators_code_G01_G62.md)（**G01–G62 共 62 项 / 73 个直链**）。
+本专表汇集全库 303 篇论文中经本地多源交叉核实存在官方开源代码库、项目展示页、模型权重或公开数据集的 **164 篇论文**（去重后共 **193 个唯一官方链接**），所有链接均严格溯源于本地文献集资产、论文原文作者自述及 F01 补筛一手原文核查，绝无编造。平台级仿真器与基准套件详见 [`datasets_simulators_code_G01_G62.md`](./datasets_simulators_code_G01_G62.md)（**G01–G62 共 62 项 / 73 个直链**）。
 
 ## Summary by Category / 按专题分类统计
 
 | Category / 专题 | Papers with Verified Code/Project / 有开源资源篇数 | Total Papers / 该类总篇数 | Coverage / 覆盖率 |
 |---|---:|---:|---:|
-| **A**: Core Audio-Visual Navigation / 核心视听导航 | **19** | 46 | 41.3% |
+| **A**: Core Audio-Visual Navigation / 核心视听导航 | **21** | 52 | 40.4% |
 | **B**: Robot Audition & Active Localization / 机器人听觉与主动定位 | **11** | 40 | 27.5% |
 | **C**: Spatial Audio & Audio-Visual Representation / 空间音频与视听表征 | **39** | 63 | 61.9% |
 | **D**: Vision-and-Language Navigation & Interaction / 视觉语言导航与交互 | **55** | 83 | 66.3% |
 | **E**: Visual & Open-Vocabulary Navigation / 纯视觉与开放目标导航 | **25** | 47 | 53.2% |
 | **F**: Simulators, Scenes & Evaluation Methodology / 场景模拟与评测方法 | **13** | 18 | 72.2% |
-| **Total / 合计** | **162** | **297** | **54.5%** |
+| **Total / 合计** | **164** | **303** | **54.1%** |
 
-## Category A: Core Audio-Visual Navigation / 核心视听导航 (19 papers)
+## Category A: Core Audio-Visual Navigation / 核心视听导航 (21 papers)
 
 | ID | Year | Venue | Paper Title (EN / 中文) | Verified Code / Project / Dataset Links | Tier & Ev. |
 |:---:|:---:|---|---|---|:---:|
-| **A02** | 2020 | ECCV（LNCS 12351：18–36） | **SoundSpaces: Audio-Visual Navigation in 3D Environments**<br><sub>SoundSpaces：三维环境中的视听导航</sub> | [GitHub](https://github.com/facebookresearch/sound-spaces) (`github.com/facebookresearch/sound-spaces`) | `T5` · `E1` |
+| **A02** | 2020 | ECCV（LNCS 12351：17–36） | **SoundSpaces: Audio-Visual Navigation in 3D Environments**<br><sub>SoundSpaces：三维环境中的视听导航</sub> | [GitHub](https://github.com/facebookresearch/sound-spaces) (`github.com/facebookresearch/sound-spaces`) | `T5` · `E1` |
 | **A03** | 2021 | ICLR | **Learning to Set Waypoints for Audio-Visual Navigation**<br><sub>面向视听导航的航路点学习</sub> | [GitHub](https://github.com/facebookresearch/sound-spaces) (`github.com/facebookresearch/sound-spaces`) | `T5` · `E1` |
 | **A04** | 2021 | CVPR：15516–15525 | **Semantic Audio-Visual Navigation**<br><sub>语义视听导航</sub> | [GitHub](https://github.com/facebookresearch/sound-spaces) (`github.com/facebookresearch/sound-spaces`) | `T5` · `E1` |
 | **A05** | 2022 | NeurIPS Datasets and Benchmarks | **SoundSpaces 2.0: A Simulation Platform for Visual-Acoustic Learning**<br><sub>SoundSpaces 2.0：面向视声学习的仿真平台</sub> | [GitHub](https://github.com/facebookresearch/sound-spaces) (`github.com/facebookresearch/sound-spaces`)<br>[GitHub](https://github.com/facebookresearch/rlr-audio-propagation) (`github.com/facebookresearch/rlr-audio-propagation`)<br>[Project](https://soundspaces.org/challenge) (`soundspaces.org/challenge`) | `T4` · `E1` |
@@ -41,18 +41,20 @@ This dedicated directory aggregates all **162 papers** (out of 297) that have ve
 | **A39** | 2026 | AAAI 40(22)：18234–18242 | **NaVLA²: A Vision-Language-Audio-Action Model for Multimodal Instruction Navigation**<br><sub>NaVLA²：面向多模态指令导航的视觉-语言-音频-动作模型</sub> | [GitHub](https://github.com/felixfjg/NaVLA) (`github.com/felixfjg/NaVLA`) | `T5` · `E1` |
 | **A40** | 2026 | arXiv | **OmniEcho: Audio-Visual Spatial Understanding for Omni-Modal Embodied Agents**<br><sub>OmniEcho：面向全模态具身智能体的视听空间理解</sub> | [GitHub](https://github.com/PKU-VaLuE-Lab/OmniEcho) (`github.com/PKU-VaLuE-Lab/OmniEcho`)<br>[HuggingFace](https://huggingface.co/datasets/PKU-VaLuE-Lab/OmniEchoBench) (`huggingface.co/datasets/PKU-VaLuE-Lab/OmniEchoBench`) | `T3` · `E3a` |
 | **A41** | 2026 | NeurIPS（官方接收已核；文集待刊） | **RAO-Nav: Probing Omni-Language Models for Zero-shot Semantic Audio-Visual Navigation**<br><sub>RAO-Nav：探测全模态语言模型的零样本语义视听导航</sub> | [GitHub](https://github.com/rikeilong/OmniAV_Nav) (`github.com/rikeilong/OmniAV_Nav`) | `T5` · `E3b` |
+| **A47** | 2023 | ICRA：704–711 | **Sonicverse: A Multisensory Simulation Platform for Embodied Household Agents that See and Hear**<br><sub>Sonicverse：面向能看会听具身家庭智能体的多感官仿真平台</sub> | [GitHub](https://github.com/StanfordVL/Sonicverse) (`github.com/StanfordVL/Sonicverse`) | `T1` · `E1` |
+| **A48** | 2022 | CVPR：10523–10533 | **Finding Fallen Objects Via Asynchronous Audio-Visual Integration**<br><sub>通过异步视听融合寻找跌落物体</sub> | [Project](http://fallen-object.csail.mit.edu) (`fallen-object.csail.mit.edu`) | `T5` · `E1` |
 
 ## Category B: Robot Audition & Active Localization / 机器人听觉与主动定位 (11 papers)
 
 | ID | Year | Venue | Paper Title (EN / 中文) | Verified Code / Project / Dataset Links | Tier & Ev. |
 |:---:|:---:|---|---|---|:---:|
 | **B05** | 2010 | Advanced Robotics 24(5–6)：739–761 | **Design and implementation of robot audition system 'HARK' - Open source software for listening to three simultaneous speakers**<br><sub>机器人听觉系统 HARK 的设计与实现：面向三位并发说话人的开源软件</sub> | [Project](https://www.hark.jp) (`www.hark.jp`) | `T5` · `E1` |
-| **B17** | 2019 | IROS：7020–7025 | **Audio-visual sensing from a quadcopter: dataset and baselines for source localization and sound enhancement**<br><sub>四旋翼平台的视听感知：声源定位与语音增强数据集及基线</sub> | [Project](https://cis.eecs.qmul.ac.uk/projects/avq) (`cis.eecs.qmul.ac.uk/projects/avq`) | `T4` · `E1` |
-| **B20** | 2023 | IEEE RA-L 7(4)：8964–8971 | **Blind as a Bat: Audible Echolocation on Small Robots**<br><sub>如蝙蝠般失明：小型机器人上的可听回声定位</sub> | [GitHub](https://github.com/LCAV/audioROS) (`github.com/LCAV/audioROS`) | `T2` · `E1` |
+| **B17** | 2019 | IROS：5320–5325 | **Audio-visual sensing from a quadcopter: dataset and baselines for source localization and sound enhancement**<br><sub>四旋翼平台的视听感知：声源定位与语音增强数据集及基线</sub> | [Project](https://cis.eecs.qmul.ac.uk/projects/avq) (`cis.eecs.qmul.ac.uk/projects/avq`) | `T4` · `E1` |
+| **B20** | 2023 | IEEE RA-L 8(3)：1271–1278 | **Blind as a Bat: Audible Echolocation on Small Robots**<br><sub>如蝙蝠般失明：小型机器人上的可听回声定位</sub> | [GitHub](https://github.com/LCAV/audioROS) (`github.com/LCAV/audioROS`) | `T2` · `E1` |
 | **B28** | 2020 | IEEE/ACM TASLP 28：1620–1643 | **The LOCATA Challenge: Acoustic Source Localization and Tracking**<br><sub>LOCATA 挑战赛：声源定位与跟踪</sub> | [Project](https://www.locata.lms.tf.fau.de/corpus) (`www.locata.lms.tf.fau.de/corpus`) | `T4` · `E1` |
-| **B29** | 2022 | IROS：7105–7112 | **Audio-Visual Depth and Material Estimation for Robot Navigation**<br><sub>面向机器人导航的视听深度与材质估计</sub> | [Project](https://gamma.umd.edu/researchdirections/sound/avdme) (`gamma.umd.edu/researchdirections/sound/avdme`) | `T4` · `E1` |
+| **B29** | 2022 | IROS：9239–9246 | **Audio-Visual Depth and Material Estimation for Robot Navigation**<br><sub>面向机器人导航的视听深度与材质估计</sub> | [Project](https://gamma.umd.edu/researchdirections/sound/avdme) (`gamma.umd.edu/researchdirections/sound/avdme`) | `T4` · `E1` |
 | **B30** | 2023 | Applied Sciences | **Audio-Visual Sound Source Localization and Tracking Based on Mobile Robot for The Cocktail Party Problem**<br><sub>面向鸡尾酒会问题的移动机器人视听声源定位与跟踪</sub> | [GitHub](https://github.com/ZhanboShiSE/AV-SSLT) (`github.com/ZhanboShiSE/AV-SSLT`) | `T1` · `E1` |
-| **B32** | 2025 | CoRL（PMLR v270，2025 年出版）：4208–4226 | **ANAVI: Audio Noise Awareness using Visual of Indoor environments for NAVIgation**<br><sub>ANAVI：利用室内视觉信息的音频噪声感知导航</sub> | [Project](https://anavi-corl24.github.io) (`anavi-corl24.github.io`) | `T3` · `E1` |
+| **B32** | 2025 | CoRL（PMLR v270，2025 年出版）：3924–3942 | **ANAVI: Audio Noise Awareness using Visual of Indoor environments for NAVIgation**<br><sub>ANAVI：利用室内视觉信息的音频噪声感知导航</sub> | [Project](https://anavi-corl24.github.io) (`anavi-corl24.github.io`) | `T3` · `E1` |
 | **B37** | 2026 | Science Robotics 11(112)：eadz9609 | **Saranga: MilliWatt Ultrasound for Navigation in Visually Degraded Environments on Palm-Sized Aerial Robots**<br><sub>Saranga：掌上无人机在视觉退化环境中基于毫瓦级超声的导航</sub> | [Project](https://pear.wpi.edu/research/saranga.html) (`pear.wpi.edu/research/saranga.html`)<br>[Dryad](https://datadryad.org/dataset/doi:10.5061/dryad.f1vhhmh9z) (`datadryad.org/dataset/doi:10.5061/dryad.f1vhhmh9z`) | `T1` · `E1` |
 | **B38** | 2026 | arXiv | **Open-Set Ego-Noise Separation for Legged-Robot Audition via Annotation-Free Adaptation and Pretrained-Model Transfer**<br><sub>基于无标注自适应与预训练模型迁移的足式机器人开放集自噪声分离</sub> | [GitHub](https://github.com/kokieto/EgoNoiseSeparation) (`github.com/kokieto/EgoNoiseSeparation`)<br>[HuggingFace](https://huggingface.co/kokieto/EgoNoiseSeparation) (`huggingface.co/kokieto/EgoNoiseSeparation`)<br>[Project](https://kokieto.github.io/EgoNoiseSeparation) (`kokieto.github.io/EgoNoiseSeparation`) | `T3` · `E3a` |
 | **B39** | 2026 | Interspeech | **What Do Neural Networks Learn for TDOA Estimation? A Cross-Architecture Probing Study**<br><sub>神经网络在 TDOA 估计中学到了什么：跨架构探针研究</sub> | [GitHub](https://github.com/york1to/cross-power-is-all-you-need) (`github.com/york1to/cross-power-is-all-you-need`) | `T4` · `E1` |
@@ -75,7 +77,7 @@ This dedicated directory aggregates all **162 papers** (out of 297) that have ve
 | **C20** | 2024 | CVPR | **Real Acoustic Fields: An Audio-Visual Room Acoustics Dataset and Benchmark**<br><sub>Real Acoustic Fields：视听房间声学数据集与基准</sub> | [GitHub](https://github.com/facebookresearch/real-acoustic-fields) (`github.com/facebookresearch/real-acoustic-fields`)<br>[Project](https://facebookresearch.github.io/real-acoustic-fields) (`facebookresearch.github.io/real-acoustic-fields`) | `T4` · `E1` |
 | **C21** | 2025 | ICCV | **Differentiable Room Acoustic Rendering with Multi-View Vision Priors**<br><sub>融合多视角视觉先验的可微房间声学渲染</sub> | [GitHub](https://github.com/HuMathe/av-dar) (`github.com/HuMathe/av-dar`)<br>[Project](https://humathe.github.io/avdar) (`humathe.github.io/avdar`) | `T4` · `E1` |
 | **C23** | 2025 | NeurIPS Datasets and Benchmarks：161982–162014 | **MRSAudio: A Large-Scale Multimodal Recorded Spatial Audio Dataset with Refined Annotations**<br><sub>MRSAudio：带精细标注的大规模多模态实录空间音频数据集</sub> | [GitHub](https://github.com/MRSAudio/MRSAudio_Main) (`github.com/MRSAudio/MRSAudio_Main`)<br>[HuggingFace](https://huggingface.co/datasets/MRSAudio/MRSAudio) (`huggingface.co/datasets/MRSAudio/MRSAudio`)<br>[Project](https://mrsaudio.github.io) (`mrsaudio.github.io`) | `T4` · `E1` |
-| **C24** | 2025 | IEEE Transactions on Visualization and Computer Graphics 31(5)：2886–2896 | **Multimodal Neural Acoustic Fields for Immersive Mixed Reality**<br><sub>面向沉浸式混合现实的多模态神经声场</sub> | [Project](https://mnafpaper.netlify.app) (`mnafpaper.netlify.app`) | `T5` · `E1` |
+| **C24** | 2025 | IEEE Transactions on Visualization and Computer Graphics 31(5)：3397–3407 | **Multimodal Neural Acoustic Fields for Immersive Mixed Reality**<br><sub>面向沉浸式混合现实的多模态神经声场</sub> | [Project](https://mnafpaper.netlify.app) (`mnafpaper.netlify.app`) | `T5` · `E1` |
 | **C25** | 2025 | ICLR | **NeRAF: 3D Scene Infused Neural Radiance and Acoustic Fields**<br><sub>NeRAF：融合三维场景的神经辐射与声场</sub> | [Project](https://amandinebtto.github.io/NeRAF) (`amandinebtto.github.io/NeRAF`) | `T5` · `E2` |
 | **C26** | 2026 | ECCV（LNCS：619–638） | **Audio-Visual Camera Pose Estimation with Passive Scene Sounds and In-the-Wild Video**<br><sub>利用被动场景声音与野外视频的视听相机位姿估计</sub> | [Project](https://vision.cs.utexas.edu/projects/av_camera_pose) (`vision.cs.utexas.edu/projects/av_camera_pose`) | `T4` · `E2` |
 | **C29** | 2020 | ECCV | **Multiple Sound Sources Localization from Coarse to Fine**<br><sub>由粗到细的多声源定位</sub> | [GitHub](https://github.com/shvdiwnkozbw/Multi-Source-Sound-Localization) (`github.com/shvdiwnkozbw/Multi-Source-Sound-Localization`) | `T4` · `E1` |

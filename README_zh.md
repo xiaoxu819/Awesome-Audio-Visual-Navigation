@@ -2,7 +2,7 @@
 
 # 具身视听导航（AVN）开放学术资源库
 
-**Awesome-Audio-Visual-Navigation：中英双语、可复核的具身视听导航（1997–2026）文献元数据索引（297 篇）、权威规范化 BibTeX、官方开源代码与数据集索引（G01–G62 / R1–R62）、三轮文献消化证据库及可复现性校验脚本**
+**Awesome-Audio-Visual-Navigation：中英双语、可复核的具身视听导航（1997–2026）文献元数据索引（303 篇 = 297 基线 + 6 F01 补筛）、权威规范化与闭合 BibTeX 套件（303 语料 / 308 总库）、官方开源代码与数据集索引（G01–G62 / R1–R62）、52 篇核心实机协议台账、12 篇跨分类对照台账及离线复现校验脚本**
 
 <p>
   <strong>🌐 Language / 语言切换：</strong>
@@ -12,10 +12,10 @@
 
 <p>
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
-  <a href="https://github.com/xiaoxu819/Awesome-Audio-Visual-Navigation/releases/tag/v1.2.0-avn-corpus-2026"><img src="https://img.shields.io/badge/Release-v1.2.0--avn--corpus--2026-0550ae?style=flat-square" alt="Release v1.2.0"></a>
-  <img src="https://img.shields.io/badge/Papers-297%20Curated%20Metadata-1f6feb?style=flat-square" alt="Papers: 297 Metadata">
-  <img src="https://img.shields.io/badge/Code%20%26%20Datasets-162%20Papers%20%2B%2062%20Platforms-2da44e?style=flat-square" alt="Code and Datasets">
-  <img src="https://img.shields.io/badge/BibTeX-LaTeX%20%26%20Crossref%20Verified-8250df?style=flat-square" alt="BibTeX Verified">
+  <a href="https://github.com/xiaoxu819/Awesome-Audio-Visual-Navigation/releases/tag/v1.3.0-avn-corpus-2026"><img src="https://img.shields.io/badge/Release-v1.3.0--avn--corpus--2026-0550ae?style=flat-square" alt="Release v1.3.0"></a>
+  <img src="https://img.shields.io/badge/Papers-303%20Curated%20Metadata%20(297%2B6)-1f6feb?style=flat-square" alt="Papers: 303 Metadata">
+  <img src="https://img.shields.io/badge/Code%20%26%20Datasets-164%20Papers%20%2B%2062%20Platforms-2da44e?style=flat-square" alt="Code and Datasets">
+  <img src="https://img.shields.io/badge/BibTeX-308%20Master%20%7C%200%20Errors-8250df?style=flat-square" alt="BibTeX Verified">
   <img src="https://img.shields.io/badge/Coverage-1997--2026%20(Cutoff%202026--11--25)-0969da?style=flat-square" alt="Coverage">
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY%204.0%20%2F%20MIT-d97706?style=flat-square" alt="License"></a>
   <a href="./README.md"><img src="https://img.shields.io/badge/Language-EN%20%2F%20%E4%B8%AD%E6%96%87-cf222e?style=flat-square" alt="Bilingual"></a>
@@ -23,11 +23,12 @@
 
 <p>
   <a href="#-仓库分模块目录架构">目录结构</a> ·
-  <a href="./02_catalogs_and_code/README.md">297 篇分类索引</a> ·
-  <a href="./02_catalogs_and_code/open_source_code_repositories.md">开源代码专表 (162 篇)</a> ·
+  <a href="./02_catalogs_and_code/README.md">303 篇分类索引</a> ·
+  <a href="./02_catalogs_and_code/open_source_code_repositories.md">开源代码专表 (164 篇)</a> ·
   <a href="./02_catalogs_and_code/datasets_simulators_code_G01_G62.md">数据集与仿真器 (G01–G62)</a> ·
-  <a href="./01_bibliography/avnav_references_normalized.bib">规范化 BibTeX</a> ·
-  <a href="./03_evidence_base/README.md">三轮证据库</a> ·
+  <a href="./01_bibliography/README.md">BibTeX 套件 (303 / 308)</a> ·
+  <a href="./03_evidence_base/README.md">证据库与 52 篇实机协议</a> ·
+  <a href="./04_tables_and_matrices/cross_taxonomy_12_studies.csv">12 篇跨分类对照</a> ·
   <a href="./04_foundational_deep_reads/README.md">6 篇奠基精读</a>
 </p>
 
@@ -35,17 +36,17 @@
 
 ---
 
-## 🎯 项目定位与顶刊开放科学标准
+## 🎯 项目定位与开放科学标准（`v1.3.0-avn-corpus-2026`）
 
 **Awesome-Audio-Visual-Navigation** 是面向 **具身视听导航（Embodied Audio-Visual Navigation, AVN）** 及相关交叉领域（机器人主动听觉、三维空间音频与脉冲响应 RIR 建模、视觉语言导航 VLN、纯视觉与开放词汇导航、具身仿真与评测协议）的**开放、版本化、全流程可审计**学术元数据资源库。
 
-本仓库对标国际权威期刊的开放研究数据可用性与长期可复现性规范构建，**仅公开托管客观书目元数据、官方出版商 DOI/链接、规范化 BibTeX、结构化证据表与统计复现脚本（不托管、不分发任何第三方受版权保护论文原文 PDF）**：
+**`v1.3.0-avn-corpus-2026`**（`2026-12-16`）在全部核心数据表、规范化与闭合 BibTeX 文献库及复现校验脚本上，与终版综述配套复现包保持**逐字节 SHA-256 一致**（**`303` 篇全库语料 = `297` 篇原始筛选基线 + `6` 篇 F01 独立有界补筛核心文献；检索截止日冻结于 `2026-11-25`；`308` 条总库闭合 BibTeX**），且**绝不托管或分发任何第三方受版权保护的论文 PDF**：
 
-1. **网页直读的中英双语全景索引**：将全部 **297 篇论文**（`A01–F18`，`P001–P297`）、**607 个官方访问链接**（DOI / arXiv / 出版商主页，100% 论文全覆盖）、**162 篇论文经逐条核验的 191 个官方开源代码与项目主页链接**，以及 **G01–G62（配套综述附表中亦一对一编为 R1–R62）共 62 项仿真器/数据集/声场工具（73 个官方链接）** 渲染为可直接点击的 Markdown 表格，并同步提供机器可读的 CSV / JSON 总表。
-2. **出版级规范化 BibTeX**：提供唯一权威最新版 [`avnav_references_normalized.bib`](./01_bibliography/avnav_references_normalized.bib)（297 条），经 Crossref REST API、arXiv API、OpenAlex、dblp 四源交叉核验，实现全字段纯 ASCII 规范化、零 `doi`+`url` 冗余，并在 TeX Live 2026 标准作者-年份制 BibTeX 流程下实测零错误通过（兼容 Elsevier `elsarticle-harv`、`natbib` 及 Zotero/JabRef）。
-3. **透明筛选与三轮全库证据库**：完整公开 `3,239` 条初检 → `2,198` 条去重与初筛候选 → `304` 篇全文候选 → **`297` 篇锁定语料**的透明筛选过程（显式记录 7 篇无公开/机构全文的剔除原因），开放三轮文献消化总库（`M0–M6`）、正交**证据质量分级（`E1/E2/E3a/E3b`）**、**物理真机部署五级分层（`35/5/15/54/188`）**以及 A 类 46 篇核心 AVN 的 **8×7 主机制 × 首要失败诊断精确矩阵**。
-4. **六篇视听导航奠基论文交互式双语精读**：内置单文件离线交互网页报告，对 **SAVi、SAVN-CE/MAGNet、BeDAViN/ENMuS³、RAVN、FA-AFP、BCNav** 六篇里程碑工作进行中英双语逐句精读与复现工程拆解。
-5. **自动化可复现性校验脚本（`scripts/reproduce_corpus_stats.py`）**：一键复现并校验四大板块分布（`46/103/130/18`）、五级物理执行分层（`35/5/15/54/188`）、证据等级分布（`154/106/31/6`）、BibTeX 与 `G01–G62` 闭合账目；全库轻量克隆仅 `< 15 MB`。
+1. **网页直读的中英双语全景索引**：涵盖全部 **303 篇论文**（`A01–F18`，`P001–P303`）、**618 个官方访问链接**（DOI / arXiv / 出版商主页，100% 论文全覆盖）、**164 篇论文经逐条核验的 193 个官方开源代码与项目主页链接**，以及 **G01–G62（配套综述附表一对一对应 R1–R62）共 62 项仿真器/数据集/声场工具（73 个官方链接）**，支持 GitHub 网页直读与 CSV / JSON 程序化读取。
+2. **出版级规范化与闭合 BibTeX 套件**：提供 [`avnav_references_normalized.bib`](./01_bibliography/avnav_references_normalized.bib)（`303` 条语料：`229` 会议、`41` 期刊、`33` 预印本；`230` 个已核验 DOI）、[`master_references_308.bib`](./01_bibliography/master_references_308.bib)（`+5` 篇奠基文献 `FND01–FND05` = `308` 条总库）、[`main_manuscript_192.bib`](./01_bibliography/main_manuscript_192.bib)（`192` 条）、[`supplementary_material_96.bib`](./01_bibliography/supplementary_material_96.bib)（`96` 条；共享 `80` / 并集 `208`）及 [`citation_mapping_table_308.csv`](./01_bibliography/citation_mapping_table_308.csv)，全字段纯 ASCII、零 `doi+url` 冗余，在 TeX Live 2026 标准作者-年份制 BibTeX 流程（`elsarticle-harv` / `natbib`）下零错误编译通过。
+3. **透明筛选、核心 52 篇实机协议与 12 篇跨分类台账**：严格分列 `297` 篇原始筛选基线（含 `-7` 篇无公开全文透明剔除日志）与 `181` 条 F01 独立有界补筛台账（[`f01_supplemental_screening_ledger.csv`](./03_evidence_base/screening_and_alignment/f01_supplemental_screening_ledger.csv)，净增 `+6` 篇 `P298–P303` / `A47–A52`），公开 [`core_52_protocols_evidence.csv`](./03_evidence_base/core_52_protocols_evidence.csv)（52 篇核心研究 / 61 条协议 `C1–C4` 证据）、[`cross_taxonomy_12_studies.csv`](./04_tables_and_matrices/cross_taxonomy_12_studies.csv)（固定 12 篇跨分类一手对照）、正交证据分级（`159 E1 / 105 E2 / 33 E3a / 6 E3b`）、五级物理真机分层（`35/6/16/54/192`）与 A 类 52 篇 **8×7 主机制 × 首要失败诊断精确矩阵**。
+4. **三脚本一键离线复现校验（`scripts/`）**：纯 Python 3.9+ 标准库零依赖，一键复核全库统计、双独立实现精确 Fisher 检验、核心 52 篇严格四条件动态推导（无硬编码/无预填布尔值）、BibTeX 闭合及 9 组负向反例 + 1 组正向行重排拦截。
+5. **六篇视听导航奠基论文交互式双语精读**：保留单文件离线交互网页报告，对 **SAVi、SAVN-CE/MAGNet、BeDAViN/ENMuS³、RAVN、FA-AFP、BCNav** 六篇里程碑工作进行中英双语逐句精读与复现拆解。
 
 ---
 
@@ -53,10 +54,10 @@
 
 ```mermaid
 flowchart TD
-    Root["具身视听导航研究生态 (297 篇全库论文 + 62 项平台资源, 1997-2026)"]
-    S1["板块一：核心视听导航 (46 篇, 15.5%)"]
-    S2["板块二：机器人听觉与空间声学 (103 篇, 34.7%)"]
-    S3["板块三：视觉与语言导航对照阵营 (130 篇, 43.8%)"]
+    Root["具身视听导航研究生态 (303 篇全库论文 = 297 基线 + 6 F01 + 62 项平台资源, 1997-2026)"]
+    S1["板块一：核心视听导航 (52 篇, 17.2%)"]
+    S2["板块二：机器人听觉与空间声学 (103 篇, 34.0%)"]
+    S3["板块三：视觉与语言导航对照阵营 (130 篇, 42.9%)"]
     S4["板块四：仿真器、数据集与评测基准 (18 篇 + 62 项入口)"]
 
     Root --> S1
@@ -64,7 +65,7 @@ flowchart TD
     Root --> S3
     Root --> S4
 
-    S1 --> A["A 类：核心视听导航 (A01-A46, 46 篇)"]
+    S1 --> A["A 类：核心视听导航 (A01-A52, 52 篇)"]
     S2 --> B["B 类：机器人听觉与主动定位 (B01-B40, 40 篇)"]
     S2 --> C["C 类：空间音频与视听表征 (C01-C63, 63 篇)"]
     S3 --> D["D 类：视觉语言导航与交互 (D01-D83, 83 篇)"]
@@ -79,16 +80,16 @@ flowchart TD
 
 | 专题分类 | 编号区间 | 数量 | CCF-A / B / C / 未定级 | 已核实开源代码/项目 | 网页直达入口 |
 |---|:---:|---:|:---:|---:|:---:|
-| **A 类 · 核心视听导航**（Core AVN） | `A01–A46` | **46 篇** | `13 / 6 / 10 / 17` | 19 篇 (41.3%) | [双语索引表](./02_catalogs_and_code/papers_by_category/A_core_audio_visual_navigation.md) |
-| **B 类 · 机器人听觉与主动定位**（Robot Audition） | `B01–B40` | **40 篇** | `5 / 11 / 8 / 16` | 11 篇 (27.5%) | [双语索引表](./02_catalogs_and_code/papers_by_category/B_robot_audition_active_localization.md) |
-| **C 类 · 空间音频与视听表征**（Spatial Audio & AV） | `C01–C63` | **63 篇** | `24 / 10 / 8 / 21` | 39 篇 (61.9%) | [双语索引表](./02_catalogs_and_code/papers_by_category/C_spatial_audio_av_representation.md) |
-| **D 类 · 视觉语言导航与交互**（VLN & Interaction） | `D01–D83` | **83 篇** | `54 / 12 / 2 / 15` | 55 篇 (66.3%) | [双语索引表](./02_catalogs_and_code/papers_by_category/D_vision_language_navigation_interaction.md) |
-| **E 类 · 纯视觉与开放目标导航**（Visual & Open-Vocab） | `E01–E47` | **47 篇** | `23 / 8 / 1 / 15` | 25 篇 (53.2%) | [双语索引表](./02_catalogs_and_code/papers_by_category/E_visual_open_vocab_navigation.md) |
-| **F 类 · 场景模拟与评测方法**（Simulators & Eval） | `F01–F18` | **18 篇** | `10 / 0 / 0 / 8` | 13 篇 (72.2%) | [双语索引表](./02_catalogs_and_code/papers_by_category/F_simulators_scenes_evaluation.md) |
-| **论文全库合计（语料锁定截至 `2026-11-25`）** | **`A01–F18`** | **297 篇** | **`129 / 47 / 29 / 92`** | **162 篇 (54.5%)** | [CSV 总表](./02_catalogs_and_code/papers_master_index.csv) · [JSON 总表](./02_catalogs_and_code/papers_master_index.json) |
+| **A 类 · 核心视听导航**（Core AVN） | `A01–A52` | **52 篇** | `15 / 8 / 11 / 18` | 21 篇 (40.4%) | [双语索引表](./02_catalogs_and_code/papers_by_category/A_core_audio_visual_navigation.md) |
+| **B 类 · 机器人听觉与主动定位**（Robot Audition） | `B01–B40` | **40 篇** | `1 / 9 / 7 / 23` | 11 篇 (27.5%) | [双语索引表](./02_catalogs_and_code/papers_by_category/B_robot_audition_active_localization.md) |
+| **C 类 · 空间音频与视听表征**（Spatial Audio & AV） | `C01–C63` | **63 篇** | `34 / 8 / 6 / 15` | 39 篇 (61.9%) | [双语索引表](./02_catalogs_and_code/papers_by_category/C_spatial_audio_av_representation.md) |
+| **D 类 · 视觉语言导航与交互**（VLN & Interaction） | `D01–D83` | **83 篇** | `47 / 14 / 2 / 20` | 55 篇 (66.3%) | [双语索引表](./02_catalogs_and_code/papers_by_category/D_vision_language_navigation_interaction.md) |
+| **E 类 · 纯视觉与开放目标导航**（Visual & Open-Vocab） | `E01–E47` | **47 篇** | `23 / 10 / 4 / 10` | 25 篇 (53.2%) | [双语索引表](./02_catalogs_and_code/papers_by_category/E_visual_open_vocab_navigation.md) |
+| **F 类 · 场景模拟与评测方法**（Simulators & Eval） | `F01–F18` | **18 篇** | `11 / 0 / 0 / 7` | 13 篇 (72.2%) | [双语索引表](./02_catalogs_and_code/papers_by_category/F_simulators_scenes_evaluation.md) |
+| **论文全库合计（截至 `2026-11-25`：`297 + 6`）** | **`A01–F18`** | **303 篇** | **`131 / 49 / 30 / 93`** | **164 篇 (54.1%)** | [CSV 总表](./02_catalogs_and_code/papers_master_index.csv) · [JSON 总表](./02_catalogs_and_code/papers_master_index.json) |
 | **G 类 · 数据集、仿真平台与评测工具** | `G01–G62` | **62 项** | 非论文平台资源 | **73 个官方直链** | [G01–G62 总表](./02_catalogs_and_code/datasets_simulators_code_G01_G62.md) · [CSV](./02_catalogs_and_code/datasets_simulators_code_G01_G62.csv) |
 
-> **时间窗说明**：检索时间窗锁定为 **`1997-01` 至 `2026-11-25`**（其中 `C53` / `yang2027wacv-spatially` 系在截止日期前公开于 arXiv 并已正式录用于 WACV 2027，故其规范化 BibTeX 会议年份标注为 `2027`）。
+> **时间窗说明**：检索时间窗冻结为 **`1997-01` 至 `2026-11-25`**（其中 `C53` / `yang2027wacv-spatially` 系在截止日期前公开于 arXiv 并已正式录用于 WACV 2027，故其规范化 BibTeX 会议年份标注为 `2027`）。
 
 ---
 
@@ -96,100 +97,102 @@ flowchart TD
 
 ```text
 Awesome-Audio-Visual-Navigation/
-├── README.md                                  # 英文主门户（国际学术标准双语呈现）
-├── README_zh.md                               # 简体中文完整镜像门户（本页）
-├── LICENSE                                    # CC BY 4.0 主许可证（原创文档、索引、BibTeX 与证据整理）
-├── LICENSE-CODE                               # MIT 许可证（配套辅助脚本与代码）
-├── COPYRIGHT_AND_FAIR_USE.md                  # 中英双语：纯元数据托管政策与版权归属声明
-├── CITATION.cff                               # GitHub 侧边栏原生“Cite this repository”标准元数据
-├── CONTRIBUTING.md                            # 中英双语：社区论文、开源代码与元数据 PR 贡献规范
+├── README.md                                                  # 英文主门户（国际学术标准双语呈现）
+├── README_zh.md                                               # 简体中文完整镜像门户（本页）
+├── LICENSE                                                    # CC BY 4.0 主许可证（原创文档、索引、BibTeX 与证据整理）
+├── LICENSE-CODE                                               # MIT 许可证（复现校验脚本与代码）
+├── COPYRIGHT_AND_FAIR_USE.md                                  # 中英双语：纯元数据托管政策与版权归属声明
+├── CITATION.cff                                               # GitHub 侧边栏原生“Cite this repository”标准元数据（v1.3.0）
+├── CONTRIBUTING.md                                            # 中英双语：社区论文、开源代码与元数据 PR 贡献规范
 │
 ├── scripts/
-│   └── reproduce_corpus_stats.py              # 一键复现与核验 R3 全库统计口径的 Python 脚本
+│   ├── reproduce_corpus_stats.py                              # 303 篇全库统计、双实现 Fisher 检验与 BibTeX 闭合校验
+│   ├── reproduce_core_strict_criteria.py                      # 核心 52 篇 / 61 条协议严格 C1–C4 动态推导校验
+│   └── reproduce_cross_taxonomy.py                            # 12 篇跨分类对照与 9 组负向反例拦截校验
 │
-├── 01_bibliography/                           # 【模块一】权威规范化 BibTeX 文献库与交叉核验审计
-│   ├── README.md                              # LaTeX (natbib / elsarticle-harv) 与 Zotero / JabRef 导入指南
-│   ├── avnav_references_normalized.bib        # 最新权威版 297 条规范化 BibTeX（纯 ASCII，零错误）
-│   └── audit/                                 # 核验规范化报告、163 处变更 CSV、DOI 页码与人工校验清单
+├── 01_bibliography/                                           # 【模块一】规范化与闭合 BibTeX 文献库（303 / 308）
+│   ├── README.md                                              # LaTeX (elsarticle-harv / natbib) 与 Zotero / JabRef 导入指南
+│   ├── avnav_references_normalized.bib                        # 303 条全库语料规范化 BibTeX（纯 ASCII，零错误）
+│   ├── master_references_308.bib                              # 308 条总库 BibTeX（303 语料 + 5 篇奠基文献）
+│   ├── main_manuscript_192.bib                                # 主稿闭合参考文献库（192 条）
+│   ├── supplementary_material_96.bib                          # 补充材料闭合参考文献库（96 条）
+│   ├── citation_mapping_table_308.csv                         # 308 条全量引用归属、证据等级与物理分层映射总表
+│   └── audit/                                                 # 171 处变更 CSV 台账及历史 297 基线核验报告
 │
-├── 02_catalogs_and_code/                      # 【模块二】297 篇论文链接、开源代码与 G01–G62 资源总表（网页直读）
-│   ├── README.md                              # 总览与链接去噪核验说明
-│   ├── papers_master_index.csv                # 297 篇全字段双语机器可读 CSV 总表（含 E1-E3b 与 T1-T5）
-│   ├── papers_master_index.json               # 结构化 JSON 总表（支持文献计量与二次开发）
-│   ├── open_source_code_repositories.md       # 专表：162 篇论文的 191 个已核实官方开源代码/项目链接
-│   ├── datasets_simulators_code_G01_G62.md    # G01–G62 数据集、仿真器、实测 RIR 与真机校准平台（73 链接）
-│   ├── datasets_simulators_code_G01_G62.csv   # 对应结构化 CSV
-│   └── papers_by_category/                    # A–F 六大专题网页直读双语 Markdown 导航表
+├── 02_catalogs_and_code/                                      # 【模块二】303 篇论文链接、开源代码与 G01–G62 资源总表
+│   ├── README.md                                              # 总览与链接去噪核验说明
+│   ├── papers_master_index.csv                                # 303 篇全字段双语机器可读 CSV 总表（含 E1-E3b 与 T1-T5）
+│   ├── papers_master_index.json                               # 结构化 JSON 总表（v1.3.0-avn-corpus-2026）
+│   ├── open_source_code_repositories.md                       # 专表：164 篇论文的 193 个已核实官方开源代码/项目链接
+│   ├── datasets_simulators_code_G01_G62.md                    # G01–G62 数据集、仿真器、实测 RIR 与真机校准平台（73 链接）
+│   ├── datasets_simulators_code_G01_G62.csv                   # 对应结构化 CSV
+│   └── papers_by_category/                                    # A–F 六大专题网页直读双语 Markdown 导航表
 │
-├── 03_evidence_base/                          # 【模块三】三轮全库文献消化证据库与筛选溯源
-│   ├── README.md                              # M0–M6、E1–E5 与五级物理真机证据体系导览
-│   ├── structured_exports/                    # 网页直读：全库统计总览表 & A 类 46 篇 8×7 主机制×失败诊断矩阵
-│   ├── screening_and_alignment/               # 297 篇对齐清单 CSV & 7 篇无全文透明剔除日志
-│   ├── master_evidence_base/                  # 三轮全库文献消化总库（P001–P297）& 893 链接文献集原件 (.docx)
-│   └── round_by_round_digests/                # 第 1–3 轮原始分轮消化档案（.docx，已清洗本地路径）
+├── 03_evidence_base/                                          # 【模块三】结构化证据库、52 篇实机协议与筛选溯源
+│   ├── README.md                                              # 证据架构导览与历史基线溯源说明
+│   ├── core_52_protocols_evidence.csv                         # 52 篇核心研究 / 61 条协议 C1–C4 机器可读证据台账
+│   ├── screening_and_alignment/
+│   │   ├── corpus_303_manifest.csv                            # 303 篇完整对齐清单 CSV（297 基线 + 6 F01 补筛）
+│   │   ├── f01_supplemental_screening_ledger.csv              # 181 条 F01 独立有界补筛与排除台账
+│   │   └── pdf_alignment_and_exclusions.md                    # 297 基线（-7）+ F01（+6）= 303 透明日志与双页码注记
+│   ├── structured_exports/                                    # 网页直读：303 篇全库统计总览 & 52 篇 8×7 机制×失败矩阵
+│   ├── master_evidence_base/                                  # 历史三轮 P001–P297 中文证据总库归档（.docx）
+│   └── round_by_round_digests/                                # 历史第 1–3 轮原始中文消化档案（.docx，已脱敏）
 │
-└── 04_foundational_deep_reads/                # 【模块四】6 篇视听导航奠基论文逐句精读与复现分析报告
-    ├── README.md                              # SAVi、SAVN-CE、ENMuS³、RAVN、FA-AFP、BCNav 导览与打开指引
-    └── index.html                             # 6.03 MB 单文件离线交互式双语精读网页
+├── 04_tables_and_matrices/                                    # 【模块四 a】跨分类对照核验台账
+│   └── cross_taxonomy_12_studies.csv                          # 固定 12 篇跨分类对照与严格停机核验台账
+│
+└── 04_foundational_deep_reads/                                # 【模块四 b】6 篇视听导航奠基论文逐句精读报告
+    ├── README.md                                              # SAVi、SAVN-CE、ENMuS³、RAVN、FA-AFP、BCNav 导览
+    └── index.html                                             # 6.03 MB 单文件离线交互式双语精读网页
 ```
 
 ---
 
-## 🔬 学术可复核性与方法学亮点
+## 🔬 一键离线复现校验与核心实测统计
 
-### 1. 出版级规范化 BibTeX 快速引用示例（兼容标准 `natbib` 与 `elsarticle-harv`）
-```latex
-\documentclass{article}
-\usepackage[authoryear]{natbib}
-\begin{document}
-  具身视听导航基准正从离散网格 SoundSpaces~\citep{chen2020eccv-soundspaces} 与间歇语义目标
-  SAVi~\citep{chen2021cvpr-semantic}，演进至连续空间 SAVN-CE~\citep{zeng2026cvpr-semantic}
-  与多声源噪声实录基准 BeDAViN/ENMuS$^3$~\citep{shi2025aaai-audiovisual}。
-  \bibliographystyle{plainnat} % 亦兼容 elsarticle-harv / IEEEtranN 等标准样式
-  \bibliography{avnav_references_normalized}
-\end{document}
-```
-- **297 条完整覆盖**：会议论文 `226` 条、期刊论文 `40` 条、预印本/技术报告 `31` 条（正式出版 `260`、E3a 预印本 `31`、E3b 已录用待刊 `6`；已同步 `bi2026arxiv-audiogs` IEEE ICME 2026 双时点注记）；
-- **226 / 226 个 DOI 全量核验**，全字段纯 ASCII 编码且零 `doi+url` 重复链接，在 TeX Live 2026 标准作者-年份制 BibTeX 流程下零错误通过。
+全库不含任何第三方 PDF，轻量克隆（`< 15 MB`）后仅需 Python 3.9+ 标准库即可离线运行全部 4 条复现校验命令：
 
-### 2. 四阶段筛选透明度、证据等级与五级真机部署分层
-- **四阶段筛选漏斗**：初始检索 `3,239` 条 → 候选 `2,198` 条（`-1,041`）→ 初选 `289` 篇（`-1,909`）+ 补充 `15` 篇（`304` 篇）→ 透明剔除 `7` 篇无公开或机构全文原件（详见 [`pdf_alignment_and_exclusions.md`](./03_evidence_base/screening_and_alignment/pdf_alignment_and_exclusions.md)）→ 最终锁定 **`297` 篇经本地全文核验的文献**（`46` 板块一 + `103` 板块二 + `130` 板块三 + `18` 板块四）。
-- **物理真机五级证据分层（R3 审计基线）**：全库 297 篇呈 **`35`（T1, 11.8%）+ `5`（T2, 1.7%）+ `15`（T3, 5.1%）+ `54`（T4, 18.2%）+ `188`（T5, 63.3%）= 297**（`Tier 4 + Tier 5 = 242`，占 `81.5%`）。核心视听导航 A 类 46 篇中仅 **`4` 篇（`8.7%`，均为轮式平台）** 开展多回合定量真机测试，严格四条件编码下仅 `1/46`（`FA-AFP`，规则停止）达标、`0/46` 确认使用学得 `Stop` 动作（`BeDAViN A19` 归 `Tier 5`、`OmniEcho A40` 归 `Tier 3`）。
-- **正交证据质量分级**：`E1` `154` 篇 + `E2` `106` 篇 + `E3a` `31` 篇 + `E3b` `6` 篇 = `297` 篇（`A02` 为 `E1`，`A41`/`A27` 为 `E3b`）。完整统计与 **8×7 主机制 × 首要失败诊断矩阵**可直接在网页端查阅：[`corpus_statistics_summary.md`](./03_evidence_base/structured_exports/corpus_statistics_summary.md) · [`core_avn_mechanism_failure_matrix.md`](./03_evidence_base/structured_exports/core_avn_mechanism_failure_matrix.md)。
-
-### 3. 一键克隆与统计复现（全库仅 `< 15 MB`）
-本仓库不含任何第三方 PDF 原文，普通克隆即可秒级完成并本地运行复现校验：
 ```bash
-git clone https://github.com/xiaoxu819/Awesome-Audio-Visual-Navigation.git
+git clone --branch v1.3.0-avn-corpus-2026 --depth 1 https://github.com/xiaoxu819/Awesome-Audio-Visual-Navigation.git
 cd Awesome-Audio-Visual-Navigation
-python scripts/reproduce_corpus_stats.py
+python -I -B scripts/reproduce_corpus_stats.py
+python -I -B scripts/reproduce_core_strict_criteria.py
+python -I -B scripts/reproduce_cross_taxonomy.py
+python -I -B scripts/reproduce_cross_taxonomy.py --run-counterexamples
 ```
 
-### 4. 六篇视听导航奠基论文双语精读
-下载 [`04_foundational_deep_reads/index.html`](./04_foundational_deep_reads/index.html) 并在本地浏览器双击打开（或通过 GitHub Pages 在线访问），即可交互式阅览 **SAVi (`A04`)**、**SAVN-CE / MAGNet (`A06`)**、**BeDAViN & ENMuS³ (`A19`)**、**RAVN (`A26`)**、**FA-AFP (`A36`)** 与 **BCNav (`A37`)** 的逐句中英精读与复现分析。
+### `v1.3.0-avn-corpus-2026` 核心量化指标（检索截止日 `2026-11-25`）
+- **四板块分布（`303` = `297` 原始基线 + `6` F01 有界补筛 `P298–P303` / `A47–A52`）**：`52` 板块一（`A01–A52`）+ `103` 板块二（`B01–B40, C01–C63`）+ `130` 板块三（`D01–D83, E01–E47`）+ `18` 板块四（`F01–F18`）= `303`。
+- **物理真机五级分层**：`35`（`T1`, `11.6%`）+ `6`（`T2`, `2.0%`）+ `16`（`T3`, `5.3%`）+ `54`（`T4`, `17.8%`）+ `192`（`T5`, `63.4%`）= `303`（`T1+T2 = 41 [13.5%]`；`T4+T5 = 246 [81.2%]`；核心板块一 `T1` 共 `6` 篇轮式实机：`A32, A33, A36, A37, A47, A50`；`A19` BeDAViN 归 `T5`、`A40` OmniEcho 归 `T3`、`A05` SoundSpaces 2.0 归 `T4`、`E33` SEEK 归 `T2`、`E01` SCITOS 归 `T3`）。
+- **双实现双侧 Fisher 精确检验（板块一 vs 板块三+四，`math.comb` 与精确分数 `Fraction` 误差 `< 1e-12`）**：全样本 `T1+T2`（`6/52` vs `22/148`）**`p = 0.647`**（`0.647441`）；仅 `T1`（`6/52` vs `20/148`）**`p = 0.814`**（`0.814301`）；仅正式发表 `E1+E2`（`6/41` vs `17/131`）**`p = 0.795`**（`0.794983`）；剔除 `E3a`（`6/43` vs `18/133`）**`p = 1.000`**（`1.000000`）。
+- **核心 52 篇严格四条件动态推导（61 条协议）**：`reproduce_core_strict_criteria.py` 直接由原始 `C1–C4` 与 `stop_type` 字段动态推导（不含预填布尔或硬编码 ID），确认量化实机（`T1+T2`）为 `6/52 (11.5%)`，同协议同时满足 `C1–C4` 为 **`1/52 (1.9%)`**（仅 `A36` FA-AFP，规则峰值停机），确认学习式 `Stop` 为 **`0/52 (0.0%)`**。
+- **正交证据等级与出版状态（零空值）**：`E1 = 159`、`E2 = 105`、`E3a = 33`、`E3b = 6`；正式发表 `264`（会议 `223` + 期刊 `41`）、预印本 `33`、已录用待刊 `6`。
+- **BibTeX 闭合与跨分类复核**：`303` 语料条目（`229` `@inproceedings`、`41` `@article`、`33` `@misc`；`230` 个已核验 DOI）+ `5` 篇奠基文献 = `308` 条总库（`Main = 192`、`SM = 96`、共享 `80`、并集 `208`）；`cross_taxonomy_12_studies.csv` 核定固定 `12` 篇（`10 T5 + 2 T1`，剩余核心板块一 `52 - 12 = 40`），含 6 处一手文献差异与 9 组负向反例 + 1 组正向行重排校验。
+- **版本校准说明（`v1.2.0 -> v1.3.0`）**：全量修复历史 `v1.2.0` 的 `D01–D22`（31 个字段）与 `NEW-01..04` 滞后差异（含 `P087/P098` arXiv 编号、`P189` 清单 DOI `00764`、`P233=T3`、`P265=T2`、`P251=krantz2022arxiv-instancespecific`、`P297=R2+SM`、`G13/G43` 边界与 16 条会议/期刊页码卷期字段），并保留双页码等已核验边界注记。
 
 ---
 
 ## ⚖️ 开源协议与纯元数据合规声明
 
-- **原创整理内容（`CC BY 4.0`）**：本仓库全部原创双语目录、规范化 BibTeX 元数据、结构化证据摘要与精读报告采用 [CC BY 4.0 协议（`LICENSE`）](./LICENSE) 开放共享。
-- **代码与脚本（`MIT License`）**：[`scripts/reproduce_corpus_stats.py`](./scripts/reproduce_corpus_stats.py) 等配套工具脚本与社区代码贡献采用 [MIT 协议（`LICENSE-CODE`）](./LICENSE-CODE)。
+- **原创整理内容（`CC BY 4.0`）**：本仓库全部原创双语目录、规范化/闭合 BibTeX 元数据、结构化证据台账与精读报告采用 [CC BY 4.0 协议（`LICENSE`）](./LICENSE) 开放共享。
+- **代码与脚本（`MIT License`）**：[`scripts/reproduce_*.py`](./scripts/) 等全部校验脚本采用 [MIT 协议（`LICENSE-CODE`）](./LICENSE-CODE)。
 - **不托管第三方论文 PDF**：自 `v1.1.0-avn-corpus-2026` 起，本公开仓库不存储、不分发任何第三方受版权保护论文 PDF，100% 条目均提供官方 DOI / arXiv / 出版商正版链接。详见 [`COPYRIGHT_AND_FAIR_USE.md`](./COPYRIGHT_AND_FAIR_USE.md)。
 
 ---
 
 ## 📝 学术引用
 
-点击 GitHub 页面右侧栏 **"Cite this repository"** 按钮（由 [`CITATION.cff`](./CITATION.cff) 自动驱动），或引用 `v1.2.0-avn-corpus-2026` 语料快照：
+点击 GitHub 页面右侧栏 **"Cite this repository"** 按钮（由 [`CITATION.cff`](./CITATION.cff) 自动驱动），或引用 **`v1.3.0-avn-corpus-2026`** 正式版本：
 
 ```bibtex
 @misc{avn_corpus_2026,
   author       = {{Awesome-Audio-Visual-Navigation Maintainers (xiaoxu819)}},
   title        = {{Awesome-Audio-Visual-Navigation: A Curated Bilingual Literature Corpus, Normalized BibTeX, Open-Source Code \& Dataset Index, and Structured Evidence Base for Embodied Audio-Visual Navigation (1997--2026)}},
   year         = {2026},
-  version      = {v1.2.0-avn-corpus-2026},
+  version      = {v1.3.0-avn-corpus-2026},
   howpublished = {\url{https://github.com/xiaoxu819/Awesome-Audio-Visual-Navigation}},
-  note         = {Locked corpus cutoff: 2026-11-25 (297 metadata-indexed studies, 62 platform/dataset entries)}
+  note         = {Locked corpus cutoff: 2026-11-25 (303 metadata-indexed studies = 297 baseline + 6 F01 supplemental, 308 master BibTeX entries, 62 platform/dataset entries)}
 }
 ```
 
