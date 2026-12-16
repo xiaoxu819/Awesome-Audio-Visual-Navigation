@@ -5,16 +5,27 @@ strict four-criterion real-robot evaluation and autonomous stopping audit.
 
 Usage (from the unpacked archive root):
   python -I -B scripts/reproduce_core_strict_criteria.py
+  python -I -B scripts/reproduce_core_strict_criteria.py --run-counterexamples
 
 Standard library only; zero network access; zero hardcoded A36 or pre-written strict flags.
 """
 
 from __future__ import annotations
 
+import argparse
 import collections
+import copy
 import csv
 import sys
 from pathlib import Path
+
+C2_STATUS_REAL = {"Confirmed", "Confirmed_Absent", "Unconfirmed"}
+C2_STATUS_NON_REAL = {
+    "Not applicable (Sim-only)",
+    "Not applicable (Virtual replay)",
+    "Not applicable (Offline QA)",
+    "Unconfirmed",
+}
 
 
 def parse_bool(val: str, field_name: str, context: str) -> bool:
@@ -43,7 +54,8 @@ def failed_criteria_for_protocol(proto: dict[str, object]) -> list[str]:
     if not proto["c1"]:
         reasons.append(f"C1(online_real_loop={proto['c1']})")
     if not proto["c2"]:
-        reasons.append(f"C2(online_spatial_audio={proto['c2']})")
+        c2_stat = proto.get("c2_status", "Unknown")
+        reasons.append(f"C2({c2_stat}, online_spatial_audio={proto['c2']})")
     if proto["c3_status"] != "Confirmed":
         reasons.append(f"C3(stop_status={proto['c3_status']})")
     if not proto["c4"]:
@@ -60,8 +72,12 @@ def evaluate_core_protocols(
     cmap_by_pid = {r["CorpusID"]: r for r in cmap_rows}
 
     assert len(block_i_pm) == 52, f"Expected 52 Block I studies in master index, got {len(block_i_pm)}"
+    assert core_rows, "core_52_protocols_evidence.csv is empty"
     assert "strict_4criteria_pass" not in core_rows[0], (
         "Pre-written strict boolean column must not exist in core_52_protocols_evidence.csv"
+    )
+    assert "c2_evidence_status" in core_rows[0], (
+        "Required column c2_evidence_status is missing from core_52_protocols_evidence.csv"
     )
 
     seen_proto_ids: set[str] = set()
@@ -90,11 +106,26 @@ def evaluate_core_protocols(
         quant_hw = parse_bool(row["quant_real_robot"], "quant_real_robot", pid_proto)
         c1 = parse_bool(row["c1_online_real_loop"], "c1_online_real_loop", pid_proto)
         c2 = parse_bool(row["c2_online_spatial_audio"], "c2_online_spatial_audio", pid_proto)
+        c2_status = row["c2_evidence_status"].strip()
         c4 = parse_bool(row["c4_quant_real_sr"], "c4_quant_real_sr", pid_proto)
         c3_status = row["c3_autonomous_stop_status"].strip()
         stop_type = row["stop_type"].strip()
+        assert c2_status, f"Empty c2_evidence_status on {pid_proto}"
         assert c3_status, f"Empty c3_autonomous_stop_status on {pid_proto}"
         assert stop_type, f"Empty stop_type on {pid_proto}"
+
+        # Enforce closed-set c2_evidence_status and strict real-robot iff invariant
+        if c1:
+            assert c2_status in C2_STATUS_REAL, (
+                f"{pid_proto}: invalid c2_evidence_status {c2_status!r} for c1=True; expected one of {sorted(C2_STATUS_REAL)}"
+            )
+            assert c2 == (c2_status == "Confirmed"), (
+                f"{pid_proto}: c2_online_spatial_audio={c2} violates iff (c2_evidence_status=='Confirmed', got {c2_status!r}) under c1=True"
+            )
+        else:
+            assert c2_status in C2_STATUS_NON_REAL, (
+                f"{pid_proto}: invalid c2_evidence_status {c2_status!r} for c1=False; expected one of {sorted(C2_STATUS_NON_REAL)}"
+            )
 
         # Enforce logical invariants on raw C-conditions (preventing sim-confirmed / real-contradiction bugs)
         if not c1:
@@ -124,6 +155,7 @@ def evaluate_core_protocols(
             "quant_hw": quant_hw,
             "c1": c1,
             "c2": c2,
+            "c2_status": c2_status,
             "c3_status": c3_status,
             "c4": c4,
             "stop_type": stop_type,
@@ -168,7 +200,106 @@ def evaluate_core_protocols(
     }
 
 
+def run_counterexamples(
+    core_rows: list[dict[str, str]],
+    pm_rows: list[dict[str, str]],
+    cmap_rows: list[dict[str, str]],
+) -> None:
+    print("\n=== RUNNING CORE PROTOCOL COUNTEREXAMPLE TESTS (4 STRUCTURAL CHECKS, IN-MEMORY ONLY) ===")
+
+    def find_row(rows: list[dict[str, str]], proto_id: str) -> dict[str, str]:
+        matches = [r for r in rows if r["protocol_id"] == proto_id]
+        assert len(matches) == 1, f"Expected single row for {proto_id}, got {len(matches)}"
+        return matches[0]
+
+    def by_cat_map(res_obj: dict[str, object]) -> dict[str, dict[str, object]]:
+        recs: list[dict[str, object]] = res_obj["study_records"]  # type: ignore[assignment]
+        return {str(s["cat_id"]): s for s in recs}
+
+    # Counterexample 1: Cross-protocol splicing must NOT pass (A50_AG has C1^C4, A50_ED has C1^C3; give both C2=Confirmed)
+    ce1 = copy.deepcopy(core_rows)
+    for pid in ("F02-A50-REAL_AG", "F02-A50-REAL_ED"):
+        row = find_row(ce1, pid)
+        row["c2_online_spatial_audio"] = "True"
+        row["c2_evidence_status"] = "Confirmed"
+    res1 = evaluate_core_protocols(ce1, pm_rows, cmap_rows)
+    m1 = by_cat_map(res1)
+    strict4_1 = [str(s["cat_id"]) for s in res1["study_records"] if s["strict4_pass"]]  # type: ignore[attr-defined]
+    assert not m1["A50"]["strict4_pass"], "CE-1 failed: A50 spliced across AG and ED must NOT pass strict4"
+    assert not m1["A50"]["strict_learned_pass"]
+    assert strict4_1 == ["A36"], f"CE-1 failed: expected ['A36'], got {strict4_1}"
+    print("[PASS CE-1] Cross-protocol splicing (A50_AG C1^C2^C4 + A50_ED C1^C2^C3) rejected; strict4_studies=['A36']")
+
+    # Counterexample 2: Dual passing protocols within the same study (A50) count as only 1 additional study
+    ce2 = copy.deepcopy(core_rows)
+    for pid in ("F02-A50-REAL_AG", "F02-A50-REAL_ED"):
+        row = find_row(ce2, pid)
+        row["c2_online_spatial_audio"] = "True"
+        row["c2_evidence_status"] = "Confirmed"
+        row["c3_autonomous_stop_status"] = "Confirmed"
+        row["stop_type"] = "Rule-based"
+        row["c4_quant_real_sr"] = "True"
+    res2 = evaluate_core_protocols(ce2, pm_rows, cmap_rows)
+    m2 = by_cat_map(res2)
+    strict4_2 = [str(s["cat_id"]) for s in res2["study_records"] if s["strict4_pass"]]  # type: ignore[attr-defined]
+    assert m2["A50"]["strict4_pass"] and m2["A50"]["passing_stop_types"] == ["Rule-based", "Rule-based"]
+    assert strict4_2 == ["A36", "A50"], f"CE-2 failed: expected ['A36', 'A50'], got {strict4_2}"
+    print("[PASS CE-2] Same-study dual passing protocols (A50_AG & A50_ED) deduplicated to 1 study; strict4_studies=['A36', 'A50']")
+
+    # Counterexample 3: Passing Rule-based protocol + failing Learned protocol on same study -> strict4=True, learned=False
+    ce3 = copy.deepcopy(core_rows)
+    ag3 = find_row(ce3, "F02-A50-REAL_AG")
+    ag3["c2_online_spatial_audio"] = "True"
+    ag3["c2_evidence_status"] = "Confirmed"
+    ag3["c3_autonomous_stop_status"] = "Confirmed"
+    ag3["stop_type"] = "Learned"
+    ag3["c4_quant_real_sr"] = "False"
+    ed3 = find_row(ce3, "F02-A50-REAL_ED")
+    ed3["c2_online_spatial_audio"] = "True"
+    ed3["c2_evidence_status"] = "Confirmed"
+    ed3["c3_autonomous_stop_status"] = "Confirmed"
+    ed3["stop_type"] = "Rule-based"
+    ed3["c4_quant_real_sr"] = "True"
+    res3 = evaluate_core_protocols(ce3, pm_rows, cmap_rows)
+    m3 = by_cat_map(res3)
+    learned_3 = [str(s["cat_id"]) for s in res3["study_records"] if s["strict_learned_pass"]]  # type: ignore[attr-defined]
+    assert m3["A50"]["strict4_pass"] is True
+    assert m3["A50"]["passing_stop_types"] == ["Rule-based"]
+    assert m3["A50"]["strict_learned_pass"] is False
+    assert learned_3 == [], f"CE-3 failed: expected [], got {learned_3}"
+    print("[PASS CE-3] Passing Rule-based + failing Learned protocol on same study yields strict4_pass=True, strict_learned_pass=False")
+
+    # Counterexample 4: (i) A32 false-positive guard under C1=True & C3=Confirmed (Rule-based); (ii) Unconfirmed override raises AssertionError
+    res_base = evaluate_core_protocols(copy.deepcopy(core_rows), pm_rows, cmap_rows)
+    m_base = by_cat_map(res_base)
+    a32_rec = m_base["A32"]
+    a32_protos: list[dict[str, object]] = a32_rec["protocols"]  # type: ignore[assignment]
+    assert len(a32_protos) == 1
+    assert a32_protos[0]["c1"] is True and a32_protos[0]["c3_status"] == "Confirmed" and a32_protos[0]["stop_type"] == "Rule-based"
+    assert a32_protos[0]["c2"] is False and a32_protos[0]["c2_status"] == "Confirmed_Absent" and a32_protos[0]["c4"] is False
+    assert a32_rec["strict4_pass"] is False, "CE-4a failed: A32 must remain strict4_pass=False"
+
+    ce4b = copy.deepcopy(core_rows)
+    a47_ag = find_row(ce4b, "F02-A47-REAL_AG")
+    assert a47_ag["c2_evidence_status"] == "Unconfirmed"
+    a47_ag["c2_online_spatial_audio"] = "True"
+    try:
+        evaluate_core_protocols(ce4b, pm_rows, cmap_rows)
+    except AssertionError as exc:
+        print(f"[PASS CE-4] A32 false-positive guard held; Unconfirmed->True override rejected: {exc}")
+        return
+    raise RuntimeError("CE-4b failed: setting c2_online_spatial_audio=True on Unconfirmed c1=True row did not raise AssertionError")
+
+
 def main() -> int:
+    parser = argparse.ArgumentParser(description="Verify 52-study / 62-protocol strict C1-C4 real-robot criteria.")
+    parser.add_argument(
+        "--run-counterexamples",
+        action="store_true",
+        help="Run 4 in-memory structural counterexample checks after positive verification.",
+    )
+    args = parser.parse_args()
+
     repo_root = Path(__file__).resolve().parent.parent
     core_path = repo_root / "03_evidence_base" / "core_52_protocols_evidence.csv"
     pm_path = repo_root / "02_catalogs_and_code" / "papers_master_index.csv"
@@ -227,6 +358,9 @@ def main() -> int:
         f"(strict4={sum(1 for s in pub_e1e2 if s['strict4_pass'])}); "
         f"Excl. E3a quant={sum(1 for s in excl_e3a if s['has_quant_hw'])}/{len(excl_e3a)}"
     )
+    if args.run_counterexamples:
+        run_counterexamples(core_rows, pm_rows, cmap_rows)
+        print("[OK] All 4 core-protocol structural counterexample checks passed.")
     return 0
 
 

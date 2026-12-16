@@ -16,7 +16,7 @@ This browser-first module transforms the locked **303-study corpus** (`297` orig
 
 ### 1. Machine-Readable Master Indexes / 机器可读全量总表
 - **[`papers_master_index.csv`](./papers_master_index.csv)** — Complete **303-row** CSV (UTF-8 with BOM, Excel/Pandas ready) containing `seq`, `paper_id`, `cat_id`, `category_code`, `category_en`, `category_zh`, `subsection`, `year`, `ccf_tier`, `venue`, `entry_type`, `bib_key`, `authors`, `title_en`, `title_zh`, `doi`, `doi_url`, `arxiv_id`, `arxiv_url`, `official_urls`, `code_project_urls`, `g_refs`, `pub_status`, `evidence_level` (`E1/E2/E3a/E3b`), `physical_tier` (`T1–T5`), and `cite_scope`.
-- **[`papers_master_index.json`](./papers_master_index.json)** — Structured JSON mirror (`v1.3.0-avn-corpus-2026`) for automated scientometrics, citation graph construction, or programmatic filtering.
+- **[`papers_master_index.json`](./papers_master_index.json)** — Structured JSON mirror (`v1.3.1-avn-corpus-2026`) for automated scientometrics, citation graph construction, or programmatic filtering.
 
 ### 2. Open-Source Code, Datasets & Simulators / 开源代码与 G01–G62 平台专表
 - **[`open_source_code_repositories.md`](./open_source_code_repositories.md)** — Dedicated bilingual directory of all **164 papers** with verified official GitHub / GitLab / HuggingFace / Zenodo / Project Pages (**193 unique URLs**), grouped by Categories `A–F`.
